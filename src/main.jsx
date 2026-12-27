@@ -9,9 +9,12 @@ import '@fontsource/courier-prime/700.css';
 import '@fontsource/caveat/600.css';
 import './gaya.css';
 import App from './App.jsx';
+import JagaError from './bagian/JagaError.jsx';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <App />
+    <JagaError>
+      <App />
+    </JagaError>
   </StrictMode>,
 );

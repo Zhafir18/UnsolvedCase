@@ -31,7 +31,7 @@ function Barang({ b, i, dilihat, klik }) {
       )}
       {b.jenis === 'benda' && (
         <button className="kantong angkat" onClick={klik}>
-          <img src={`/gambar/o-${b.benda}.svg`} alt="" />
+          <img src={`/gambar/o-${b.benda}.webp`} alt="" />
           <span className="label">{b.nama}</span>
         </button>
       )}
@@ -64,7 +64,7 @@ export default function Meja({ kasus, level, status, bukti, ubah }) {
           <div className="map">
             <div className="map-kertas">
               <div className="merah">Level {kasus.level.toLowerCase()}</div>
-              <h1>{kasus.judul}</h1>
+              <h1 tabIndex={-1}>{kasus.judul}</h1>
               <p className="ketik">{kasus.cerita}</p>
               <p className="tebal">{kasus.tanya}</p>
             </div>
@@ -90,7 +90,7 @@ export default function Meja({ kasus, level, status, bukti, ubah }) {
       <div className="tersangka">
         {kasus.orang.map((o) => (
           <div key={o.id} className="kartu-orang">
-            <img src={`/gambar/p-${o.id}.webp`} alt={`Potret ${o.nama}`} />
+            <img src={`/gambar/p-${o.id}.webp`} alt={`Potret ${o.nama}`} width="344" height="344" />
             <div>
               <div className="tebal">{o.nama}, {o.kerja}</div>
               <div className="alibi">{o.alibi}</div>

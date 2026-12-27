@@ -29,7 +29,8 @@ export function useSimpanan() {
       return { ...d, kasus: { ...d.kasus, [id]: { ...lama, ...baru } } };
     });
   const tandaiSelesai = (id) => setData((d) => ({ ...d, selesai: { ...d.selesai, [id]: true } }));
-  return { data, ubahKasus, tandaiSelesai };
+  const hapusSemua = () => setData({ kasus: {}, selesai: {} });
+  return { data, ubahKasus, tandaiSelesai, hapusSemua };
 }
 
 export function acak(n) {

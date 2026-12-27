@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import jawaban from 'virtual:jawaban';
 import { KASUS, LEVEL } from './data/index.js';
 import { pergi } from './alamat.js';
@@ -23,7 +23,9 @@ function bacaAlamat() {
 
 export default function App() {
   const [{ kasus, level, layar }, setAlamat] = useState(bacaAlamat);
-  const { data, ubahKasus, tandaiSelesai } = useSimpanan();
+  const { data, ubahKasus, tandaiSelesai, hapusSemua } = useSimpanan();
+
+  const pindah = useRef(false);
 
   useEffect(() => {
     const ganti = () => setAlamat(bacaAlamat());
@@ -33,7 +35,10 @@ export default function App() {
 
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = kasus ? `${kasus.judul} | Berkas Buntu` : 'Berkas Buntu';
+    // Pindahkan fokus ke judul layar baru supaya pembaca layar ikut berpindah.
+    if (pindah.current) document.querySelector('main h1')?.focus({ preventScroll: true });
+    pindah.current = true;
+    document.title = kasus ? `${kasus.judul} | Berkas Buntu` : level ? `Level ${level.nama.toLowerCase()} | Berkas Buntu` : 'Berkas Buntu';
   }, [kasus, level, layar]);
 
   const bukaKasus = (k) => {
@@ -52,7 +57,7 @@ export default function App() {
 
   function isiLayar() {
     if (level) return <PilihKasus level={level} data={data} bukaKasus={bukaKasus} />;
-    if (!kasus) return <PilihLevel selesai={data.selesai} />;
+    if (!kasus) return <PilihLevel data={data} hapusSemua={hapusSemua} />;
 
     const status = { ...KASUS_BARU, ...data.kasus[kasus.id] };
     const urutSah = status.urut?.length === kasus.bukti.length;

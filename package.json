@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "cek": "node skrip/cek-data.js",
+    "build": "npm run cek && vite build",
     "preview": "vite preview"
   },
   "dependencies": {

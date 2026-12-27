@@ -19,7 +19,7 @@ export default function Hasil({ kasus, level, status, kunci, ubah, bukaKasus }) 
       <div className="lembar lebar">
         <div className="hasil-atas">
           <div role="status">
-            <h1>{judul}</h1>
+            <h1 tabIndex={-1}>{judul}</h1>
             <p>{teks}</p>
           </div>
           <div className={benar ? 'cap hijau' : 'cap'}>{benar ? 'KASUS DITUTUP' : 'BELUM TERBUKTI'}</div>

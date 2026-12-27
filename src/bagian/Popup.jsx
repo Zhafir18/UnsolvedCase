@@ -5,7 +5,7 @@ import Cctv from './Cctv.jsx';
 import Kaset from './Kaset.jsx';
 
 // <dialog> bawaan browser sudah mengurus fokus dan tombol Escape.
-function Dialog({ label, tutup, children }) {
+export function Dialog({ label, tutup, children }) {
   const ref = useRef(null);
   useEffect(() => {
     const d = ref.current;
@@ -47,14 +47,14 @@ export function PopupIsi({ bukti, bukaFoto, tutup }) {
         {bukti.rekaman && <Kaset src={bukti.rekaman} />}
         {bukti.benda && !bukti.rekaman && (
           <div className="dokumen-benda">
-            <img src={`/gambar/o-${bukti.benda}.svg`} alt="" />
+            <img src={`/gambar/o-${bukti.benda}.webp`} alt="" width="640" height="430" />
           </div>
         )}
         <h2>{bukti.nama}</h2>
         <div className="ketik baris">{bukti.body}</div>
         {foto && (
           <button className="lampiran angkat" onClick={() => bukaFoto(bukti.foto)}>
-            <img src={foto.src} alt="" />
+            <img src={foto.src} alt="" width="960" height="660" />
             Perbesar foto
           </button>
         )}
@@ -71,7 +71,7 @@ export function PopupFoto({ foto, tutup }) {
       <div className="foto-besar">
         <div className={balik ? 'kartu-foto terbalik' : 'kartu-foto'}>
           <div className="foto-depan" aria-hidden={balik}>
-            <img src={foto.src} alt={foto.alt} />
+            <img src={foto.src} alt={foto.alt} width="960" height="660" />
             <div>{foto.judul}</div>
           </div>
           <div className="foto-belakang" aria-hidden={!balik}>{foto.back}</div>

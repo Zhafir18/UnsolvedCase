@@ -12,7 +12,9 @@ html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: #202a33; color: #f0eadb; font: 16px/1.5 'IBM Plex Sans', system-ui, sans-serif; }
 h1, h2, p, ol, ul { margin: 0; }
 h1, h2 { font-family: var(--judul); font-weight: 600; line-height: 1.2; }
-img { display: block; max-width: 100%; }
+img { display: block; max-width: 100%; height: auto; }
+h1:focus { outline: none; }
+noscript { display: block; padding: 24px; }
 button { font: inherit; color: inherit; cursor: pointer; }
 button:focus-visible, textarea:focus-visible { outline: 3px solid #ffd27f; outline-offset: 3px; }
 .merah { color: var(--merah-tua); font-weight: 600; }
@@ -29,6 +31,8 @@ button:focus-visible, textarea:focus-visible { outline: 3px solid #ffd27f; outli
 .terang { background: #f0eadb; color: var(--tinta); }
 .garis { background: transparent; border: 2px solid var(--tinta); color: var(--tinta); }
 .tombol:disabled { background: #6f675a; cursor: not-allowed; }
+.tautan { align-self: center; min-height: 44px; padding: 8px 14px; border: 0; background: none; color: #f0eadb; text-decoration: underline; text-underline-offset: 4px; }
+.rusak { min-height: 100vh; padding: 24px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; text-align: center; }
 .dua-tombol { display: flex; flex-wrap: wrap; gap: 12px; }
 .dua-tombol > * { flex: 1 1 200px; }
 
@@ -54,7 +58,7 @@ button:focus-visible, textarea:focus-visible { outline: 3px solid #ffd27f; outli
 .laci-cap { position: absolute; right: 12px; bottom: 20px; transform: rotate(-9deg); border: 3px solid var(--merah-tua); background: #f3ecd9; color: var(--merah-tua); font-family: var(--judul); font-size: 20px; padding: 2px 10px; }
 
 /* Isi laci */
-.isi-laci { min-height: 100vh; min-height: 100svh; padding: 32px 5% 0; display: flex; flex-direction: column; gap: 30px; background: linear-gradient(#24332f, #16211e 60%, #0e1513); }
+.isi-laci { overflow: hidden; min-height: 100vh; min-height: 100svh; padding: 32px 5% 0; display: flex; flex-direction: column; gap: 30px; background: linear-gradient(#24332f, #16211e 60%, #0e1513); }
 .isi-laci-atas { display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; padding-right: 60px; }
 .isi-laci h1 { font-size: 40px; }
 .deret-map { flex: 1; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 34px 24px; align-content: start; }
@@ -182,7 +186,7 @@ button:focus-visible, textarea:focus-visible { outline: 3px solid #ffd27f; outli
   .lembar h1 { font-size: 31px; }
   .pilihan-orang button { flex-basis: 40%; }
   .hasil-cerita { flex-basis: 100%; }
-  .hasil-cerita ol span { width: 76px; font-size: 16px; }
+  .hasil-cerita ol span { width: 88px; font-size: 16px; }
 }
 
 @keyframes naik { from { opacity: 0; transform: translateY(60px); } }

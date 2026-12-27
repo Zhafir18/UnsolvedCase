@@ -1,12 +1,15 @@
 import { LEVEL } from '../data/index.js';
 import { pergi } from '../alamat.js';
 import { bunyikan } from '../suara.js';
+import HapusProgres from '../bagian/HapusProgres.jsx';
 
-export default function PilihLevel({ selesai }) {
+export default function PilihLevel({ data, hapusSemua }) {
+  const { selesai } = data;
+  const adaProgres = Object.keys(selesai).length > 0 || Object.keys(data.kasus).length > 0;
   return (
     <main className="ruang">
       <div className="ruang-kiri">
-        <h1>Berkas Buntu</h1>
+        <h1 tabIndex={-1}>Berkas Buntu</h1>
         <p>Polisi menyerah. Tarik satu laci, periksa buktinya di meja, lalu tunjuk pelakunya.</p>
         <div className="papan" aria-hidden="true">
           <img src="/gambar/f-peron.webp" alt="" />
@@ -34,6 +37,7 @@ export default function PilihLevel({ selesai }) {
             </button>
           );
         })}
+        {adaProgres && <HapusProgres hapus={hapusSemua} />}
       </section>
     </main>
   );

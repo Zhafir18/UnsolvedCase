@@ -6,7 +6,7 @@ export default function Tuduhan({ kasus, status, bukti, ubah, kunciJawaban }) {
   return (
     <main className="meja-polos">
       <div className="lembar">
-        <h1>{kasus.tanya}</h1>
+        <h1 tabIndex={-1}>{kasus.tanya}</h1>
         <div className="pilihan-orang">
           {kasus.orang.map((o) => (
             <button key={o.id} aria-pressed={status.orang === o.id} onClick={() => { bunyikan('klik'); ubah({ orang: o.id }); }}>

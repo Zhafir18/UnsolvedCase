@@ -6,7 +6,7 @@ export default function PilihKasus({ level, data, bukaKasus }) {
     <main className="isi-laci">
       <div className="isi-laci-atas">
         <button className="tombol gelap" onClick={() => { bunyikan('laci'); pergi('/'); }}>Tutup laci</button>
-        <h1>Level {level.nama.toLowerCase()}</h1>
+        <h1 tabIndex={-1}>Level {level.nama.toLowerCase()}</h1>
       </div>
       <div className="deret-map">
         {level.kasus.map((k, i) => {
