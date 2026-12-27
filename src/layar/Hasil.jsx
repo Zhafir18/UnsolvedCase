@@ -1,0 +1,57 @@
+import { pergi } from '../alamat.js';
+
+export default function Hasil({ kasus, status, kunci, ubah }) {
+  const benar = status.orang === kunci.pelaku;
+  const tepat = benar && status.bukti === kunci.kunci;
+  const terbuka = benar || status.menyerah;
+  const pelaku = kasus.orang.find((o) => o.id === kunci.pelaku);
+
+  let judul = 'Bukan dia pelakunya';
+  let teks = 'Cocokkan lagi alibi setiap orang dengan jam di barang bukti.';
+  if (tepat) [judul, teks] = ['Tepat sekali', 'Pelaku dan bukti kuncinya cocok.'];
+  else if (benar) [judul, teks] = ['Pelakunya benar', 'Tapi ada bukti lain yang lebih menjerat.'];
+  else if (terbuka) [judul, teks] = ['Ini jawabannya', 'Pelakunya lolos dari tuduhan Anda kali ini.'];
+
+  return (
+    <main className="meja-polos">
+      <div className="lembar lebar">
+        <div className="hasil-atas">
+          <div role="status">
+            <h1>{judul}</h1>
+            <p>{teks}</p>
+          </div>
+          <div className={benar ? 'cap hijau' : 'cap'}>{benar ? 'KASUS DITUTUP' : 'BELUM TERBUKTI'}</div>
+        </div>
+        {terbuka && (
+          <div className="hasil-isi">
+            <div className="hasil-pelaku">
+              <img src={`/gambar/p-${pelaku.id}.svg`} alt={`Potret ${pelaku.nama}`} />
+              <h2>{pelaku.nama}, {pelaku.kerja}</h2>
+              <p><strong>Bukti kunci:</strong> {kunci.kunci}</p>
+            </div>
+            <div className="hasil-cerita">
+              <h2>Yang sebenarnya terjadi</h2>
+              <ol>
+                {kunci.jalan.map((j) => (
+                  <li key={j.waktu}><span>{j.waktu}</span><p>{j.kejadian}</p></li>
+                ))}
+              </ol>
+              <h2>Petunjuk yang menjebak</h2>
+              <ul>{kunci.jebak.map((x) => <li key={x}>{x}</li>)}</ul>
+            </div>
+          </div>
+        )}
+        <div className="dua-tombol">
+          {terbuka ? (
+            <button className="tombol gelap" onClick={() => pergi('/')}>Pilih kasus lain</button>
+          ) : (
+            <>
+              <button className="tombol merah-isi" onClick={() => { ubah({ terkunci: false }); pergi(`/kasus/${kasus.id}`); }}>Periksa bukti lagi</button>
+              <button className="tombol garis" onClick={() => ubah({ menyerah: true })}>Menyerah, lihat jawaban</button>
+            </>
+          )}
+        </div>
+      </div>
+    </main>
+  );
+}

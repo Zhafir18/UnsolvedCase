@@ -1,0 +1,34 @@
+import { pergi } from '../alamat.js';
+
+export default function Tuduhan({ kasus, status, bukti, ubah, kunciJawaban }) {
+  const lengkap = status.orang && status.bukti;
+  return (
+    <main className="meja-polos">
+      <div className="lembar">
+        <h1>{kasus.tanya}</h1>
+        <div className="pilihan-orang">
+          {kasus.orang.map((o) => (
+            <button key={o.id} aria-pressed={status.orang === o.id} onClick={() => ubah({ orang: o.id })}>
+              <img src={`/gambar/p-${o.id}.svg`} alt="" />
+              {o.nama}
+            </button>
+          ))}
+        </div>
+        <h2>Bukti mana yang paling menjerat?</h2>
+        <div className="pilihan-bukti">
+          {bukti.map((b) => (
+            <button key={b.nama} aria-pressed={status.bukti === b.nama} onClick={() => ubah({ bukti: b.nama })}>
+              {b.nama}
+            </button>
+          ))}
+        </div>
+        <div className="dua-tombol">
+          <button className="tombol garis" onClick={() => pergi(`/kasus/${kasus.id}`)}>Periksa bukti lagi</button>
+          <button className="tombol merah-isi" disabled={!lengkap} onClick={kunciJawaban}>
+            {lengkap ? 'Kunci jawaban' : 'Pilih pelaku dan bukti'}
+          </button>
+        </div>
+      </div>
+    </main>
+  );
+}

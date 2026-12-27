@@ -1,0 +1,25 @@
+# Berkas Buntu
+
+Permainan detektif di browser. Pilih level, buka amplop, periksa foto dan barang bukti, lalu tunjuk pelakunya.
+
+Dibuat dengan Vite dan React, tanpa backend. Progres dan catatan pemain disimpan di browser masing-masing (`localStorage`).
+
+## Menjalankan di komputer
+
+```bash
+npm install
+npm run dev
+```
+
+## Deploy ke Vercel
+
+Di Vercel, pilih **Add New > Project**, impor repo ini, lalu klik **Deploy**. Vite terdeteksi otomatis, tidak ada variabel lingkungan yang perlu diisi. Setelah itu, setiap push ke `main` dideploy otomatis.
+
+## Menambah atau mengubah kasus
+
+- `src/data/kasus.js`: cerita, tersangka, dan barang bukti. Nama bukti dalam satu kasus tidak boleh sama.
+- `src/data/jawaban.json` (bocoran): pelaku, bukti kunci, kronologi, dan petunjuk jebakan.
+- `src/data/foto.js`: foto beserta tulisan di baliknya.
+- `public/gambar`: `f-` untuk foto, `p-` untuk potret tersangka, `o-` untuk benda.
+
+Jawaban disamarkan saat build, tetapi tanpa backend tetap bisa dibongkar oleh yang berniat.

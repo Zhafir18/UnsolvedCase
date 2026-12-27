@@ -1,0 +1,81 @@
+import { useEffect, useRef, useState } from 'react';
+import { FOTO } from '../data/foto.js';
+
+// <dialog> bawaan browser sudah mengurus fokus dan tombol Escape.
+function Dialog({ label, tutup, children }) {
+  const ref = useRef(null);
+  useEffect(() => {
+    const d = ref.current;
+    if (!d.open) d.showModal();
+    return () => d.close();
+  }, []);
+  return (
+    <dialog
+      ref={ref}
+      className="popup"
+      aria-label={label}
+      onCancel={(e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        tutup();
+      }}
+      onClick={(e) => e.target === ref.current && tutup()}
+    >
+      {children}
+    </dialog>
+  );
+}
+
+export function PopupIsi({ bukti, bukaFoto, tutup }) {
+  const amplop = bukti.jenis === 'amplop';
+  const foto = bukti.foto && FOTO[bukti.foto];
+  return (
+    <Dialog label={bukti.nama} tutup={tutup}>
+      {amplop && (
+        <div className="buka" aria-hidden="true">
+          <div className="buka-belakang" />
+          <div className="buka-kertas" />
+          <div className="buka-depan" />
+          <div className="buka-tutup" />
+        </div>
+      )}
+      <div className={amplop ? 'dokumen dari-amplop' : 'dokumen'}>
+        {bukti.benda && (
+          <div className="dokumen-benda">
+            <img src={`/gambar/o-${bukti.benda}.svg`} alt="" />
+          </div>
+        )}
+        <h2>{bukti.nama}</h2>
+        <div className="ketik baris">{bukti.body}</div>
+        {foto && (
+          <button className="lampiran angkat" onClick={() => bukaFoto(bukti.foto)}>
+            <img src={foto.src} alt="" />
+            Perbesar foto
+          </button>
+        )}
+        <button className="tombol gelap" onClick={tutup}>{amplop ? 'Kembalikan ke amplop' : 'Letakkan kembali'}</button>
+      </div>
+    </Dialog>
+  );
+}
+
+export function PopupFoto({ foto, tutup }) {
+  const [balik, setBalik] = useState(false);
+  return (
+    <Dialog label={foto.judul} tutup={tutup}>
+      <div className="foto-besar">
+        <div className={balik ? 'kartu-foto terbalik' : 'kartu-foto'}>
+          <div className="foto-depan" aria-hidden={balik}>
+            <img src={foto.src} alt={foto.alt} />
+            <div>{foto.judul}</div>
+          </div>
+          <div className="foto-belakang" aria-hidden={!balik}>{foto.back}</div>
+        </div>
+        <div className="dua-tombol">
+          <button className="tombol kuning" onClick={() => setBalik(!balik)}>{balik ? 'Lihat bagian depan' : 'Balik foto'}</button>
+          <button className="tombol terang" onClick={tutup}>Letakkan foto</button>
+        </div>
+      </div>
+    </Dialog>
+  );
+}
