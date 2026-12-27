@@ -1,0 +1,125 @@
+{
+  "id": "tebusan",
+  "level": "Berat",
+  "judul": "Tebusan untuk Kirana",
+  "tanya": "Siapa yang menculik Kirana?",
+  "cerita": "Kirana, putri pemilik jaringan toko, tidak pulang dari pusat kebugaran. Malamnya, suara yang disamarkan meminta tebusan dan melarang keluarga menghubungi polisi.",
+  "orang": [
+    {
+      "id": "rendra",
+      "nama": "Rendra",
+      "kerja": "tunangan",
+      "alibi": "\"Saya lembur di kantor.\""
+    },
+    {
+      "id": "faisal",
+      "nama": "Om Faisal",
+      "kerja": "paman",
+      "alibi": "\"Saya rapat koperasi sampai malam.\""
+    },
+    {
+      "id": "ningsih",
+      "nama": "Ningsih",
+      "kerja": "asisten rumah",
+      "alibi": "\"Saya di rumah, menemani Ibu yang panik.\""
+    },
+    {
+      "id": "jonas",
+      "nama": "Jonas",
+      "kerja": "mantan pacar",
+      "alibi": "\"Saya di kereta. Saya sudah lama melupakan dia.\""
+    },
+    {
+      "id": "gita",
+      "nama": "Gita",
+      "kerja": "sahabat",
+      "alibi": "\"Saya menginap di rumah ibu saya di luar kota sejak Senin.\""
+    }
+  ],
+  "bukti": [
+    {
+      "jenis": "amplop",
+      "nama": "Laporan penculikan",
+      "body": "Selasa\n\n17.42  Kirana keluar dari pusat kebugaran\n19.50  Telepon tebusan masuk ke rumah\n20.30  Foto Kirana dikirim ke ayahnya\n\nTidak ada tanda perlawanan di tempat parkir."
+    },
+    {
+      "jenis": "benda",
+      "nama": "Telepon tebusan",
+      "benda": "kaset",
+      "body": "Suara disamarkan. Masuk tepat pukul 19.50, menurut jam rumah dan catatan operator\n\n(Di latar terdengar lonceng berdentang delapan kali.)\n\n\"Siapkan uangnya sebelum besok malam. Jangan hubungi polisi. Kalau kalian menurut, Kirana pulang dengan selamat.\"",
+      "rekaman": "/suara/tebusan.mp3"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Berita kota",
+      "body": "\"Jam Menara Kota Lama masih kacau sejak gempa pekan lalu. Loncengnya berdentang sepuluh menit lebih cepat. Warga diminta bersabar sampai teknisi datang hari Kamis.\""
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Peta Kota Lama",
+      "body": "Menara jam berada di tengah alun-alun.\n\nLonceng terdengar jelas sampai 300 meter, meliputi Jalan Menara, Jalan Pasar, dan Jalan Gudang.\n\nTidak ada menara jam lain di kota ini."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Daftar alamat",
+      "body": "Rendra    Apartemen Selatan, kantor di Jalan Raya Timur\nFaisal    Perumahan Hijau\nNingsih   Tinggal di rumah Kirana\nJonas     Kos dekat kampus\nGita      Rumah ibu di luar kota, studio foto di Jalan Menara 3"
+    },
+    {
+      "jenis": "foto",
+      "nama": "Foto dari penculik",
+      "foto": "sandera"
+    },
+    {
+      "jenis": "video",
+      "nama": "Kamera parkir",
+      "body": "Tempat parkir pusat kebugaran, pukul 17.42. Kirana berjalan santai di samping seseorang berjaket gelap dan bertudung. Keduanya menuju mobil. Kirana tidak terlihat dipaksa.",
+      "video": {
+        "berkas": "parkirgym",
+        "mulai": "17:42:05",
+        "laju": 1,
+        "durasi": 5.625
+      }
+    },
+    {
+      "jenis": "benda",
+      "nama": "Gelang putus",
+      "benda": "gelang",
+      "body": "Ditemukan di tempat parkir.\n\nUkiran di bagian dalam: \"K & G, 10 tahun\".\n\nKirana tidak pernah melepas gelang ini."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Riwayat kartu tol",
+      "body": "Kartu milik: GITA\n\nMinggu  Masuk kota 16.20\nSenin   Tidak ada perjalanan\nSelasa  Tidak ada perjalanan\n\nSatu-satunya jalan ke luar kota adalah lewat tol."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Surat pemilik ruko",
+      "body": "Kepada penyewa studio foto:\n\n\"Sewa menunggak lima bulan. Jika belum dibayar hari Jumat, semua peralatan akan kami sita.\""
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Notulen koperasi",
+      "body": "Selasa, 17.00 sampai 21.00\nBendahara: Faisal, hadir\n\nCatatan lain: Faisal meminta pinjaman darurat untuk menutup utang judi. Ditolak."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Pesan Jonas",
+      "body": "Kepada Kirana, minggu lalu:\n\n\"Kamu akan menyesal sudah memilih dia.\"\n\nKirana tidak membalas."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Tiket kereta Jonas",
+      "body": "Selasa, 15.10 sampai 22.25\nDiperiksa kondektur pada 17.30 dan 20.05"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Absen kantor Rendra",
+      "body": "Selasa\nMasuk 08.55, keluar 21.40\n\nKamera lift tidak merekam ia turun di antara jam itu.\n\nTeman kantor: \"Dia bilang pernikahannya mungkin batal.\""
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Keterangan ibu Kirana",
+      "body": "\"Ningsih memegang tangan saya terus dari sore. Waktu telepon itu masuk, dia yang mengangkat.\""
+    }
+  ]
+}

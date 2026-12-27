@@ -1,0 +1,125 @@
+{
+  "id": "kembali",
+  "level": "Berat",
+  "judul": "Anak yang Kembali",
+  "tanya": "Siapa yang menyewa pria yang mengaku sebagai Satya?",
+  "cerita": "Satya hilang di sungai saat berumur 12 tahun. Dua belas tahun kemudian, seorang pria datang dan mengaku sebagai dirinya, tepat sebelum warisan keluarga dibagikan. Tes DNA menyatakan cocok.",
+  "orang": [
+    {
+      "id": "mirna",
+      "nama": "Tante Mirna",
+      "kerja": "bibi",
+      "alibi": "\"Saya cuma ingin rumah itu cepat dijual.\""
+    },
+    {
+      "id": "yusuf",
+      "nama": "Pak Yusuf",
+      "kerja": "pengacara keluarga",
+      "alibi": "\"Saya hanya menjalankan wasiat.\""
+    },
+    {
+      "id": "rio",
+      "nama": "Rio",
+      "kerja": "sepupu",
+      "alibi": "\"Kalau dia benar Satya, bagian saya hilang.\""
+    },
+    {
+      "id": "endang",
+      "nama": "Bu Endang",
+      "kerja": "pengasuh lama",
+      "alibi": "\"Itu bukan anak yang saya asuh.\""
+    },
+    {
+      "id": "wahyu",
+      "nama": "Wahyu",
+      "kerja": "penyelidik swasta",
+      "alibi": "\"Saya menemukannya karena petunjuk tanpa nama.\""
+    }
+  ],
+  "bukti": [
+    {
+      "jenis": "amplop",
+      "nama": "Ringkasan kasus",
+      "body": "2014  Satya hilang di sungai, umur 12 tahun\n2026  Seorang pria mengaku sebagai Satya\n\nJika Satya masih hidup, seluruh warisan jatuh kepadanya. Hartanya dikelola pengacara sampai ia berumur 30 tahun."
+    },
+    {
+      "jenis": "foto",
+      "nama": "Hari kepulangan",
+      "foto": "sambut"
+    },
+    {
+      "jenis": "benda",
+      "nama": "Wawancara dengan Satya",
+      "benda": "kaset",
+      "body": "Direkam penyelidik, hari kedua\n\n\"Saya ingat semuanya. Rumah ini, ayunan di belakang, dan Bruno, anjing cokelat kami. Dia selalu menunggu saya pulang sekolah.\"",
+      "rekaman": "/suara/kembali.mp3"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Kartu vaksin Bruno",
+      "body": "Nama: BRUNO\nWarna: cokelat\nLahir: Maret 2016\n\nPemilik: keluarga Satya"
+    },
+    {
+      "jenis": "foto",
+      "nama": "Album keluarga",
+      "foto": "album"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Buku pinjam album",
+      "body": "Dicatat Bu Endang\n\nJanuari  Tante Mirna, dua hari\nMaret    Rio, satu hari\nJuni     Pak Yusuf, tiga minggu, \"untuk berkas\"\n\nPria itu muncul pada bulan Agustus."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Hasil tes DNA",
+      "body": "Sampel A: pria yang mengaku Satya\nSampel B: pembanding keluarga, dari Nenek\n\nKecocokan: 100%, IDENTIK\n\nCatatan kaki: \"Kerabat sedarah berbagi sebagian DNA. Hasil identik hanya muncul pada orang yang sama atau kembar identik.\""
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Tanda terima lab",
+      "body": "Sampel A dan B diterima bersamaan\nDiantar oleh: pemegang kartu tamu 21\n\nBuku tamu lab:\n20  Teknisi listrik\n21  Kantor Hukum, Jalan Veteran 12\n22  Kurir makanan"
+    },
+    {
+      "jenis": "benda",
+      "nama": "Sikat gigi Nenek",
+      "benda": "sikat",
+      "body": "Seharusnya dipakai sebagai sampel B.\n\nMasih tersegel di kantong aslinya. Label: \"Belum diuji\"."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Catatan puskesmas",
+      "body": "2012\nPasien: Satya, 10 tahun\nPatah tulang lengan KIRI, dijahit\n\nPemeriksaan pria itu, 2026:\nBekas luka di lengan KANAN. Tulang lengan kiri tidak pernah patah."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Rekening pria itu",
+      "body": "Setoran setiap bulan sejak Mei\nPengirim: CV Rukun Abadi\n\nCatatan: \"honor latihan\""
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Akta CV Rukun Abadi",
+      "body": "Berdiri: April 2026\nBidang usaha: tidak dijelaskan\nAlamat: Jalan Veteran 12, lantai 2\n\nNama pemilik ditutup atas permintaan."
+    },
+    {
+      "jenis": "video",
+      "nama": "Kamera stasiun",
+      "body": "Stasiun, sebulan sebelum kepulangan. Pria yang mengaku Satya berdiri menunggu. Seorang pria berjas datang, menyerahkan amplop besar, lalu pergi. Wajahnya membelakangi kamera.",
+      "video": {
+        "berkas": "stasiun",
+        "mulai": "20:14:10",
+        "laju": 1,
+        "durasi": 8.375
+      }
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Pesan Rio",
+      "body": "Kepada temannya:\n\n\"Kalau penipu itu sampai menang, aku bangkrut. Utangku tidak akan pernah lunas.\""
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Surat Bu Endang",
+      "body": "\"Satya takut anjing. Ia menangis setiap kali ada anjing mendekat. Pria ini tersenyum waktu melihat foto Bruno. Dia bukan anak saya.\""
+    }
+  ]
+}

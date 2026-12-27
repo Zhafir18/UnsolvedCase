@@ -1,0 +1,125 @@
+{
+  "id": "kopi",
+  "level": "Berat",
+  "judul": "Cangkir Bertuliskan Amara",
+  "tanya": "Siapa yang meracuni Wira?",
+  "cerita": "Di peluncuran novel Amara, editornya, Wira, tewas setelah minum dari cangkir yang bertuliskan nama Amara. Semua orang yakin racun itu salah sasaran.",
+  "orang": [
+    {
+      "id": "amara",
+      "nama": "Amara",
+      "kerja": "novelis",
+      "alibi": "\"Cangkir itu untuk saya. Seharusnya saya yang mati.\""
+    },
+    {
+      "id": "teguh",
+      "nama": "Teguh",
+      "kerja": "barista",
+      "alibi": "\"Saya cuma membuat kopi sesuai pesanan.\""
+    },
+    {
+      "id": "indah",
+      "nama": "Indah",
+      "kerja": "asisten Amara",
+      "alibi": "\"Saya sibuk mengurus tamu di pintu.\""
+    },
+    {
+      "id": "leo",
+      "nama": "Leo",
+      "kerja": "kritikus",
+      "alibi": "\"Ulasan saya memang pedas, tapi saya bukan pembunuh.\""
+    },
+    {
+      "id": "vino",
+      "nama": "Vino",
+      "kerja": "penerbit",
+      "alibi": "\"Saya di panggung, membuka acara.\""
+    }
+  ],
+  "bukti": [
+    {
+      "jenis": "amplop",
+      "nama": "Laporan kejadian",
+      "body": "15.50  Minuman diantar ke meja 4\n16.05  Wira tidak sadarkan diri\n16.30  Wira dinyatakan meninggal\n\nIa minum dari cangkir bertuliskan \"AMARA\"."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Hasil laboratorium",
+      "body": "Cangkir \"AMARA\": mengandung racun\nCangkir \"WIRA\": bersih\nTeko, susu, dan gula di bar: bersih\n\nKesimpulan: racun dimasukkan setelah minuman selesai dibuat."
+    },
+    {
+      "jenis": "foto",
+      "nama": "Meja 4, 16.20",
+      "foto": "mejaempat"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Nota pesanan",
+      "body": "15.32  Meja 4\n\n1 kopi susu almon, nama: AMARA\n1 teh tawar, nama: WIRA\n\nDipesan langsung oleh: Amara\nCatatan barista: \"Minta susu almon, bukan susu biasa.\""
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Kartu medis Amara",
+      "body": "Selalu dibawa di dalam dompet\n\nALERGI BERAT: kacang almon\nReaksi: sesak napas\nTindakan: segera ke rumah sakit"
+    },
+    {
+      "jenis": "video",
+      "nama": "Kamera bar",
+      "body": "Bar kafe, pukul 15.49. Amara mengambil dua cangkir dari meja bar, berhenti sebentar membelakangi kamera, lalu membawanya ke meja.",
+      "video": {
+        "berkas": "kafebar",
+        "mulai": "15:49:20",
+        "laju": 1,
+        "durasi": 7.625
+      }
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Surat ancaman",
+      "body": "Diterima Amara minggu lalu:\n\n\"PELUNCURAN BUKUMU AKAN JADI HARI TERAKHIRMU.\"\n\nCatatan polisi: perangkonya tidak dicap. Surat ini tidak pernah lewat kantor pos."
+    },
+    {
+      "jenis": "benda",
+      "nama": "Keterangan Indah",
+      "benda": "kaset",
+      "body": "Direkam setelah kejadian\n\n\"Mbak Amara sudah seminggu bilang ada yang mau mencelakainya. Ia mengulanginya ke semua orang. Tapi waktu saya sarankan membatalkan acara, ia menolak.\"",
+      "rekaman": "/suara/kopi.mp3"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Catatan editor",
+      "body": "Tulisan tangan Wira:\n\n\"Bab 3 sampai 9 sama persis dengan naskah kiriman orang lain enam tahun lalu. Penulisnya sudah meninggal.\n\nSetelah acara ini, aku harus bicara ke penerbit.\""
+    },
+    {
+      "jenis": "benda",
+      "nama": "Botol kecil",
+      "benda": "botol",
+      "body": "Ditemukan di pot tanaman dekat toilet.\n\nTidak ada sidik jari. Dibungkus tisu berlogo \"Hotel Cakrawala\"."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Nota hotel",
+      "body": "Hotel Cakrawala\n\nKamar 808: Amara, dua malam\nKamar 809: Indah, dua malam\n\nDibayar oleh penerbit."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Ulasan Leo",
+      "body": "\"Novel ini terasa seperti ditulis dua orang. Yang satu jenius, yang satu Amara.\"\n\nTerbit tiga hari sebelum acara."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Daftar tamu",
+      "body": "15.10  Indah, menjaga pintu sampai acara selesai\n15.58  Leo, duduk di baris belakang\n\nLeo tidak mendekati meja 4."
+    },
+    {
+      "jenis": "foto",
+      "nama": "Pembukaan, 15.48",
+      "foto": "panggungbuku"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Pernyataan bar",
+      "body": "Semua minuman dibuat Teguh di depan dua pelanggan. Setelah selesai, cangkir ditaruh di meja ambil.\n\nTeguh pernah ditegur Amara karena salah pesanan bulan lalu."
+    }
+  ]
+}

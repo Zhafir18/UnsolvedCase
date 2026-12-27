@@ -185,5 +185,59 @@ export const FOTO = {
     judul: "Kafe seberang kota",
     alt: "Yosep memegang ponsel di dalam kafe. Jam dinding terlihat menunjukkan 8.10. Tulisan di papan dan meja kasir terbaca terbalik",
     back: "Foto dari Yosep. \"Lihat jamnya, saya di sini.\""
+  },
+  makan: {
+    src: "/gambar/f-makan.webp",
+    judul: "Makan malam, 20.30",
+    alt: "Baskoro mengangkat gelas dengan tangan kiri. Jam tangan emas melingkar di pergelangan yang sama. Marlina dan Yoga berdiri di sampingnya",
+    back: "Difoto dr. Salma sebelum hidangan utama. Baskoro selalu memakai jam yang sama."
+  },
+  ruangtamu: {
+    src: "/gambar/f-ruangtamu.webp",
+    judul: "Ruang tamu, 22.18",
+    alt: "Haris, Marlina, dr. Salma, dan Yoga berdiri berjajar di depan perapian ruang tamu",
+    back: "dr. Salma yang mengajak semua orang berfoto. Dua puluh dua menit kemudian Baskoro ditemukan."
+  },
+  pospendaki: {
+    src: "/gambar/f-pospendaki.webp",
+    judul: "Pos pendakian, 05.31",
+    alt: "Seseorang berjaket oranye, bertopi, dan bermasker berdiri di bawah papan bertuliskan tinggi 180 cm. Ujung topinya masih di bawah papan itu",
+    back: "Papan itu dipasang untuk memeriksa tinggi tas. Semua pendaki lewat di bawahnya."
+  },
+  warungmalam: {
+    src: "/gambar/f-warungmalam.webp",
+    judul: "Warung, malam sebelumnya",
+    alt: "Arga berbaju oranye berdiri di samping Bima di depan warung. Arga lebih tinggi",
+    back: "Arga di kiri, Bima di kanan. Difoto Livia sebelum pulang."
+  },
+  sandera: {
+    src: "/gambar/f-sandera.webp",
+    judul: "Foto dari penculik",
+    alt: "Kirana duduk tenang di kursi sambil memegang koran. Di belakangnya ada gulungan kertas latar dan lampu studio",
+    back: "Dikirim pukul 20.30. Kirana tidak terluka. Perhatikan ruangannya."
+  },
+  mejaempat: {
+    src: "/gambar/f-mejaempat.webp",
+    judul: "Meja 4, 16.20",
+    alt: "Dua cangkir di atas meja. Cangkir bertuliskan AMARA ada di depan papan nama Wira, cangkir WIRA ada di depan papan nama Amara",
+    back: "Difoto polisi. Belum ada yang memindahkan barang di meja ini."
+  },
+  panggungbuku: {
+    src: "/gambar/f-panggungbuku.webp",
+    judul: "Pembukaan, 15.48",
+    alt: "Vino berdiri di panggung memegang mikrofon di depan layar peluncuran novel Amara",
+    back: "Vino membuka acara dari 15.45 sampai 15.55."
+  },
+  sambut: {
+    src: "/gambar/f-sambut.webp",
+    judul: "Hari kepulangan",
+    alt: "Pria yang mengaku Satya berdiri di depan rumah bersama Tante Mirna, Bu Endang, dan Pak Yusuf",
+    back: "Dari kiri: Mirna, \"Satya\", Bu Endang, Pak Yusuf. Hanya Bu Endang yang tidak mau memeluknya."
+  },
+  album: {
+    src: "/gambar/f-album.webp",
+    judul: "Album keluarga",
+    alt: "Foto anak laki-laki berbaju biru di samping anjing cokelat. Tulisan di bawahnya: Satya dan Bruno, 2013",
+    back: "Tulisan tangan Nenek. Ia sering tertukar antara Satya dan Rio."
   }
 };

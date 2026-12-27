@@ -1,7 +1,7 @@
 {
   "name": "Berkas Buntu",
   "short_name": "Berkas Buntu",
-  "description": "Permainan detektif dengan 15 kasus.",
+  "description": "Permainan detektif dengan 20 kasus.",
   "lang": "id",
   "start_url": "/",
   "display": "standalone",

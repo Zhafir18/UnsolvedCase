@@ -29,7 +29,8 @@ export default function PilihLevel({ data, hapusSemua }) {
             <button key={l.id} className="laci" onClick={() => { bunyikan('laci'); pergi(`/level/${l.id}`); }}>
               <span className="laci-label">
                 <span className="laci-judul">{l.nama}</span>
-                <span>{l.kasus.length} kasus, {Math.min(...jumlah)} sampai {Math.max(...jumlah)} bukti</span>
+                <span>{l.kasus.length} kasus, {[...new Set([Math.min(...jumlah), Math.max(...jumlah)])].join(' sampai ')} bukti</span>
+                {l.ket && <span>{l.ket}</span>}
                 <span className="merah">{n} dari {l.kasus.length} terpecahkan</span>
               </span>
               <span className="laci-gagang" aria-hidden="true" />

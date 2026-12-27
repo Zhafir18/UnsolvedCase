@@ -50,7 +50,7 @@ button:focus-visible, textarea:focus-visible { outline: 3px solid #ffd27f; outli
 .papan path { fill: none; stroke: #c4271b; stroke-width: 2.5; vector-effect: non-scaling-stroke; }
 .lemari { flex: 1 1 320px; max-width: 480px; padding: 20px; border-radius: 6px; background: #3f5550; box-shadow: 0 26px 40px rgba(0, 0, 0, .5); display: flex; flex-direction: column; gap: 14px; }
 .lemari h2 { font-size: 24px; font-weight: 500; }
-.laci { position: relative; min-height: 186px; padding: 18px 20px; border: 1px solid #24332f; border-radius: 4px; background: linear-gradient(#7d968f, #5f7871); box-shadow: 0 5px 0 #2a3b37; display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 14px; transition: transform .25s; }
+.laci { position: relative; min-height: 164px; padding: 16px 20px; border: 1px solid #24332f; border-radius: 4px; background: linear-gradient(#7d968f, #5f7871); box-shadow: 0 5px 0 #2a3b37; display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 14px; transition: transform .25s; }
 .laci:hover { transform: scale(1.045) translateY(4px); }
 .laci-label { display: flex; flex-direction: column; gap: 2px; width: 100%; max-width: 330px; padding: 10px 14px; border: 4px solid #33443f; background: #f3ecd9; color: var(--tinta); text-align: left; font-size: 15px; }
 .laci-judul { font-family: var(--judul); font-weight: 500; font-size: 25px; line-height: 1.25; }

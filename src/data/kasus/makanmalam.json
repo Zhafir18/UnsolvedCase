@@ -1,0 +1,126 @@
+{
+  "id": "makanmalam",
+  "level": "Berat",
+  "judul": "Makan Malam Terakhir",
+  "tanya": "Siapa yang membunuh Baskoro?",
+  "cerita": "Baskoro, pengusaha dermawan, ditemukan tewas di ruang kerjanya setelah menjamu keluarga dan teman dekat. Jam tangannya berhenti di 22.20, tepat saat semua orang berkumpul di ruang tamu.",
+  "orang": [
+    {
+      "id": "marlina",
+      "nama": "Marlina",
+      "kerja": "istri",
+      "alibi": "\"Saya menelepon adik saya lama sekali malam itu.\""
+    },
+    {
+      "id": "yoga",
+      "nama": "Yoga",
+      "kerja": "anak",
+      "alibi": "\"Kami bertengkar, jadi saya keluar cari udara.\""
+    },
+    {
+      "id": "haris",
+      "nama": "Haris",
+      "kerja": "rekan bisnis",
+      "alibi": "\"Saya datang terlambat. Makan malam sudah selesai.\""
+    },
+    {
+      "id": "salma",
+      "nama": "dr. Salma",
+      "kerja": "dokter keluarga",
+      "alibi": "\"Pukul 21.20 saya menelepon rumah sakit soal pasien. Setelah itu saya bersama yang lain.\""
+    },
+    {
+      "id": "darmo",
+      "nama": "Pak Darmo",
+      "kerja": "pelayan",
+      "alibi": "\"Saya mencuci piring bersama juru masak.\""
+    }
+  ],
+  "bukti": [
+    {
+      "jenis": "amplop",
+      "nama": "Laporan penemuan",
+      "body": "22.40  Pak Darmo mengantar teh dan menemukan Baskoro.\n22.42  dr. Salma memeriksa lebih dulu.\n\nKeterangan dr. Salma: \"Meninggal belum lama, sekitar pukul 22.20.\"\n\nPenyebab: pukulan benda tumpul. Pintu tidak dikunci."
+    },
+    {
+      "jenis": "benda",
+      "nama": "Jam tangan korban",
+      "benda": "jamtangan",
+      "body": "Kacanya retak, jarumnya berhenti di 22.20.\n\nDitemukan terpasang di pergelangan tangan KANAN korban."
+    },
+    {
+      "jenis": "foto",
+      "nama": "Makan malam, 20.30",
+      "foto": "makan"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Hasil forensik",
+      "body": "Diperiksa ahli dari kota pukul 01.15\n\nPerkiraan waktu kematian: antara 21.15 dan 21.45.\n\nCatatan: jam tangan rusak SETELAH korban meninggal."
+    },
+    {
+      "jenis": "video",
+      "nama": "Kamera lorong rumah",
+      "body": "Lorong menuju ruang kerja, pukul 21.21. Seseorang bermantel gelap dan bertudung masuk ke ruang kerja. Mantel itu milik keluarga dan biasa tergantung di dekat pintu depan.",
+      "video": {
+        "berkas": "lorongrumah",
+        "mulai": "21:21:05",
+        "laju": 1,
+        "durasi": 8.0
+      }
+    },
+    {
+      "jenis": "foto",
+      "nama": "Ruang tamu, 22.18",
+      "foto": "ruangtamu"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Riwayat telepon Marlina",
+      "body": "Panggilan video dengan adiknya\n21.08 sampai 21.52\n\nAdiknya: \"Kak Marlina duduk di taman terus. Wajahnya kelihatan sepanjang waktu.\""
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Struk minimarket",
+      "body": "Pelanggan: Yoga, memakai kartu\n\n21.12  Kopi kaleng\n21.38  Mi instan, dimakan di tempat\n\nPenjaga toko mengenalinya. Jarak ke rumah: 15 menit."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Pesan Yoga",
+      "body": "Kepada temannya, 20.55:\n\n\"Ayah mencoret namaku dari perusahaan. Aku tidak tahan lagi tinggal di rumah ini.\""
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Catatan taksi",
+      "body": "Penumpang: Haris\nNaik   21.05, bandara\nTurun  21.54, rumah Baskoro\n\nHaris membawa surat pembatalan kontrak bernilai besar."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Catatan dapur",
+      "body": "21.00 sampai 22.05\nPak Darmo dan juru masak mencuci peralatan makan.\n\nJuru masak: \"Dia tidak keluar dapur sama sekali.\""
+    },
+    {
+      "jenis": "benda",
+      "nama": "Pesan untuk pengacara",
+      "benda": "kaset",
+      "body": "Ditinggalkan Baskoro di kotak suara, pukul 21.10\n\n\"Besok pagi semua buktinya saya serahkan. Tapi malam ini saya beri dia kesempatan mengaku dulu. Kami sudah lama saling percaya.\"",
+      "rekaman": "/suara/makanmalam.mp3"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Audit klinik amal",
+      "body": "Penyandang dana: Baskoro\n\nDana obat hilang selama dua tahun. Semua pengeluaran ditandatangani penanggung jawab medis.\n\nCatatan tangan Baskoro: \"Bicarakan malam ini.\""
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Log telepon rumah sakit",
+      "body": "Panggilan masuk ke ruang jaga\n\n20.47  Keluarga pasien\n22.05  dr. Salma\n23.10  Ambulans\n\nTidak ada panggilan lain malam itu."
+    },
+    {
+      "jenis": "benda",
+      "nama": "Pemberat kertas",
+      "benda": "pemberat",
+      "body": "Bola kaca berat dari meja kerja. Permukaannya sudah dilap bersih.\n\nDi celah alasnya tersangkut sobekan kecil sarung tangan karet tipis."
+    }
+  ]
+}
