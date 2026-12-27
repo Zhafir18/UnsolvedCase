@@ -91,5 +91,381 @@
       "Sepatu hak Selvi berukuran 40 dan lama tidak dipakai. Malam itu ia bernyanyi di pesta.",
       "Lukman tampak paling diuntungkan, padahal surat itu dibuat untuk gagal."
     ]
+  },
+  "resep": {
+    "pelaku": "ratih",
+    "kunci": "Pasar pagi",
+    "jalan": [
+      {
+        "waktu": "Seminggu lalu",
+        "kejadian": "Ratih mengaku kuncinya hilang, supaya nanti siapa pun bisa dicurigai."
+      },
+      {
+        "waktu": "05.40",
+        "kejadian": "Ia masuk dengan kunci sendiri, memakai topi koki dan celemek, lalu mengambil buku itu."
+      },
+      {
+        "waktu": "06.10",
+        "kejadian": "Laci ditemukan terbuka. Tidak ada kerusakan karena memang dibuka dengan kunci."
+      },
+      {
+        "waktu": "07.05",
+        "kejadian": "Ratih difoto di pasar. Kunci bergantungan roti kuning yang katanya hilang tergantung di pinggangnya."
+      },
+      {
+        "waktu": "Alasannya",
+        "kejadian": "Pabrik mau membeli buku aslinya. Seno tidak akan setuju, jadi buku itu harus tampak dicuri."
+      }
+    ],
+    "jebak": [
+      "Mira memang mengancam, tetapi ia tidak keluar aula sampai 06.30.",
+      "Topi koki mengarah ke Gilang, padahal ia baru tiba 05.54 dan rambutnya pendek.",
+      "Orang yang melapor kehilangan belum tentu korbannya."
+    ]
+  },
+  "piala": {
+    "pelaku": "nadia",
+    "kunci": "Nota bengkel",
+    "jalan": [
+      {
+        "waktu": "Siang",
+        "kejadian": "Saat berlatih menyerahkan piala, Nadia menjatuhkannya. Gagangnya patah. Ia mengembalikannya ke lemari dan panik."
+      },
+      {
+        "waktu": "16.05",
+        "kejadian": "Ia meminjam kunci dengan alasan disuruh Bu Lestari, yang saat itu sedang rapat."
+      },
+      {
+        "waktu": "16.10",
+        "kejadian": "Ia memakai jaket Dimas yang tertinggal di ruang OSIS supaya tidak dikenali kamera."
+      },
+      {
+        "waktu": "16.50",
+        "kejadian": "Piala sampai di bengkel las. Nomor teleponnya cocok dengan nomor Nadia di daftar panitia."
+      },
+      {
+        "waktu": "16.55",
+        "kejadian": "Ia membatalkan gladi resik, karena pialanya baru selesai hari Jumat."
+      }
+    ],
+    "jebak": [
+      "Jaket nomor 7 milik Dimas, tetapi sudah hilang sejak Selasa. Pukul 16.15 ia sedang bermain.",
+      "Nama Bu Lestari dipakai sebagai alasan. Ia tidak keluar dari rapat.",
+      "Gunting Pak Karyo tertinggal begitu saja. Rumputnya selesai 16.45."
+    ]
+  },
+  "kucing": {
+    "pelaku": "raka",
+    "kunci": "Kartu klinik hewan",
+    "jalan": [
+      {
+        "waktu": "Beberapa hari lalu",
+        "kejadian": "Raka curiga si Putih sedang mengandung, tetapi Nyonya Hasan tetap ingin mengikutkannya lomba."
+      },
+      {
+        "waktu": "Kemarin",
+        "kejadian": "Karena alergi, ia membeli obat dan masker sebagai persiapan."
+      },
+      {
+        "waktu": "12.30",
+        "kejadian": "Ia minta izin pulang dari sekolah."
+      },
+      {
+        "waktu": "13.25",
+        "kejadian": "Ia keluar lewat pintu samping memakai jas hujan Bi Inah, membawa si Putih di dalam keranjang."
+      },
+      {
+        "waktu": "14.05",
+        "kejadian": "Klinik memastikan dugaannya. Si Putih aman dan dititipkan sampai lomba selesai."
+      }
+    ],
+    "jebak": [
+      "Alergi bukan berarti tidak mau menolong. Obatnya justru jadi petunjuk.",
+      "Jas hujan itu milik Bi Inah, tetapi ia sedang di pasar.",
+      "Vera cuma besar mulut. Ia di salon sampai pukul tiga."
+    ]
+  },
+  "siaran": {
+    "pelaku": "yudha",
+    "kunci": "Siaran pukul 00.05",
+    "jalan": [
+      {
+        "waktu": "Minggu malam",
+        "kejadian": "Yudha merekam siaran palsu selama 20 menit. Di luar memang sedang hujan petir."
+      },
+      {
+        "waktu": "Senin, 00.05",
+        "kejadian": "Ia memutar rekaman itu seolah siaran langsung, lalu menutup tirai ruang siar."
+      },
+      {
+        "waktu": "00.12",
+        "kejadian": "Ia keluar ke lorong, mengambil pita wawancara, dan kembali ke ruang siar."
+      },
+      {
+        "waktu": "00.25",
+        "kejadian": "Rekaman selesai dan ia melanjutkan siaran seperti biasa."
+      },
+      {
+        "waktu": "Kesalahannya",
+        "kejadian": "Ia menyebut hujan deras, padahal Senin malam langit cerah."
+      }
+    ],
+    "jebak": [
+      "Citra ingin wawancaranya dibatalkan, tetapi ia sudah naik taksi 23.20.",
+      "Suara di radio bukan bukti seseorang sedang duduk di studio.",
+      "Fitri dan Anton punya catatan waktu yang tidak bisa dibantah."
+    ]
+  },
+  "topeng": {
+    "pelaku": "bagas",
+    "kunci": "Pertunjukan sulap, 22.30",
+    "jalan": [
+      {
+        "waktu": "Sebelum pesta",
+        "kejadian": "Bagas membawa seorang asisten. Karena itu ia meminta konsumsi untuk dua orang."
+      },
+      {
+        "waktu": "22.20",
+        "kejadian": "Asistennya naik panggung memakai topeng harimau. Tidak ada yang tahu wajah di baliknya."
+      },
+      {
+        "waktu": "22.25",
+        "kejadian": "Lidya menaruh topeng burungnya di luar ruang medis. Bagas meminjamnya."
+      },
+      {
+        "waktu": "22.32",
+        "kejadian": "Ia masuk ke kamar rias. Sarung tangan kirinya terjatuh di sana."
+      },
+      {
+        "waktu": "Buktinya",
+        "kejadian": "Di foto, pesulap memegang tongkat dengan tangan kanan. Bagas kidal."
+      }
+    ],
+    "jebak": [
+      "Topeng burung milik Lidya, tetapi bukan Lidya yang memakainya.",
+      "Kenaikan asuransi Arman hanya kebetulan. Ia difoto bersama tamu pukul 22.33.",
+      "Utang Sekar lunas dari honor lembur."
+    ]
+  },
+  "peta": {
+    "pelaku": "hendra",
+    "kunci": "Buku masuk arsip",
+    "jalan": [
+      {
+        "waktu": "Senin",
+        "kejadian": "Hendra memesan cetakan peta di atas kertas tua, atas nama fakultas."
+      },
+      {
+        "waktu": "Selasa 15.00",
+        "kejadian": "Foto pengunjung masih menunjukkan peta asli, dengan noda cokelat di sudutnya."
+      },
+      {
+        "waktu": "Selasa 18.20",
+        "kejadian": "Setelah semua pulang, Hendra masuk dengan kartu 07 dan menukar peta."
+      },
+      {
+        "waktu": "Rabu 09.00",
+        "kejadian": "Di foto pagi itu nodanya sudah tidak ada. Yang dipajang adalah cetakan."
+      },
+      {
+        "waktu": "Kamis",
+        "kejadian": "Penukaran baru diketahui. Alibi mengajarnya benar, tetapi untuk hari yang salah."
+      }
+    ],
+    "jebak": [
+      "Video hari Kamis tidak ada artinya. Petanya sudah ditukar sejak Selasa malam.",
+      "Laila yang menemukan kepalsuan, dan kartunya keluar pukul 17.00.",
+      "Kaca pembesar Dewa sudah tertinggal sejak dua minggu sebelumnya."
+    ]
+  },
+  "vila": {
+    "pelaku": "jefri",
+    "kunci": "Suara hantu",
+    "jalan": [
+      {
+        "waktu": "Di rumah",
+        "kejadian": "Jefri merekam suara hantu palsu. Rumahnya di pinggir rel, jadi klakson kereta ikut terekam."
+      },
+      {
+        "waktu": "19.00",
+        "kejadian": "Ia meminjam pengeras suara milik vila dan menyembunyikannya di loteng."
+      },
+      {
+        "waktu": "01.10",
+        "kejadian": "Rekaman diputar. Seprai putih ditarik dengan tali jemuran di antara dua pohon."
+      },
+      {
+        "waktu": "01.12",
+        "kejadian": "Semua lari ke depan. Jefri mengaku mengejar suara ke belakang, lalu masuk lewat dapur."
+      },
+      {
+        "waktu": "Kesalahannya",
+        "kejadian": "Tidak ada rel dalam jarak 38 km dari vila, tetapi hantunya diiringi suara kereta."
+      }
+    ],
+    "jebak": [
+      "Pengeras suara itu milik Bu Wati, tetapi sedang dipinjam kamar 2.",
+      "Burhan ingin membeli murah, tetapi ia main catur di pos ronda.",
+      "Nining memang butuh uang, tetapi malam itu sudah menerimanya."
+    ]
+  },
+  "brankas": {
+    "pelaku": "reno",
+    "kunci": "Buku parkir",
+    "jalan": [
+      {
+        "waktu": "Tiga bulan ini",
+        "kejadian": "Reno memakai uang kas. Audit hari Senin akan membongkarnya, jadi isi brankas harus tampak dicuri."
+      },
+      {
+        "waktu": "20.50",
+        "kejadian": "Film selesai. Ia punya alibi untuk pukul 20.10 jam Denpasar."
+      },
+      {
+        "waktu": "21.02",
+        "kejadian": "Motornya, DK 4417, masuk ke parkiran kantor."
+      },
+      {
+        "waktu": "21.10",
+        "kejadian": "Brankas dibuka. Log menulis 20.10 karena memakai jam Jakarta, selisih satu jam dari Denpasar."
+      },
+      {
+        "waktu": "21.22",
+        "kejadian": "Ia keluar dan pulang seperti orang yang baru selesai menonton."
+      }
+    ],
+    "jebak": [
+      "Tika orang terakhir di lantai 3, tetapi ia pulang 20.32 dan berada di pesta pukul 21.10.",
+      "Pulpen Tika wajar ada di sana, karena meja kerjanya di lantai yang sama.",
+      "Tiket bioskop Reno asli. Yang keliru adalah jam yang dipakai untuk mencocokkannya."
+    ]
+  },
+  "mercusuar": {
+    "pelaku": "rosa",
+    "kunci": "Catatan penelitian Rosa",
+    "jalan": [
+      {
+        "waktu": "Sebelumnya",
+        "kejadian": "Permintaan Rosa untuk memindahkan jalur kapal ditolak tiga kali."
+      },
+      {
+        "waktu": "23.30",
+        "kejadian": "Pak Jala minum teh yang sudah dicampur obat tidur."
+      },
+      {
+        "waktu": "01.40",
+        "kejadian": "Saat air surut, Rosa menyeberang lewat jalan pasir dan memasang pewaktu."
+      },
+      {
+        "waktu": "02.28",
+        "kejadian": "Ia kembali ke stasiun dengan celana basah."
+      },
+      {
+        "waktu": "03.10",
+        "kejadian": "Pewaktu mematikan lampu, jauh setelah ia pergi."
+      },
+      {
+        "waktu": "Kesalahannya",
+        "kejadian": "Ia mengarang angka pengukuran. Pukul 01.30 air sedang surut di sekitar 0,4 m, bukan 1,9 m."
+      }
+    ],
+    "jebak": [
+      "Alibi pukul 03.10 tidak penting, karena lampunya dimatikan pewaktu.",
+      "Jaket kuning dibagikan kepada banyak orang. Ucok sendiri sedang di laut.",
+      "Meri berharap ada kapal karam, tetapi ia di rumah sakit."
+    ]
+  },
+  "partitur": {
+    "pelaku": "johan",
+    "kunci": "Rangkaian bunga, 20.46",
+    "jalan": [
+      {
+        "waktu": "20.45",
+        "kejadian": "Babak pertama selesai. Johan turun lebih dulu, saat Elang masih memberi hormat."
+      },
+      {
+        "waktu": "20.46",
+        "kejadian": "Petugas memotret rangkaian bunga. Di belakangnya, partitur masih ada di dalam kotak."
+      },
+      {
+        "waktu": "20.47",
+        "kejadian": "Johan masuk ke ruang tunggu seorang diri dan menyelipkan lima lembar itu ke mapnya."
+      },
+      {
+        "waktu": "20.50",
+        "kejadian": "Ia membunyikan alarm dan berpura-pura menemukan kotak yang kosong."
+      },
+      {
+        "waktu": "Buktinya",
+        "kejadian": "Mapnya berisi 41 lembar, lebih lima dari yang seharusnya."
+      }
+    ],
+    "jebak": [
+      "Semua orang mencari pelaku di babak pertama, padahal saat itu partitur belum hilang.",
+      "Rudi memang menginginkannya, tetapi pukul 20.48 ia memesan kue.",
+      "Elang merasa naskah itu miliknya, tetapi ia masih di panggung."
+    ]
+  },
+  "anggrek": {
+    "pelaku": "wening",
+    "kunci": "Log suhu rumah kaca",
+    "jalan": [
+      {
+        "waktu": "Selasa",
+        "kejadian": "Pemanas mati. Dr. Wening menerima peringatannya, tetapi terlambat. Anggrek itu mati dalam semalam."
+      },
+      {
+        "waktu": "Selasa sampai Kamis",
+        "kejadian": "Ia melarang Iqbal masuk dan membuang tanaman mati itu ke bak kompos."
+      },
+      {
+        "waktu": "Kamis malam",
+        "kejadian": "Ia memecahkan pot dan kaca. Karena dipukul dari dalam, pecahannya jatuh di luar."
+      },
+      {
+        "waktu": "Catatan sandi",
+        "kejadian": "Ia menulis pesan \"TASYA AMBIL JAM 2\" untuk mengarahkan kecurigaan ke asistennya."
+      },
+      {
+        "waktu": "Alasannya",
+        "kejadian": "Kalau mati karena lalai, ia harus mengembalikan dana. Kalau dicuri, asuransi yang membayar."
+      }
+    ],
+    "jebak": [
+      "Sandinya terlalu mudah dibaca, karena memang dibuat untuk ditemukan.",
+      "Karung Iqbal berisi kompos biasa. Setiap Kamis ia melakukan hal yang sama.",
+      "Clara mengancam, tetapi ia di pesawat sepanjang malam."
+    ]
+  },
+  "undian": {
+    "pelaku": "yosep",
+    "kunci": "Kafe seberang kota",
+    "jalan": [
+      {
+        "waktu": "Sore, 15.50",
+        "kejadian": "Yosep berfoto di kafe lewat cermin. Tulisan dan jamnya terbalik, sehingga 3.50 terlihat seperti 8.10."
+      },
+      {
+        "waktu": "19.30",
+        "kejadian": "Nomor undian keluar. Yosep belum membayar patungan, jadi ia tidak mendapat bagian."
+      },
+      {
+        "waktu": "20.10",
+        "kejadian": "Ia memakai jaket dan helm Kiki yang sedang dijemur, lalu mengambil tiket dari toples."
+      },
+      {
+        "waktu": "Setelahnya",
+        "kejadian": "Helm dibuang di selokan. Ia menunjukkan foto kafe sebagai alibi."
+      },
+      {
+        "waktu": "Buktinya",
+        "kejadian": "Tulisan di foto terbalik, dan kafe itu tutup setiap hari pukul 17.00."
+      }
+    ],
+    "jebak": [
+      "Jaket hijau membuat Kiki terlihat bersalah, padahal ia 6 km dari sana.",
+      "Tagihan Pak Broto mencurigakan, tetapi 23 warga melihatnya memimpin rapat.",
+      "Foto bisa jujur soal tempat, tetapi menipu soal waktu."
+    ]
   }
 }

@@ -1,0 +1,156 @@
+{
+  "id": "partitur",
+  "level": "Sulit",
+  "judul": "Nokturno Terakhir",
+  "tanya": "Siapa yang mengambil partitur asli?",
+  "cerita": "Naskah asli \"Nokturno Terakhir\" lenyap dari kotak kaca di ruang tunggu saat konser. Maestro Johan yang menemukannya hilang dan membunyikan alarm pukul 20.50.",
+  "orang": [
+    {
+      "id": "elang",
+      "nama": "Elang",
+      "kerja": "pianis",
+      "alibi": "\"Saya di panggung, memberi hormat kepada penonton.\""
+    },
+    {
+      "id": "karina",
+      "nama": "Karina",
+      "kerja": "pemain biola",
+      "alibi": "\"Saya diwawancarai di lobi.\""
+    },
+    {
+      "id": "johan",
+      "nama": "Maestro Johan",
+      "kerja": "konduktor",
+      "alibi": "\"Saya yang menemukan kotak itu kosong.\""
+    },
+    {
+      "id": "dini",
+      "nama": "Dini",
+      "kerja": "penata cahaya",
+      "alibi": "\"Saya di ruang kontrol.\""
+    },
+    {
+      "id": "rudi",
+      "nama": "Rudi",
+      "kerja": "kolektor",
+      "alibi": "\"Saya tersesat mencari toilet.\""
+    }
+  ],
+  "bukti": [
+    {
+      "jenis": "amplop",
+      "nama": "Laporan gedung",
+      "body": "19.30  Konser dimulai\n20.45  Babak pertama selesai\n20.50  Johan membunyikan alarm\n\nDugaan awal: partitur diambil selama babak pertama."
+    },
+    {
+      "jenis": "foto",
+      "nama": "Rangkaian bunga, 20.46",
+      "foto": "bunga"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Log ruang tunggu",
+      "body": "19.50  Dini\n20.10  Karina\n20.25  Rudi, mengaku salah pintu\n20.40  Petugas bunga\n20.47  Johan\n\nPintu mencatat orang masuk saja, bukan keluar."
+    },
+    {
+      "jenis": "video",
+      "nama": "Kamera panggung",
+      "video": {
+        "latar": "panggungkonser",
+        "mulai": "20:44:40",
+        "laju": 6,
+        "durasi": 24,
+        "aktor": [
+          {
+            "baju": "#15181d",
+            "kepala": "keriting",
+            "jalur": [
+              [
+                0,
+                330
+              ],
+              [
+                22,
+                330
+              ]
+            ]
+          },
+          {
+            "baju": "#15181d",
+            "kepala": "abu",
+            "jalur": [
+              [
+                0,
+                470
+              ],
+              [
+                6,
+                470
+              ],
+              [
+                13,
+                720
+              ]
+            ],
+            "bawa": "map"
+          }
+        ]
+      },
+      "body": "Panggung, pukul 20.45. Elang tetap berdiri memberi hormat sampai lewat 20.46. Johan turun lebih dulu lewat sisi kanan sambil mengepit map."
+    },
+    {
+      "jenis": "benda",
+      "nama": "Wawancara Karina",
+      "benda": "kaset",
+      "body": "Siaran langsung dari lobi, 20.44 sampai 20.52\n\n\"Gaunnya memang berat, tapi musiknya lebih berat. Babak kedua nanti jauh lebih sulit. Eh, itu bunyi apa? Alarm?\"",
+      "rekaman": "/suara/partitur.mp3"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Log lampu",
+      "body": "20.45.10  Lampu panggung terang\n20.46.30  Lampu penonton 50%\n20.49.00  Lampu penonton 100%\n\nSemua dijalankan manual dari ruang kontrol oleh Dini."
+    },
+    {
+      "jenis": "benda",
+      "nama": "Map konduktor",
+      "benda": "map",
+      "body": "Milik Johan, diperiksa saat ia hendak pulang.\n\nDaftar isi: 36 lembar.\nJumlah sebenarnya: 41 lembar."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Inventaris",
+      "body": "\"Nokturno Terakhir\", naskah asli\n\nJumlah: 5 lembar\nKertas: krem, tanpa garis tepi\nDisimpan di kotak kaca ruang tunggu"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Nota kafe gedung",
+      "body": "Meja bar: Rudi\n\n20.38  Kopi\n20.48  Kue cokelat\n20.55  Bayar\n\nPelayan: \"Dia mengoceh soal harga naskah.\""
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Surat Rudi",
+      "body": "\"Saya siap membayar berapa pun untuk naskah itu. Tidak perlu tahu dari mana asalnya.\"\n\nSalinannya ditemukan di beberapa loker pemain."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Pesan Elang",
+      "body": "Kepada ibunya:\n\n\"Naskah itu tulisan tangan Kakek. Mereka tidak berhak memajangnya. Suatu hari akan kubawa pulang.\""
+    },
+    {
+      "jenis": "benda",
+      "nama": "Sarung tangan katun",
+      "benda": "sarung",
+      "body": "Ditemukan di ruang tunggu.\n\nMilik Karina. Dipakai untuk membersihkan biola sebelum tampil, pukul 20.10."
+    },
+    {
+      "jenis": "foto",
+      "nama": "Kotak kaca, 20.52",
+      "foto": "kotakkaca"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Surat gedung konser",
+      "body": "Kepada Maestro Johan:\n\n\"Dengan berat hati kami sampaikan, musim ini adalah musim terakhir Anda bersama kami. Tidak ada pesangon.\""
+    }
+  ]
+}

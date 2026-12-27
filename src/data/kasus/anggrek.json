@@ -1,0 +1,141 @@
+{
+  "id": "anggrek",
+  "level": "Sulit",
+  "judul": "Anggrek Hitam",
+  "tanya": "Siapa yang merekayasa pencurian anggrek?",
+  "cerita": "Satu-satunya anggrek hitam di dunia hilang dari rumah kaca. Kacanya pecah, potnya hancur, dan ada catatan bersandi yang tertinggal di lantai.",
+  "orang": [
+    {
+      "id": "wening",
+      "nama": "Dr. Wening",
+      "kerja": "ahli botani",
+      "alibi": "\"Itu pekerjaan seumur hidup saya. Untuk apa saya mencurinya?\""
+    },
+    {
+      "id": "iqbal",
+      "nama": "Iqbal",
+      "kerja": "tukang kebun",
+      "alibi": "\"Saya cuma membuang kompos seperti biasa.\""
+    },
+    {
+      "id": "clara",
+      "nama": "Nyonya Clara",
+      "kerja": "kolektor",
+      "alibi": "\"Saya di pesawat malam itu.\""
+    },
+    {
+      "id": "farid",
+      "nama": "Farid",
+      "kerja": "investor",
+      "alibi": "\"Saya sudah menanam uang banyak di sini.\""
+    },
+    {
+      "id": "tasya",
+      "nama": "Tasya",
+      "kerja": "asisten peneliti",
+      "alibi": "\"Saya sedang cuti pulang kampung.\""
+    }
+  ],
+  "bukti": [
+    {
+      "jenis": "amplop",
+      "nama": "Laporan rumah kaca",
+      "body": "Jumat, 06.00\n\nPot pecah, tanaman tidak ada.\nSatu kaca jendela pecah.\nPintu terkunci dari luar.\n\nDilaporkan oleh Dr. Wening."
+    },
+    {
+      "jenis": "foto",
+      "nama": "Di luar rumah kaca",
+      "foto": "pecahan"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Log suhu rumah kaca",
+      "body": "Senin   24 °C\nSelasa  9 °C, pemanas mati\nRabu    8 °C\nKamis   9 °C\nJumat   23 °C, pemanas diperbaiki\n\nPeringatan dikirim ke: kepala penelitian."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Lembar perawatan",
+      "body": "ANGGREK HITAM\n\nSuhu ideal: 22 sampai 26 °C\nDi bawah 12 °C selama satu malam: tanaman mati\n\nSiram dua kali seminggu."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Catatan bersandi",
+      "body": "Tertinggal di lantai:\n\n20-1-19-25-1\n1-13-2-9-12\n10-1-13 2\n\n(1 = A, 2 = B, 3 = C, dan seterusnya)"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Label rak",
+      "body": "1-14-7-7-18-5-11\n13-5-12-1-20-9\n\nSistem label ini dibuat Dr. Wening tahun lalu. Dipakai oleh Dr. Wening dan Tasya."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Perjanjian dana",
+      "body": "Antara Farid dan Dr. Wening\n\nJika tanaman mati karena kelalaian: seluruh dana dikembalikan peneliti.\nJika tanaman dicuri: ditanggung asuransi."
+    },
+    {
+      "jenis": "benda",
+      "nama": "Akar kering",
+      "benda": "akar",
+      "body": "Ditemukan di dasar bak kompos.\n\nAkar anggrek berwarna hitam. Hasil lab: tanaman sudah mati sekitar tiga hari."
+    },
+    {
+      "jenis": "video",
+      "nama": "Kamera gerbang",
+      "video": {
+        "latar": "gerbangkebun",
+        "mulai": "23:09:40",
+        "laju": 4,
+        "durasi": 20,
+        "aktor": [
+          {
+            "baju": "#5c7040",
+            "kepala": "topi",
+            "jalur": [
+              [
+                2,
+                -60
+              ],
+              [
+                11,
+                350
+              ],
+              [
+                19,
+                710
+              ]
+            ],
+            "bawa": "karung"
+          }
+        ]
+      },
+      "body": "Gerbang kebun, Kamis pukul 23.10. Iqbal keluar memanggul karung besar. Buku harian kebun mencatat ia membuang kompos setiap Kamis malam."
+    },
+    {
+      "jenis": "benda",
+      "nama": "Keterangan Iqbal",
+      "benda": "kaset",
+      "body": "Direkam di gudang kebun\n\n\"Dari hari Selasa Bu Dokter melarang saya masuk rumah kaca. Katanya habis disemprot obat. Padahal jadwal semprot masih minggu depan.\"",
+      "rekaman": "/suara/anggrek.mp3"
+    },
+    {
+      "jenis": "foto",
+      "nama": "Kapal feri, Kamis 22.00",
+      "foto": "feri"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Boarding pass Clara",
+      "body": "Kamis, 21.15 sampai 05.40\nKursi 2A\n\nPenerbangan tidak ditunda."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Surat Clara",
+      "body": "\"Saya akan memiliki anggrek itu, dengan atau tanpa persetujuan Anda.\"\n\nKepada Dr. Wening, dua minggu lalu."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Catatan hotel Farid",
+      "body": "Masuk    Kamis 20.00\nSarapan  Jumat 06.30\n\nKartu kamar tidak dipakai semalaman. Mobil tidak keluar dari parkir."
+    }
+  ]
+}

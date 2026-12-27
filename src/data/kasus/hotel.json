@@ -1,0 +1,126 @@
+{
+  "id": "hotel",
+  "level": "Sulit",
+  "judul": "Surat dari Kamar 12",
+  "tanya": "Siapa yang mengetik dan menaruh surat wasiat palsu?",
+  "cerita": "Hotel tua ditutup setelah pemiliknya wafat. Pada 13 Maret, surat wasiat ditemukan di kamar 12. Isinya memberikan hotel kepada Lukman. Anehnya, surat itu bertanggal 14 Maret.",
+  "orang": [
+    {
+      "id": "lukman",
+      "nama": "Lukman",
+      "kerja": "keponakan",
+      "alibi": "\"Saya di luar kota saat surat itu muncul.\""
+    },
+    {
+      "id": "nira",
+      "nama": "Nira",
+      "kerja": "notaris",
+      "alibi": "\"Malam itu saya rapat sampai pukul 23.00.\""
+    },
+    {
+      "id": "tomo",
+      "nama": "Tomo",
+      "kerja": "penjaga malam",
+      "alibi": "\"Malam itu saya di gerbang.\""
+    },
+    {
+      "id": "selvi",
+      "nama": "Selvi",
+      "kerja": "mantan resepsionis",
+      "alibi": "\"Saya tidak pernah kembali sejak hotel tutup.\""
+    },
+    {
+      "id": "satrio",
+      "nama": "Satrio",
+      "kerja": "agen properti",
+      "alibi": "\"Saya cuma menjual gedung, bukan mengetik surat.\""
+    }
+  ],
+  "bukti": [
+    {
+      "jenis": "amplop",
+      "nama": "Surat wasiat",
+      "body": "14 Maret\n\nDengan ini hotel beserta isinya saya serahkan kepada keponakan saya, Lukman.\n\n(tanda tangan)\n\nCatatan lab: setiap huruf \"a\" tercetak sedikit lebih tinggi."
+    },
+    {
+      "jenis": "foto",
+      "nama": "Meja resepsionis",
+      "foto": "kalender"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Log kunci kamar 12",
+      "body": "11 Mar  19.10 sampai 19.25  Tomo, cek pipa bocor\n12 Mar  22.05 sampai 22.20  paraf tidak terbaca\n13 Mar  09.00  surat ditemukan\n\nKode kotak kunci diketahui keluarga, staf lama, dan notaris."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Tiket bus Lukman",
+      "body": "Kursi 3A dan 3B\nBerangkat  12 Mar 18.00\nKembali    13 Mar 11.00\n\nKondektur bus: kedua kursi terisi sampai tujuan.\n\nTulisan di baliknya:\n\"Untuk S. Bagianmu 30% kalau hotel laku.\""
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Contoh ketikan",
+      "body": "Mesin kantor notaris: semua huruf rata.\nMesin rumah Lukman: huruf \"e\" tersumbat tinta.\nMesin meja resepsionis: huruf \"a\" naik sedikit."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Agenda rapat notaris",
+      "body": "12 Mar, Gedung Melati\n20.00  Dibuka, daftar hadir\n21.45  Istirahat dan makan malam\n22.45  Sesi kedua\n23.00  Ditutup, daftar pulang\n\nPeserta wajib memakai tali pengenal biru.\nDari hotel tua: lima menit berjalan kaki."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Laporan kamar 12",
+      "body": "Lantai berdebu tebal. Hanya ada satu rangkaian jejak baru dari pintu ke ranjang.",
+      "foto": "kamar"
+    },
+    {
+      "jenis": "foto",
+      "nama": "Gerbang hotel, 22.10",
+      "foto": "gerbang"
+    },
+    {
+      "jenis": "foto",
+      "nama": "Pesta pernikahan",
+      "foto": "nikah"
+    },
+    {
+      "jenis": "benda",
+      "nama": "Sepatu hak",
+      "benda": "sepatu",
+      "body": "Ditemukan di loker lama milik Selvi.\nUkuran 40.\n\nAda sarang laba-laba utuh di dalamnya."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Nota tukang sepatu",
+      "body": "13 Mar, 08.10\n\nSepatu hak, ukuran 37\nBersihkan debu tebal\nGanti tumit bulat\n\nTagih ke: Jalan Kenanga 8"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Wasiat resmi",
+      "body": "Dibuat 2 Februari\nDisimpan oleh: Kantor Notaris NIRA, Jalan Kenanga 8\n\nHotel diserahkan kepada seluruh mantan karyawan.\n\nJika muncul wasiat lain, hotel dilelang sampai sengketa selesai."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Peserta lelang",
+      "body": "Objek: hotel tua\n\nPT Kenanga Delapan, uang muka dibayar 10 Maret\n\nBelum ada peserta lain."
+    },
+    {
+      "jenis": "benda",
+      "nama": "Lembar 13 Maret",
+      "benda": "lembar",
+      "body": "Terselip di bawah mesin ketik resepsionis.\n\nDilipat rapi, tidak kusut. Seperti disimpan, bukan dibuang."
+    },
+    {
+      "jenis": "benda",
+      "nama": "Kesaksian Tomo",
+      "benda": "kaset",
+      "body": "\"Sekitar pukul sepuluh ada yang lewat pintu samping. Gelap, saya tidak lihat wajahnya.\n\nSaya kira orang kantor. Ada tali biru di lehernya.\"",
+      "rekaman": "/suara/hotel.mp3"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Surat Selvi",
+      "body": "Kepada Lukman, Januari:\n\n\"Gaji terakhirku belum dibayar. Kalau hotel itu jatuh ke tanganmu, aku akan menagih sampai ke mana pun.\""
+    }
+  ]
+}

@@ -1,23 +1,28 @@
 import { useEffect, useState } from 'react';
 import jawaban from 'virtual:jawaban';
-import { KASUS } from './data/kasus.js';
+import { KASUS, LEVEL } from './data/index.js';
 import { pergi } from './alamat.js';
 import { KASUS_BARU, acak, useSimpanan } from './simpanan.js';
+import { bunyikan } from './suara.js';
+import TombolSuara from './bagian/TombolSuara.jsx';
 import PilihLevel from './layar/PilihLevel.jsx';
+import PilihKasus from './layar/PilihKasus.jsx';
 import Meja from './layar/Meja.jsx';
 import Tuduhan from './layar/Tuduhan.jsx';
 import Hasil from './layar/Hasil.jsx';
 
-// Alamat: #/kasus/<id>, #/kasus/<id>/tuduh, #/kasus/<id>/hasil. Tombol kembali browser ikut berfungsi.
+// Alamat: #/level/<id>, #/kasus/<id>, #/kasus/<id>/tuduh, #/kasus/<id>/hasil. Tombol kembali browser ikut berfungsi.
 function bacaAlamat() {
   const [, bagian, id, layar = 'meja'] = window.location.hash.split('/');
+  const level = bagian === 'level' ? LEVEL.find((l) => l.id === id) : null;
+  if (level) return { kasus: null, level, layar: 'laci' };
   const kasus = bagian === 'kasus' ? KASUS.find((k) => k.id === id) : null;
   return kasus ? { kasus, layar } : { kasus: null, layar: 'level' };
 }
 
 
 export default function App() {
-  const [{ kasus, layar }, setAlamat] = useState(bacaAlamat);
+  const [{ kasus, level, layar }, setAlamat] = useState(bacaAlamat);
   const { data, ubahKasus, tandaiSelesai } = useSimpanan();
 
   useEffect(() => {
@@ -29,34 +34,49 @@ export default function App() {
   useEffect(() => {
     window.scrollTo(0, 0);
     document.title = kasus ? `${kasus.judul} | Berkas Buntu` : 'Berkas Buntu';
-  }, [kasus, layar]);
+  }, [kasus, level, layar]);
 
   const bukaKasus = (k) => {
     // Susunan bukti diacak setiap laci dibuka. Kasus yang sudah dijawab dimulai dari awal.
     ubahKasus(k.id, (s) => ({ ...(s.terkunci ? KASUS_BARU : {}), urut: acak(k.bukti.length) }));
+    bunyikan('map');
     pergi(`/kasus/${k.id}`);
   };
 
-  if (!kasus) return <PilihLevel selesai={data.selesai} bukaKasus={bukaKasus} />;
+  return (
+    <>
+      <TombolSuara />
+      {isiLayar()}
+    </>
+  );
 
-  const status = { ...KASUS_BARU, ...data.kasus[kasus.id] };
-  const urutSah = status.urut?.length === kasus.bukti.length;
-  const kunci = jawaban[kasus.id];
-  const umum = {
-    kasus,
-    status,
-    bukti: (urutSah ? status.urut : kasus.bukti.map((_, i) => i)).map((i) => kasus.bukti[i]),
-    ubah: (u) => ubahKasus(kasus.id, u),
-  };
+  function isiLayar() {
+    if (level) return <PilihKasus level={level} data={data} bukaKasus={bukaKasus} />;
+    if (!kasus) return <PilihLevel selesai={data.selesai} />;
 
-  if (layar === 'tuduh') {
-    const kunciJawaban = () => {
-      umum.ubah({ terkunci: true });
-      if (status.orang === kunci.pelaku) tandaiSelesai(kasus.id);
-      pergi(`/kasus/${kasus.id}/hasil`);
+    const status = { ...KASUS_BARU, ...data.kasus[kasus.id] };
+    const urutSah = status.urut?.length === kasus.bukti.length;
+    const kunci = jawaban[kasus.id];
+    const levelKasus = LEVEL.find((l) => l.kasus.includes(kasus));
+    const umum = {
+      level: levelKasus,
+      kasus,
+      status,
+      bukti: (urutSah ? status.urut : kasus.bukti.map((_, i) => i)).map((i) => kasus.bukti[i]),
+      ubah: (u) => ubahKasus(kasus.id, u),
     };
-    return <Tuduhan {...umum} kunciJawaban={kunciJawaban} />;
+
+    if (layar === 'tuduh') {
+      const kunciJawaban = () => {
+        umum.ubah({ terkunci: true });
+        if (status.orang === kunci.pelaku) tandaiSelesai(kasus.id);
+        bunyikan('cap');
+        bunyikan(status.orang === kunci.pelaku ? 'benar' : 'salah');
+        pergi(`/kasus/${kasus.id}/hasil`);
+      };
+      return <Tuduhan {...umum} kunciJawaban={kunciJawaban} />;
+    }
+    if (layar === 'hasil' && status.terkunci) return <Hasil {...umum} kunci={kunci} bukaKasus={bukaKasus} />;
+    return <Meja key={kasus.id} {...umum} />;
   }
-  if (layar === 'hasil' && status.terkunci) return <Hasil {...umum} kunci={kunci} />;
-  return <Meja {...umum} />;
 }

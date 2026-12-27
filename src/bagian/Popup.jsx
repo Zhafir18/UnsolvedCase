@@ -1,5 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { FOTO } from '../data/foto.js';
+import { bunyikan } from '../suara.js';
+import Cctv from './Cctv.jsx';
+import Kaset from './Kaset.jsx';
 
 // <dialog> bawaan browser sudah mengurus fokus dan tombol Escape.
 function Dialog({ label, tutup, children }) {
@@ -40,7 +43,9 @@ export function PopupIsi({ bukti, bukaFoto, tutup }) {
         </div>
       )}
       <div className={amplop ? 'dokumen dari-amplop' : 'dokumen'}>
-        {bukti.benda && (
+        {bukti.video && <Cctv video={bukti.video} nama={bukti.nama} />}
+        {bukti.rekaman && <Kaset src={bukti.rekaman} />}
+        {bukti.benda && !bukti.rekaman && (
           <div className="dokumen-benda">
             <img src={`/gambar/o-${bukti.benda}.svg`} alt="" />
           </div>
@@ -53,7 +58,7 @@ export function PopupIsi({ bukti, bukaFoto, tutup }) {
             Perbesar foto
           </button>
         )}
-        <button className="tombol gelap" onClick={tutup}>{amplop ? 'Kembalikan ke amplop' : 'Letakkan kembali'}</button>
+        <button className="tombol gelap" onClick={tutup}>{amplop ? 'Kembalikan ke amplop' : bukti.video ? 'Matikan layar' : 'Letakkan kembali'}</button>
       </div>
     </Dialog>
   );
@@ -72,7 +77,7 @@ export function PopupFoto({ foto, tutup }) {
           <div className="foto-belakang" aria-hidden={!balik}>{foto.back}</div>
         </div>
         <div className="dua-tombol">
-          <button className="tombol kuning" onClick={() => setBalik(!balik)}>{balik ? 'Lihat bagian depan' : 'Balik foto'}</button>
+          <button className="tombol kuning" onClick={() => { bunyikan('balik'); setBalik(!balik); }}>{balik ? 'Lihat bagian depan' : 'Balik foto'}</button>
           <button className="tombol terang" onClick={tutup}>Letakkan foto</button>
         </div>
       </div>

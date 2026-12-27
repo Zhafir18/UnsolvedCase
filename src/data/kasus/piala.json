@@ -1,0 +1,132 @@
+{
+  "id": "piala",
+  "level": "Mudah",
+  "judul": "Lemari Piala Kosong",
+  "tanya": "Siapa yang mengambil piala?",
+  "cerita": "Piala emas sekolah lenyap dari lemari kaca, sehari sebelum upacara penyerahan. Pukul 15.00 masih ada. Pukul 17.00 lemarinya kosong.",
+  "orang": [
+    {
+      "id": "dimas",
+      "nama": "Dimas",
+      "kerja": "kapten basket",
+      "alibi": "\"Saya latihan di lapangan sore itu.\""
+    },
+    {
+      "id": "lestari",
+      "nama": "Bu Lestari",
+      "kerja": "guru olahraga",
+      "alibi": "\"Saya rapat sampai jam lima.\""
+    },
+    {
+      "id": "karyo",
+      "nama": "Pak Karyo",
+      "kerja": "penjaga sekolah",
+      "alibi": "\"Saya memotong rumput di belakang.\""
+    },
+    {
+      "id": "nadia",
+      "nama": "Nadia",
+      "kerja": "ketua OSIS",
+      "alibi": "\"Saya menyiapkan acara, tidak lewat lorong itu.\""
+    }
+  ],
+  "bukti": [
+    {
+      "jenis": "amplop",
+      "nama": "Laporan lemari",
+      "body": "15.00  Piala ada, dilihat kepala sekolah.\n17.00  Lemari kosong.\n\nKaca utuh. Lemari dibuka dengan kunci dan dikunci kembali."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Buku pinjam kunci",
+      "body": "15.40  Gudang bola, dipinjam Dimas\n16.05  Lemari piala, \"disuruh Bu Lestari\"\n16.30  Lemari piala, dikembalikan\n\nKolom nama peminjam pukul 16.05 kosong."
+    },
+    {
+      "jenis": "video",
+      "nama": "Kamera lorong",
+      "video": {
+        "latar": "sekolah",
+        "mulai": "16:09:40",
+        "laju": 4,
+        "durasi": 20,
+        "aktor": [
+          {
+            "baju": "#c23b2e",
+            "kepala": "tudung",
+            "jalur": [
+              [
+                2,
+                -60
+              ],
+              [
+                9,
+                420
+              ],
+              [
+                13,
+                420
+              ],
+              [
+                19,
+                -80
+              ]
+            ],
+            "bawa": "kotak",
+            "bawaDari": 13,
+            "nomor": "7"
+          }
+        ],
+        "sampai": 12
+      },
+      "body": "Lorong lemari piala, pukul 16.10. Seseorang berjaket basket merah nomor 7 dan bertudung datang, lalu kembali sambil membawa kotak."
+    },
+    {
+      "jenis": "foto",
+      "nama": "Latihan basket, 16.15",
+      "foto": "basket"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Barang hilang",
+      "body": "Papan pengumuman, hari Selasa:\n\n\"HILANG: jaket basket merah nomor 7. Terakhir ditaruh di ruang OSIS. Hubungi Dimas.\""
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Nota bengkel",
+      "body": "Bengkel Las Maju\n\nBarang: piala, gagang patah\nDiantar: 16.50\nDiambil: Jumat\n\nHubungi: 0812 0000 417\n\"Tolong jangan telepon ke sekolah.\""
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Kontak panitia",
+      "body": "Dimas          0812 0000 229\nBu Lestari     0812 0000 610\nPak Karyo      0812 0000 385\nNadia          0812 0000 417"
+    },
+    {
+      "jenis": "benda",
+      "nama": "Keterangan Bu Lestari",
+      "benda": "kaset",
+      "body": "Direkam di ruang guru\n\n\"Saya tidak pernah menyuruh siapa pun mengambil kunci lemari. Saya rapat. Jam empat lebih itu saya masih berdebat soal anggaran.\"",
+      "rekaman": "/suara/piala.mp3"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Notulen rapat guru",
+      "body": "Mulai 15.30, selesai 17.00\n\nBu Lestari berbicara pada 15.50, 16.10, dan 16.35.\nTidak ada peserta yang keluar ruangan."
+    },
+    {
+      "jenis": "foto",
+      "nama": "Lemari piala, 17.05",
+      "foto": "lemari"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Pesan OSIS",
+      "body": "Nadia, 16.55:\n\n\"Gladi resik besok pagi batal. Jangan tanya kenapa. Pokoknya upacara tetap jalan hari Sabtu.\""
+    },
+    {
+      "jenis": "benda",
+      "nama": "Gunting rumput",
+      "benda": "gunting",
+      "body": "Milik Pak Karyo, tertinggal di dekat lorong.\n\nRumput basah masih menempel. Lapangan belakang selesai dipotong pukul 16.45."
+    }
+  ]
+}

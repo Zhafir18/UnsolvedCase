@@ -1,0 +1,121 @@
+{
+  "id": "vila",
+  "level": "Sedang",
+  "judul": "Hantu Vila Cemara",
+  "tanya": "Siapa dalang di balik hantu vila?",
+  "cerita": "Pukul 01.10, suara hantu membuat semua penghuni vila di gunung lari ke halaman. Saat mereka kembali, kotak uang di ruang tamu sudah kosong.",
+  "orang": [
+    {
+      "id": "wati",
+      "nama": "Bu Wati",
+      "kerja": "penjaga vila",
+      "alibi": "\"Saya yang pertama lari keluar.\""
+    },
+    {
+      "id": "jefri",
+      "nama": "Jefri",
+      "kerja": "tamu",
+      "alibi": "\"Saya mengejar suara itu ke belakang vila.\""
+    },
+    {
+      "id": "nining",
+      "nama": "Nining",
+      "kerja": "tamu",
+      "alibi": "\"Saya ketakutan dan memeluk Bu Wati.\""
+    },
+    {
+      "id": "burhan",
+      "nama": "Pak Burhan",
+      "kerja": "pemilik tanah sebelah",
+      "alibi": "\"Tempat itu memang berhantu. Dari dulu sudah saya bilang.\""
+    }
+  ],
+  "bukti": [
+    {
+      "jenis": "amplop",
+      "nama": "Laporan vila",
+      "body": "01.10  Suara perempuan dari loteng\n01.12  Semua lari ke halaman depan\n01.30  Kembali ke dalam, kotak uang kosong\n\nPintu depan terlihat dari halaman. Tidak ada yang lewat sana."
+    },
+    {
+      "jenis": "benda",
+      "nama": "Suara hantu",
+      "benda": "kaset",
+      "body": "Terekam ponsel Nining, pukul 01.11\n\n\"Pergi. Pergi dari sini. Rumah ini bukan milik kalian.\"",
+      "rekaman": "/suara/vila.mp3"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Peta daerah",
+      "body": "Vila Cemara, ketinggian 1.400 meter\n\nJalan raya terdekat: 6 km\nRel kereta terdekat: 38 km\nPemukiman terdekat: 2 km"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Daftar tamu",
+      "body": "Kamar 2  Jefri, Jalan Pinggir Rel 4\nKamar 3  Nining, Jalan Pantai Indah 9\n\nKeduanya datang pukul 18.00."
+    },
+    {
+      "jenis": "video",
+      "nama": "Kamera halaman",
+      "video": {
+        "latar": "halamanmalam",
+        "mulai": "01:14:40",
+        "laju": 4,
+        "durasi": 20,
+        "aktor": [
+          {
+            "kepala": "hantu",
+            "jalur": [
+              [
+                2,
+                60,
+                -20
+              ],
+              [
+                17,
+                600,
+                -20
+              ]
+            ]
+          }
+        ]
+      },
+      "body": "Halaman samping, pukul 01.15. Sosok putih melintas lurus di antara dua pohon tanpa menggerakkan kaki. Kecepatannya tidak berubah sama sekali."
+    },
+    {
+      "jenis": "foto",
+      "nama": "Halaman, 01.16",
+      "foto": "kain"
+    },
+    {
+      "jenis": "benda",
+      "nama": "Pengeras suara",
+      "benda": "speaker",
+      "body": "Ditemukan di loteng, masih hangat.\n\nStiker: \"Milik karaoke Vila Cemara, Bu Wati\"."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Buku pinjam barang",
+      "body": "Kamis\n19.00  Pengeras suara kecil, kamar 2\n19.10  Selimut tambahan, kamar 3\n20.00  Termos, kamar 3"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Tawaran Burhan",
+      "body": "Kepada pemilik vila:\n\n\"Tempat berhantu tidak akan laku. Jual saja kepada saya, setengah harga.\""
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Buku ronda",
+      "body": "Pos ronda desa\n\n00.30 sampai 02.00  Burhan, main catur dengan dua warga\n\nPos ronda berjarak 2 km dari vila."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Pesan Nining",
+      "body": "Kepada kakaknya, siang hari:\n\n\"Aku butuh uang minggu ini. Apa saja akan kulakukan.\"\n\nBalasan 20.15: \"Sudah kutransfer.\""
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Catatan jemuran",
+      "body": "Tulisan tangan Bu Wati:\n\n\"Tali jemuran putus lagi? Kemarin masih terpasang di belakang. Seprai putih juga kurang satu.\""
+    }
+  ]
+}

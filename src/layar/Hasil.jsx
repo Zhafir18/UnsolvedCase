@@ -1,9 +1,11 @@
 import { pergi } from '../alamat.js';
+import { bunyikan } from '../suara.js';
 
-export default function Hasil({ kasus, status, kunci, ubah }) {
+export default function Hasil({ kasus, level, status, kunci, ubah, bukaKasus }) {
   const benar = status.orang === kunci.pelaku;
   const tepat = benar && status.bukti === kunci.kunci;
   const terbuka = benar || status.menyerah;
+  const berikut = level.kasus[level.kasus.indexOf(kasus) + 1];
   const pelaku = kasus.orang.find((o) => o.id === kunci.pelaku);
 
   let judul = 'Bukan dia pelakunya';
@@ -43,11 +45,14 @@ export default function Hasil({ kasus, status, kunci, ubah }) {
         )}
         <div className="dua-tombol">
           {terbuka ? (
-            <button className="tombol gelap" onClick={() => pergi('/')}>Pilih kasus lain</button>
+            <>
+              <button className="tombol garis" onClick={() => { bunyikan('map'); pergi(`/level/${level.id}`); }}>Pilih kasus lain</button>
+              {berikut && <button className="tombol gelap" onClick={() => bukaKasus(berikut)}>Kasus berikutnya</button>}
+            </>
           ) : (
             <>
-              <button className="tombol merah-isi" onClick={() => { ubah({ terkunci: false }); pergi(`/kasus/${kasus.id}`); }}>Periksa bukti lagi</button>
-              <button className="tombol garis" onClick={() => ubah({ menyerah: true })}>Menyerah, lihat jawaban</button>
+              <button className="tombol merah-isi" onClick={() => { bunyikan('kertas'); ubah({ terkunci: false }); pergi(`/kasus/${kasus.id}`); }}>Periksa bukti lagi</button>
+              <button className="tombol garis" onClick={() => { bunyikan('kertas'); ubah({ menyerah: true }); }}>Menyerah, lihat jawaban</button>
             </>
           )}
         </div>

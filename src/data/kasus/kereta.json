@@ -1,0 +1,110 @@
+{
+  "id": "kereta",
+  "level": "Sedang",
+  "judul": "Penumpang Gerbong 4",
+  "tanya": "Siapa yang membawa kabur permata?",
+  "cerita": "Harun, kurir permata, naik kereta malam pukul 22.00. Saat kereta tiba pukul 05.10, kursinya kosong dan kopernya hilang. Kereta tidak berhenti di tengah jalan.",
+  "orang": [
+    {
+      "id": "harun",
+      "nama": "Harun",
+      "kerja": "kurir",
+      "alibi": "\"Saya korban, bukan pencuri.\""
+    },
+    {
+      "id": "rini",
+      "nama": "Rini",
+      "kerja": "kondektur",
+      "alibi": "\"Sejak 01.30 saya bersama masinis.\""
+    },
+    {
+      "id": "galih",
+      "nama": "Galih",
+      "kerja": "penumpang 4B",
+      "alibi": "\"Saya tidur. Bangun-bangun kursi sebelah kosong.\""
+    },
+    {
+      "id": "joko",
+      "nama": "Joko",
+      "kerja": "petugas restorasi",
+      "alibi": "\"Restorasi tutup, saya tidur sampai pagi.\""
+    }
+  ],
+  "bukti": [
+    {
+      "jenis": "amplop",
+      "nama": "Daftar penumpang",
+      "body": "4A  Harun\n4B  Galih\n5C  \"H. Santosa\", tunai, dibeli hari itu juga\n\nPetugas loket: pembeli 5C bertopi, wajahnya tidak terlihat."
+    },
+    {
+      "jenis": "foto",
+      "nama": "Kursi 4A, 01.20",
+      "foto": "kursi"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Catatan kondektur",
+      "body": "23.40  4A terisi. 4B terisi. 5C kosong.\n01.15  4A kosong. 4B tidur. 5C terisi, bertopi.\n01.30  Rini masuk kabin masinis.\n05.20  Rini keluar kabin. Dibenarkan masinis."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Data kurir",
+      "body": "Nama: HARUN\nMasa kerja: 11 tahun\nMembawa: satu koper merah berisi permata",
+      "foto": "kurir"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Polis asuransi",
+      "body": "Isi: satu koper permata\nNilai: tiga kali harga pasar\nDibuat: enam hari sebelum perjalanan\nPenerima manfaat: HARUN"
+    },
+    {
+      "jenis": "foto",
+      "nama": "Peron tujuan, 05.10",
+      "foto": "peron"
+    },
+    {
+      "jenis": "foto",
+      "nama": "Kru malam itu",
+      "foto": "kru"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Surat pembeli",
+      "body": "Kepada Harun,\n\nSesuai kontrak, barang wajib diasuransikan tiga kali harga pasar atas nama pembawa. Tanpa itu, pesanan kami batalkan."
+    },
+    {
+      "jenis": "benda",
+      "nama": "Kesaksian Harun",
+      "benda": "kaset",
+      "body": "\"Ada yang mengetuk kursi saya, katanya ada telepon di belakang. Saya ikut. Sesudah itu gelap.\n\nWaktu pintunya dibuka orang, sudah pagi. Leher saya kedinginan.\"",
+      "rekaman": "/suara/kereta.mp3"
+    },
+    {
+      "jenis": "benda",
+      "nama": "Kunci bagasi",
+      "benda": "kunci",
+      "body": "Kunci gudang bagasi, gerbong 7.\nDitemukan di bak cuci restorasi.\n\nGudang terkunci dari luar saat Harun ditemukan pukul 06.00.\nPemegang kunci: semua kru."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Nota restorasi",
+      "body": "23.10  Mi goreng, 4B\n00.10  Dua teh, 4A dan 4B\n00.40  Tutup\n05.45  Buka kembali. Seharusnya 05.00."
+    },
+    {
+      "jenis": "benda",
+      "nama": "Topi hitam",
+      "benda": "topi",
+      "body": "Ditemukan di tempat sampah stasiun tujuan.\n\nLabel di dalamnya:\n\"CADANGAN 2, CUCI DI DEPO\""
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Pesan Galih",
+      "body": "Dikirim 22.40:\n\n\"Orang di sebelahku bawa koper permata. Nilainya gila. Kalau hilang, aku yang pertama dicurigai, haha.\""
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Laporan stasiun",
+      "body": "05.10  Satu orang turun dari gerbong 5, langsung ke pintu keluar.\n05.14  Pintu gerbong 4 macet. Penumpang 4B dibantu keluar.\n05.25  Kondektur melapor ada penumpang hilang."
+    }
+  ]
+}

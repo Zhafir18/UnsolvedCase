@@ -17,9 +17,13 @@ Di Vercel, pilih **Add New > Project**, impor repo ini, lalu klik **Deploy**. Vi
 
 ## Menambah atau mengubah kasus
 
-- `src/data/kasus.js`: cerita, tersangka, dan barang bukti. Nama bukti dalam satu kasus tidak boleh sama.
+- `src/data/kasus/<id>.json`: cerita, tersangka, dan barang bukti. Nama bukti dalam satu kasus tidak boleh sama.
+- `src/data/index.js`: daftar dan urutan kasus di tiap level.
 - `src/data/jawaban.json` (bocoran): pelaku, bukti kunci, kronologi, dan petunjuk jebakan.
 - `src/data/foto.js`: foto beserta tulisan di baliknya.
-- `public/gambar`: `f-` untuk foto, `p-` untuk potret tersangka, `o-` untuk benda.
+- `public/gambar`: `f-` untuk foto, `p-` untuk potret tersangka, `o-` untuk benda, `l-` untuk lokasi CCTV.
+- `public/suara`: rekaman kaset, satu berkas per kasus. Suaranya buatan komputer.
+
+Jenis bukti: `amplop`, `foto`, `benda` (tambahkan `rekaman` untuk kaset), dan `video` (animasi CCTV yang digambar dari data).
 
 Jawaban disamarkan saat build, tetapi tanpa backend tetap bisa dibongkar oleh yang berniat.

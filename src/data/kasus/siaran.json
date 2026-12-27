@@ -1,0 +1,125 @@
+{
+  "id": "siaran",
+  "level": "Mudah",
+  "judul": "Siaran Tengah Malam",
+  "tanya": "Siapa yang mencuri pita wawancara?",
+  "cerita": "Pita wawancara penting hilang dari rak Radio Angkasa pada Senin malam, beberapa jam sebelum diputar. Malam itu hanya sedikit orang di gedung.",
+  "orang": [
+    {
+      "id": "citra",
+      "nama": "Citra",
+      "kerja": "narasumber",
+      "alibi": "\"Saya pulang sebelum tengah malam.\""
+    },
+    {
+      "id": "yudha",
+      "nama": "Yudha",
+      "kerja": "penyiar",
+      "alibi": "\"Saya siaran langsung. Seluruh kota mendengar saya.\""
+    },
+    {
+      "id": "fitri",
+      "nama": "Fitri",
+      "kerja": "produser",
+      "alibi": "\"Saya keluar makan.\""
+    },
+    {
+      "id": "anton",
+      "nama": "Anton",
+      "kerja": "teknisi",
+      "alibi": "\"Saya di atap, membetulkan pemancar.\""
+    }
+  ],
+  "bukti": [
+    {
+      "jenis": "amplop",
+      "nama": "Laporan studio",
+      "body": "Senin 23.50  Pita ada di rak.\nSelasa 00.30  Pita hilang.\n\nRak berada di lorong, sepuluh langkah dari ruang siar."
+    },
+    {
+      "jenis": "benda",
+      "nama": "Siaran pukul 00.05",
+      "benda": "kaset",
+      "body": "Rekaman siaran Senin malam menuju Selasa, pukul 00.05 sampai 00.25\n\n\"Selamat malam, pendengar setia. Yudha menemani Anda, langsung dari studio. Di luar jendela saya hujan deras sekali, petirnya bersahutan. Jangan ke mana-mana, tetap di Radio Angkasa.\"",
+      "rekaman": "/suara/siaran.mp3"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Laporan cuaca",
+      "body": "Minggu malam   Hujan deras dan petir, 22.00 sampai 01.00\nSenin malam    Cerah, tidak ada hujan\nSelasa         Cerah"
+    },
+    {
+      "jenis": "video",
+      "nama": "Kamera lorong siar",
+      "video": {
+        "latar": "lorongradio",
+        "mulai": "00:11:40",
+        "laju": 4,
+        "durasi": 20,
+        "aktor": [
+          {
+            "baju": "#23262c",
+            "kepala": "tudung",
+            "jalur": [
+              [
+                2,
+                700
+              ],
+              [
+                8,
+                300
+              ],
+              [
+                12,
+                300
+              ],
+              [
+                18,
+                720
+              ]
+            ],
+            "bawa": "kaset",
+            "bawaDari": 12
+          }
+        ]
+      },
+      "body": "Lorong rak pita, pukul 00.12. Seseorang berjaket hitam datang dari arah ruang siar, mengambil sesuatu dari rak, lalu kembali ke arah yang sama."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Buku tamu",
+      "body": "Citra\nMasuk 22.00\nKeluar 23.20\n\nDiantar satpam sampai naik taksi."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Pesan Citra",
+      "body": "Kepada produser, 23.40:\n\n\"Saya berubah pikiran. Tolong jangan putar wawancara itu. Saya bisa kehilangan pekerjaan.\""
+    },
+    {
+      "jenis": "foto",
+      "nama": "Ruang siar, 00.15",
+      "foto": "studio"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Nota warung",
+      "body": "Warung Tenda Sari\n\nMeja 3: Fitri dan dua kru\n00.02 sampai 00.40\n\nPembayaran memakai kartu."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Log pintu atap",
+      "body": "Kartu teknisi: ANTON\n23.55  Buka\n00.34  Buka\n\nTidak ada pintu lain menuju atap."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Tawaran kerja",
+      "body": "Dari stasiun saingan:\n\n\"Posisi penyiar utama menunggu Anda. Bawalah sesuatu yang bisa membuat pendengar pindah ke kami.\"\n\nTanpa nama penerima."
+    },
+    {
+      "jenis": "benda",
+      "nama": "Kaset cadangan",
+      "benda": "kasetkosong",
+      "body": "Ditemukan di laci ruang siar.\n\nLabel: \"CADANGAN, Minggu malam, 20 menit\"\nIsinya sudah dihapus."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "kucing",
+  "level": "Mudah",
+  "judul": "Kucing Nyonya Hasan",
+  "tanya": "Siapa yang membawa pergi si Putih?",
+  "cerita": "Si Putih, kucing juara milik Nyonya Hasan, menghilang dari rumah pada siang yang hujan. Besok ia seharusnya ikut lomba besar.",
+  "orang": [
+    {
+      "id": "tono",
+      "nama": "Tono",
+      "kerja": "sopir",
+      "alibi": "\"Saya mengantar Nyonya siang itu.\""
+    },
+    {
+      "id": "inah",
+      "nama": "Bi Inah",
+      "kerja": "asisten rumah",
+      "alibi": "\"Saya sedang ke pasar.\""
+    },
+    {
+      "id": "vera",
+      "nama": "Vera",
+      "kerja": "pemilik kucing saingan",
+      "alibi": "\"Saya di salon berjam-jam.\""
+    },
+    {
+      "id": "raka",
+      "nama": "Raka",
+      "kerja": "cucu Nyonya Hasan",
+      "alibi": "\"Saya di sekolah sampai jam tiga. Lagi pula saya alergi kucing.\""
+    }
+  ],
+  "bukti": [
+    {
+      "jenis": "amplop",
+      "nama": "Laporan rumah",
+      "body": "13.00  Si Putih tidur di kursi jendela.\n14.30  Nyonya Hasan pulang, si Putih tidak ada.\n\nPagar depan terkunci. Pintu samping hanya dirapatkan."
+    },
+    {
+      "jenis": "foto",
+      "nama": "Kursi jendela",
+      "foto": "kursikucing"
+    },
+    {
+      "jenis": "video",
+      "nama": "Kamera samping",
+      "video": {
+        "latar": "hujan",
+        "mulai": "13:24:40",
+        "laju": 4,
+        "durasi": 20,
+        "aktor": [
+          {
+            "baju": "#e0b02c",
+            "kepala": "tudungkuning",
+            "jalur": [
+              [
+                2,
+                700
+              ],
+              [
+                9,
+                380
+              ],
+              [
+                12,
+                380
+              ],
+              [
+                19,
+                -70
+              ]
+            ],
+            "bawa": "keranjang"
+          }
+        ]
+      },
+      "body": "Halaman samping, pukul 13.25, hujan deras. Seseorang memakai jas hujan kuning keluar membawa keranjang rotan. Ia berhenti sebentar dan menutupi keranjang itu."
+    },
+    {
+      "jenis": "benda",
+      "nama": "Jas hujan kuning",
+      "benda": "jas",
+      "body": "Digantung kembali di dapur, masih basah.\n\nMilik Bi Inah, tetapi biasa dipakai siapa saja di rumah."
+    },
+    {
+      "jenis": "foto",
+      "nama": "Pasar, 13.20",
+      "foto": "pasarhujan"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Catatan tol",
+      "body": "Mobil Nyonya Hasan\n\n13.12  Gerbang Timur\n14.18  Gerbang Timur\n\nPengemudi: Tono. Penumpang: Nyonya Hasan."
+    },
+    {
+      "jenis": "benda",
+      "nama": "Pesan suara Vera",
+      "benda": "kaset",
+      "body": "Diterima dua hari sebelum lomba\n\n\"Nikmati saja pialamu yang lama, Nyonya. Tahun ini kucingmu tidak akan naik panggung.\"",
+      "rekaman": "/suara/kucing.mp3"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Nota salon",
+      "body": "Pelanggan: Vera\nMasuk  12.30\nKeluar 15.05\n\nCat rambut, keriting, kuku."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Nota apotek",
+      "body": "Kemarin, 16.10\n\nObat alergi, 3 strip\nMasker, 1 kotak\n\nCatatan kasir: pembeli remaja, minta yang tidak bikin mengantuk."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Surat izin sekolah",
+      "body": "Nama: RAKA\nPulang pukul 12.30\nAlasan: tidak enak badan\n\nDijemput: pulang sendiri."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Kartu klinik hewan",
+      "body": "14.05  Kucing betina putih\n\nHasil: sedang mengandung, jangan dibawa bepergian atau ikut lomba.\n\nPengantar: remaja laki-laki berkacamata, bersin terus. Kucing dititipkan tiga hari."
+    }
+  ]
+}

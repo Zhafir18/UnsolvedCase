@@ -1,0 +1,134 @@
+{
+  "id": "topeng",
+  "level": "Sedang",
+  "judul": "Pesta Seribu Topeng",
+  "tanya": "Siapa yang mengambil kalung?",
+  "cerita": "Kalung berlian tuan rumah hilang dari kamar rias di tengah pesta topeng. Seorang saksi yakin melihat tamu bertopeng burung masuk ke sana.",
+  "orang": [
+    {
+      "id": "arman",
+      "nama": "Arman",
+      "kerja": "tuan rumah",
+      "alibi": "\"Saya menemani tamu sepanjang pesta.\""
+    },
+    {
+      "id": "lidya",
+      "nama": "Lidya",
+      "kerja": "tamu bertopeng burung",
+      "alibi": "\"Saya pusing dan berbaring di ruang medis.\""
+    },
+    {
+      "id": "bagas",
+      "nama": "Bagas",
+      "kerja": "pesulap",
+      "alibi": "\"Saya di panggung, ditonton seratus orang.\""
+    },
+    {
+      "id": "sekar",
+      "nama": "Sekar",
+      "kerja": "pelayan",
+      "alibi": "\"Saya di dapur menyiapkan hidangan.\""
+    }
+  ],
+  "bukti": [
+    {
+      "jenis": "amplop",
+      "nama": "Laporan pesta",
+      "body": "22.15  Kalung dilepas dan ditaruh di kamar rias.\n22.50  Kalung hilang.\n\nSaksi: \"Orangnya bertopeng burung biru.\""
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Daftar topeng",
+      "body": "Singa      Arman\nBurung     Lidya\nHarimau    Bagas\nPolos      semua pelayan"
+    },
+    {
+      "jenis": "video",
+      "nama": "Kamera lorong rias",
+      "video": {
+        "latar": "lorongpesta",
+        "mulai": "22:31:40",
+        "laju": 4,
+        "durasi": 20,
+        "aktor": [
+          {
+            "baju": "#1c1f26",
+            "kepala": "burung",
+            "jalur": [
+              [
+                2,
+                -60
+              ],
+              [
+                8,
+                430
+              ]
+            ]
+          },
+          {
+            "baju": "#1c1f26",
+            "kepala": "burung",
+            "jalur": [
+              [
+                13,
+                430
+              ],
+              [
+                19,
+                -70
+              ]
+            ]
+          }
+        ]
+      },
+      "body": "Lorong kamar rias, pukul 22.32. Seseorang bertopeng burung biru dan berjas hitam masuk ke kamar rias, lalu keluar tidak lama kemudian."
+    },
+    {
+      "jenis": "foto",
+      "nama": "Pertunjukan sulap, 22.30",
+      "foto": "sulap"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Kontrak pesulap",
+      "body": "Pertunjukan: 22.20 sampai 22.50\nHonor: satu orang\nKonsumsi: DUA orang\n\nPermintaan khusus: \"Meja alat di sisi kiri. Saya kidal, semua trik memakai tangan kiri.\""
+    },
+    {
+      "jenis": "benda",
+      "nama": "Kesaksian Lidya",
+      "benda": "kaset",
+      "body": "Direkam malam itu juga\n\n\"Kepala saya berputar, jadi topeng saya lepas dan saya taruh di meja luar. Waktu saya ambil lagi, letaknya sudah berubah.\"",
+      "rekaman": "/suara/topeng.mp3"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Catatan ruang medis",
+      "body": "22.25  Lidya masuk, tekanan darah rendah\n22.50  Lidya diizinkan kembali\n\nPerawat tidak meninggalkan ruangan."
+    },
+    {
+      "jenis": "foto",
+      "nama": "Bersama tamu, 22.33",
+      "foto": "tamupesta"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Catatan dapur",
+      "body": "22.20 sampai 22.45  Sekar menata 60 piring\n\nParaf kepala dapur: \"Tidak ke mana-mana, saya awasi sendiri.\""
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Polis kalung",
+      "body": "Pemilik: Arman\nDiasuransikan: bulan lalu\nNilai: naik dua kali lipat"
+    },
+    {
+      "jenis": "benda",
+      "nama": "Sarung tangan putih",
+      "benda": "sarung",
+      "body": "Ditemukan di bawah meja kamar rias.\n\nHanya sebelah kiri. Ada sisa bedak di ujung jari, seperti yang dipakai untuk trik kartu."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Pesan Sekar",
+      "body": "Kepada adiknya, 21.50:\n\n\"Sabar. Setelah malam ini utang kita lunas.\"\n\nHonor lembur Sekar malam itu: tiga kali lipat."
+    }
+  ]
+}

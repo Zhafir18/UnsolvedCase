@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { FOTO } from '../data/foto.js';
 import { pergi } from '../alamat.js';
+import { bunyikan } from '../suara.js';
 import { PopupFoto, PopupIsi } from '../bagian/Popup.jsx';
 
 const MIRING = [-3, 3, 1.5, 2.5, 2, -2, -1.5, -2.5];
@@ -22,6 +23,12 @@ function Barang({ b, i, dilihat, klik }) {
           {b.nama}
         </button>
       )}
+      {b.jenis === 'video' && (
+        <button className="monitor angkat" onClick={klik}>
+          <img src={`/gambar/l-${b.video.latar}.svg`} alt="" />
+          <span className="label">{b.nama}</span>
+        </button>
+      )}
       {b.jenis === 'benda' && (
         <button className="kantong angkat" onClick={klik}>
           <img src={`/gambar/o-${b.benda}.svg`} alt="" />
@@ -33,12 +40,13 @@ function Barang({ b, i, dilihat, klik }) {
   );
 }
 
-export default function Meja({ kasus, status, bukti, ubah }) {
+export default function Meja({ kasus, level, status, bukti, ubah }) {
   const [isi, setIsi] = useState(null);
   const [foto, setFoto] = useState(null);
 
   const periksa = (b) => {
     ubah((s) => ({ dilihat: s.dilihat.includes(b.nama) ? s.dilihat : [...s.dilihat, b.nama] }));
+    bunyikan({ amplop: 'amplop', foto: 'foto', video: 'monitor', benda: b.rekaman ? 'tombolKaset' : 'kantong' }[b.jenis]);
     if (b.jenis === 'foto') setFoto(b.foto);
     else setIsi(b);
   };
@@ -46,9 +54,9 @@ export default function Meja({ kasus, status, bukti, ubah }) {
   return (
     <main className="meja">
       <div className="bilah">
-        <button className="tombol gelap" onClick={() => pergi('/')}>Lemari arsip</button>
+        <button className="tombol gelap" onClick={() => { bunyikan('map'); pergi(`/level/${level.id}`); }}>Tutup berkas</button>
         <div className="hitung" role="status">{status.dilihat.length} dari {bukti.length} bukti</div>
-        <button className="tombol merah-isi" onClick={() => pergi(`/kasus/${kasus.id}/tuduh`)}>Tunjuk pelaku</button>
+        <button className="tombol merah-isi" onClick={() => { bunyikan('kertas'); pergi(`/kasus/${kasus.id}/tuduh`); }}>Tunjuk pelaku</button>
       </div>
 
       <div className="meja-isi">
@@ -91,8 +99,8 @@ export default function Meja({ kasus, status, bukti, ubah }) {
         ))}
       </div>
 
-      {isi && <PopupIsi bukti={isi} bukaFoto={setFoto} tutup={() => setIsi(null)} />}
-      {foto && <PopupFoto foto={FOTO[foto]} tutup={() => setFoto(null)} />}
+      {isi && <PopupIsi bukti={isi} bukaFoto={(f) => { bunyikan('foto'); setFoto(f); }} tutup={() => { bunyikan('kertas'); setIsi(null); }} />}
+      {foto && <PopupFoto foto={FOTO[foto]} tutup={() => { bunyikan('kertas'); setFoto(null); }} />}
     </main>
   );
 }

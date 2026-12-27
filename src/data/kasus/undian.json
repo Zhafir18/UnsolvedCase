@@ -1,0 +1,144 @@
+{
+  "id": "undian",
+  "level": "Sulit",
+  "judul": "Tiket Sepuluh Miliar",
+  "tanya": "Siapa yang mengambil tiket undian?",
+  "cerita": "Lima orang di Warung Pojok rutin patungan membeli undian. Malam itu nomor mereka keluar. Satu jam kemudian, tiketnya lenyap dari toples.",
+  "orang": [
+    {
+      "id": "ajeng",
+      "nama": "Ajeng",
+      "kerja": "kasir warung",
+      "alibi": "\"Saya melayani pembeli tanpa henti.\""
+    },
+    {
+      "id": "broto",
+      "nama": "Pak Broto",
+      "kerja": "pemilik warung",
+      "alibi": "\"Saya di rapat RT.\""
+    },
+    {
+      "id": "yosep",
+      "nama": "Yosep",
+      "kerja": "pelanggan tetap",
+      "alibi": "\"Jam delapan lewat sepuluh saya di kafe seberang kota. Ini fotonya.\""
+    },
+    {
+      "id": "linda",
+      "nama": "Linda",
+      "kerja": "penjahit",
+      "alibi": "\"Saya mengukur baju pelanggan.\""
+    },
+    {
+      "id": "kiki",
+      "nama": "Kiki",
+      "kerja": "kurir",
+      "alibi": "\"Saya sedang mengantar pesanan.\""
+    }
+  ],
+  "bukti": [
+    {
+      "jenis": "amplop",
+      "nama": "Laporan warung",
+      "body": "19.30  Nomor undian diumumkan, tiket di dalam toples\n20.00  Tiket masih terlihat\n20.30  Toples kosong\n\nToples berada di meja samping, dekat pintu."
+    },
+    {
+      "jenis": "foto",
+      "nama": "Kafe seberang kota",
+      "foto": "kafe"
+    },
+    {
+      "jenis": "video",
+      "nama": "Kamera warung",
+      "video": {
+        "latar": "warung",
+        "mulai": "20:09:40",
+        "laju": 4,
+        "durasi": 20,
+        "aktor": [
+          {
+            "baju": "#3f8a4f",
+            "kepala": "helm",
+            "jalur": [
+              [
+                2,
+                -60
+              ],
+              [
+                8,
+                400
+              ],
+              [
+                12,
+                400
+              ],
+              [
+                18,
+                -70
+              ]
+            ]
+          }
+        ]
+      },
+      "body": "Depan Warung Pojok, pukul 20.10. Seseorang berjaket hijau kurir dan memakai helm mendekati meja samping, lalu pergi dengan tergesa-gesa."
+    },
+    {
+      "jenis": "benda",
+      "nama": "Kesaksian Kiki",
+      "benda": "kaset",
+      "body": "Direkam keesokan harinya\n\n\"Jaket sama helm cadangan saya memang dijemur di samping warung. Pas mau diambil malamnya, sudah tidak ada. Saya pikir ketiup angin.\"",
+      "rekaman": "/suara/undian.mp3"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Riwayat antar Kiki",
+      "body": "19.52  Ambil pesanan, Jalan Melati\n20.11  Serahkan, difoto pelanggan\n20.24  Ambil pesanan berikutnya\n\nJarak dari warung: 6 km."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Rekap kasir",
+      "body": "20.01  Es teh, 2\n20.04  Mi rebus\n20.08  Kopi\n20.10  Rokok\n20.12  Mi goreng, 3\n20.15  Es jeruk\n\nSatu kasir: Ajeng."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Daftar hadir rapat RT",
+      "body": "19.30 sampai 21.00\n\nPak Broto memimpin rapat. Hadir 23 warga.\n\n20.10  Pembahasan iuran sampah, dibuka Pak Broto."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Buku jahitan Linda",
+      "body": "19.45 sampai 20.35\nMengukur seragam satu keluarga, lima orang\n\nDitandatangani pelanggan."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Papan nama kafe",
+      "body": "Kafe seberang kota\n\nBUKA 08.00 sampai 17.00\nSetiap hari, tanpa kecuali\n\nJam dinding kafe dipasang di atas meja kasir."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Daftar patungan",
+      "body": "Ajeng   lunas\nBroto   lunas\nLinda   lunas\nKiki    lunas\nYosep   BELUM BAYAR, nama dicoret\n\nHanya yang lunas mendapat bagian."
+    },
+    {
+      "jenis": "benda",
+      "nama": "Helm hijau",
+      "benda": "helm",
+      "body": "Ditemukan di selokan, dua gang dari warung.\n\nMilik Kiki. Tali dagunya baru saja dipanjangkan."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Pesan Linda",
+      "body": "Kepada temannya, 19.40:\n\n\"KITA MENANG! Kalau uangnya cair aku tutup kios dan pindah ke pantai!\""
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Tagihan Pak Broto",
+      "body": "Sewa warung menunggak empat bulan.\nBatas akhir: akhir bulan ini."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Formulir klaim",
+      "body": "Hari berikutnya, 08.02\nAntrean nomor 1\n\nPengaju: laki-laki, datang sendiri\nAlasan: \"Tiket ini milik saya pribadi.\"\n\nDitunda karena dokumen kurang."
+    }
+  ]
+}

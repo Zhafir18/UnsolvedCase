@@ -1,0 +1,141 @@
+{
+  "id": "mercusuar",
+  "level": "Sulit",
+  "judul": "Mercusuar Padam",
+  "tanya": "Siapa yang mematikan lampu mercusuar?",
+  "cerita": "Pukul 03.10 lampu mercusuar padam selama sepuluh menit. Kapal Bintang Timur kehilangan arah dan kandas di karang. Semua awaknya selamat.",
+  "orang": [
+    {
+      "id": "jala",
+      "nama": "Pak Jala",
+      "kerja": "penjaga mercusuar",
+      "alibi": "\"Saya tertidur. Itu tidak pernah terjadi sebelumnya.\""
+    },
+    {
+      "id": "rosa",
+      "nama": "Rosa",
+      "kerja": "peneliti laut",
+      "alibi": "\"Saya mengukur air di stasiun riset sepanjang malam.\""
+    },
+    {
+      "id": "bram",
+      "nama": "Kapten Bram",
+      "kerja": "nakhoda",
+      "alibi": "\"Saya di anjungan. Lampu itu hilang begitu saja.\""
+    },
+    {
+      "id": "ucok",
+      "nama": "Ucok",
+      "kerja": "nelayan",
+      "alibi": "\"Saya melaut dari tengah malam.\""
+    },
+    {
+      "id": "meri",
+      "nama": "Meri",
+      "kerja": "pemilik gudang",
+      "alibi": "\"Saya menemani ibu di rumah sakit.\""
+    }
+  ],
+  "bukti": [
+    {
+      "jenis": "amplop",
+      "nama": "Laporan mercusuar",
+      "body": "03.10  Lampu padam\n03.16  Kapal kandas\n03.20  Lampu menyala sendiri\n\nSaat itu mercusuar dikelilingi air. Tidak ada perahu yang mendekat."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Tabel pasang surut",
+      "body": "22.10  Pasang tertinggi, 2,1 m\n01.35  Surut terendah, 0,4 m\n05.00  Pasang, 1,9 m\n\nJalan pasir ke mercusuar hanya bisa dilewati saat air di bawah 0,8 m: 00.50 sampai 02.20."
+    },
+    {
+      "jenis": "benda",
+      "nama": "Pewaktu",
+      "benda": "timer",
+      "body": "Ditemukan di dalam kotak listrik mercusuar.\n\nPewaktu dapur yang disambung ke sakelar lampu. Disetel mati 03.10, menyala 03.20."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Buku harian Pak Jala",
+      "body": "\"23.30 minum teh dari termos.\n00.40 mata berat sekali.\nTerbangun 03.30. Demi Tuhan, saya tidak pernah begini.\""
+    },
+    {
+      "jenis": "foto",
+      "nama": "Pantai, 01.40",
+      "foto": "jalur"
+    },
+    {
+      "jenis": "foto",
+      "nama": "Pembagian jaket",
+      "foto": "jaket"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Log pelabuhan",
+      "body": "Perahu Ucok\nBerangkat  00.15\nKembali    04.05\n\nTerpantau radar di selat utara sepanjang malam."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Catatan penelitian Rosa",
+      "body": "Stasiun riset, tinggi air\n\n01.00  1,9 m\n01.30  1,9 m\n02.00  1,8 m\n02.30  1,8 m\n\n\"Diukur langsung di dermaga setiap setengah jam.\""
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Kartu jaga rumah sakit",
+      "body": "Pasien: ibu Meri\nPenunggu: Meri\n\n23.00 sampai 05.00\nPerawat mencatat Meri hadir setiap jam."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Surat Meri",
+      "body": "Kepada pembeli:\n\n\"Kalau ada barang kapal yang terdampar, saya siap menampung semuanya.\"\n\nTertanggal bulan lalu."
+    },
+    {
+      "jenis": "benda",
+      "nama": "Radio kapal",
+      "benda": "kaset",
+      "body": "Saluran darurat, pukul 03.12\n\n\"Mercusuar, mercusuar, di sini Bintang Timur. Lampu kalian hilang. Ulangi, lampu kalian hilang. Kami tidak bisa melihat karangnya!\"",
+      "rekaman": "/suara/mercusuar.mp3"
+    },
+    {
+      "jenis": "video",
+      "nama": "Kamera dermaga",
+      "video": {
+        "latar": "dermaga",
+        "mulai": "02:27:40",
+        "laju": 4,
+        "durasi": 20,
+        "aktor": [
+          {
+            "baju": "#e0b02c",
+            "kepala": "tudungkuning",
+            "jalur": [
+              [
+                2,
+                700
+              ],
+              [
+                11,
+                300
+              ],
+              [
+                19,
+                -70
+              ]
+            ],
+            "bawa": "ember"
+          }
+        ]
+      },
+      "body": "Dermaga stasiun riset, pukul 02.28. Seseorang berjaket kuning berjalan dari arah pantai menuju stasiun, membawa ember kosong. Celananya basah sampai lutut."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Polis kapal",
+      "body": "Kapal: Bintang Timur\nPemegang: perusahaan, bukan nakhoda\n\nJika kandas karena kelalaian, izin nakhoda dicabut."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Surat terumbu",
+      "body": "Kepada dinas pelayaran, ditolak tiga kali:\n\n\"Kalau jalur kapal tidak dipindahkan, terumbu karang ini mati dalam dua tahun. Harus ada kejadian dulu baru kalian mau mendengar?\"\n\nNama pengirim dihitamkan."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": "peta",
+  "level": "Sedang",
+  "judul": "Peta Kapal Karam",
+  "tanya": "Siapa yang menukar peta asli?",
+  "cerita": "Kamis pagi, pustakawan baru sadar peta kapal karam berusia 300 tahun di lemari pamer ternyata cuma cetakan. Aslinya sudah lenyap.",
+  "orang": [
+    {
+      "id": "surya",
+      "nama": "Surya",
+      "kerja": "kolektor",
+      "alibi": "\"Saya hanya melihat-lihat hari Kamis.\""
+    },
+    {
+      "id": "hendra",
+      "nama": "Prof. Hendra",
+      "kerja": "sejarawan",
+      "alibi": "\"Kamis pagi saya mengajar. Tanya saja mahasiswa saya.\""
+    },
+    {
+      "id": "laila",
+      "nama": "Laila",
+      "kerja": "pustakawan",
+      "alibi": "\"Saya yang menemukan peta itu palsu.\""
+    },
+    {
+      "id": "dewa",
+      "nama": "Dewa",
+      "kerja": "mahasiswa",
+      "alibi": "\"Saya cuma butuh peta itu untuk skripsi.\""
+    }
+  ],
+  "bukti": [
+    {
+      "jenis": "amplop",
+      "nama": "Laporan arsip",
+      "body": "Kamis, 10.00\n\nPeta di lemari pamer ternyata cetakan baru di atas kertas tua.\n\nKunci lemari tidak rusak. Waktu penukaran belum diketahui."
+    },
+    {
+      "jenis": "foto",
+      "nama": "Pameran, Selasa 15.00",
+      "foto": "petaselasa"
+    },
+    {
+      "jenis": "foto",
+      "nama": "Pameran, Rabu 09.00",
+      "foto": "petarabu"
+    },
+    {
+      "jenis": "video",
+      "nama": "Kamera Kamis",
+      "video": {
+        "latar": "perpus",
+        "mulai": "09:39:40",
+        "laju": 4,
+        "durasi": 20,
+        "aktor": [
+          {
+            "baju": "#6b4a2f",
+            "kepala": "abu",
+            "jalur": [
+              [
+                1,
+                -60
+              ],
+              [
+                7,
+                360
+              ],
+              [
+                14,
+                360
+              ],
+              [
+                19,
+                700
+              ]
+            ],
+            "bawa": "tabung"
+          }
+        ]
+      },
+      "body": "Ruang pamer, Kamis pukul 09.40. Seorang pria membawa tabung panjang, berdiri lama di depan lemari pamer, lalu pergi."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Buku masuk arsip",
+      "body": "Selasa\n16.30  Kartu 12 keluar\n17.00  Kartu 03 keluar\n18.20  Kartu 07 masuk\n18.50  Kartu 07 keluar\n\nRabu\n08.45  Kartu 03 masuk"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Daftar kartu",
+      "body": "03  Laila\n07  Hendra\n12  Dewa\n\nTamu umum tidak mendapat kartu dan hanya boleh masuk saat jam buka."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Jadwal mengajar",
+      "body": "Prof. Hendra\nKamis 08.00 sampai 11.00\n\nHadir: 40 mahasiswa. Dosen tidak meninggalkan kelas."
+    },
+    {
+      "jenis": "benda",
+      "nama": "Kesaksian Laila",
+      "benda": "kaset",
+      "body": "Direkam Kamis siang\n\n\"Rabu pagi, waktu saya buka ruangan, petanya terasa lebih bersih. Saya pikir mata saya yang sudah lelah. Harusnya saya periksa saat itu juga.\"",
+      "rekaman": "/suara/peta.mp3"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Nota percetakan",
+      "body": "Senin\n\nCetak satu lembar, ukuran besar\nBahan: kertas tua dari pemesan\nPemesan: \"Fakultas Sejarah\"\n\nCatatan: pemesan membawa foto peta sendiri."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Surat Surya",
+      "body": "Kepada perpustakaan, bulan lalu:\n\n\"Sebutkan harganya. Peta itu lebih pantas berada di rumah saya.\"\n\nDitolak."
+    },
+    {
+      "jenis": "benda",
+      "nama": "Kaca pembesar",
+      "benda": "lup",
+      "body": "Tertinggal di meja arsip.\n\nUkiran di gagang: huruf \"D\".\nTercatat sebagai barang tertinggal sejak dua minggu lalu."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Skripsi Dewa",
+      "body": "Judul: Jalur Dagang di Selat Utara\n\nCatatan dosen pembimbing: \"Data peta sudah lengkap. Tidak perlu melihat aslinya lagi.\"\n\nPembimbing: Prof. Hendra"
+    }
+  ]
+}

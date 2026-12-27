@@ -1,6 +1,8 @@
-import { KASUS } from '../data/kasus.js';
+import { LEVEL } from '../data/index.js';
+import { pergi } from '../alamat.js';
+import { bunyikan } from '../suara.js';
 
-export default function PilihLevel({ selesai, bukaKasus }) {
+export default function PilihLevel({ selesai }) {
   return (
     <main className="ruang">
       <div className="ruang-kiri">
@@ -8,8 +10,8 @@ export default function PilihLevel({ selesai, bukaKasus }) {
         <p>Polisi menyerah. Tarik satu laci, periksa buktinya di meja, lalu tunjuk pelakunya.</p>
         <div className="papan" aria-hidden="true">
           <img src="/gambar/f-peron.svg" alt="" />
-          <img src="/gambar/f-panggung.svg" alt="" />
-          <img src="/gambar/f-kamar.svg" alt="" />
+          <img src="/gambar/f-sulap.svg" alt="" />
+          <img src="/gambar/f-jalur.svg" alt="" />
           <svg viewBox="0 0 100 100" preserveAspectRatio="none">
             <path d="M25 9L76 8L50 53Z" />
           </svg>
@@ -17,19 +19,21 @@ export default function PilihLevel({ selesai, bukaKasus }) {
       </div>
       <section className="lemari" aria-labelledby="pilih-level">
         <h2 id="pilih-level">Pilih level</h2>
-        {KASUS.map((k) => (
-          <button key={k.id} className="laci" onClick={() => bukaKasus(k)}>
-            <span className="laci-label">
-              <span className="merah">{k.level}</span>
-              <span className="laci-judul">{k.judul}</span>
-              <span>
-                {k.bukti.length} barang bukti, {k.orang.length} tersangka
+        {LEVEL.map((l) => {
+          const n = l.kasus.filter((k) => selesai[k.id]).length;
+          const jumlah = l.kasus.map((k) => k.bukti.length);
+          return (
+            <button key={l.id} className="laci" onClick={() => { bunyikan('laci'); pergi(`/level/${l.id}`); }}>
+              <span className="laci-label">
+                <span className="laci-judul">{l.nama}</span>
+                <span>{l.kasus.length} kasus, {Math.min(...jumlah)} sampai {Math.max(...jumlah)} bukti</span>
+                <span className="merah">{n} dari {l.kasus.length} terpecahkan</span>
               </span>
-            </span>
-            <span className="laci-gagang" aria-hidden="true" />
-            {selesai[k.id] && <span className="laci-cap">SELESAI</span>}
-          </button>
-        ))}
+              <span className="laci-gagang" aria-hidden="true" />
+              {n === l.kasus.length && <span className="laci-cap">TUNTAS</span>}
+            </button>
+          );
+        })}
       </section>
     </main>
   );

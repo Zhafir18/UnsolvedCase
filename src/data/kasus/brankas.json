@@ -1,0 +1,126 @@
+{
+  "id": "brankas",
+  "level": "Sedang",
+  "judul": "Brankas Lantai Tiga",
+  "tanya": "Siapa yang membuka brankas?",
+  "cerita": "Uang tunai di brankas kantor cabang Denpasar hilang. Log mencatat brankas dibuka pukul 20.10 dengan kode yang benar.",
+  "orang": [
+    {
+      "id": "hadi",
+      "nama": "Pak Hadi",
+      "kerja": "kepala cabang",
+      "alibi": "\"Malam itu saya rapat daring.\""
+    },
+    {
+      "id": "tika",
+      "nama": "Tika",
+      "kerja": "sekretaris",
+      "alibi": "\"Saya lembur, lalu pergi ke pesta ulang tahun.\""
+    },
+    {
+      "id": "reno",
+      "nama": "Reno",
+      "kerja": "akuntan",
+      "alibi": "\"Jam delapan saya di bioskop. Tiketnya masih ada.\""
+    },
+    {
+      "id": "udin",
+      "nama": "Udin",
+      "kerja": "satpam",
+      "alibi": "\"Saya tidak meninggalkan pos.\""
+    }
+  ],
+  "bukti": [
+    {
+      "jenis": "amplop",
+      "nama": "Log brankas",
+      "body": "Kantor cabang Denpasar, lantai 3\n\n20.10  DIBUKA, kode benar\n20.14  DITUTUP\n\nTidak ada percobaan yang gagal."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Buku manual brankas",
+      "body": "Halaman 12\n\n\"Waktu pada log mengikuti server pusat di Jakarta dan tidak menyesuaikan lokasi pemasangan.\""
+    },
+    {
+      "jenis": "benda",
+      "nama": "Tiket bioskop",
+      "benda": "tiket",
+      "body": "Bioskop Denpasar, studio 2\n\nFilm: 19.30 sampai 20.50\nAtas nama: RENO\n\nPetugas mengingatnya karena popcornnya tumpah pukul 20.10."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Absen Tika",
+      "body": "Masuk   08.00\nPulang  20.32\n\nCatatan: orang terakhir di lantai 3."
+    },
+    {
+      "jenis": "foto",
+      "nama": "Ulang tahun, 21.10",
+      "foto": "ultah"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Notulen rapat daring",
+      "body": "Jam Denpasar\n\n20.00  Pak Hadi masuk\n20.55  Pak Hadi presentasi, kamera menyala\n21.40  Rapat ditutup\n\nPeserta: 14 orang."
+    },
+    {
+      "jenis": "video",
+      "nama": "Kamera lobi",
+      "video": {
+        "latar": "kantor",
+        "mulai": "21:05:40",
+        "laju": 4,
+        "durasi": 20,
+        "aktor": [
+          {
+            "baju": "#8a8f96",
+            "kepala": "helm",
+            "jalur": [
+              [
+                2,
+                -60
+              ],
+              [
+                10,
+                340
+              ],
+              [
+                18,
+                700
+              ]
+            ],
+            "bawa": "koper"
+          }
+        ]
+      },
+      "body": "Lobi kantor, jam Denpasar, pukul 21.06. Seseorang memakai helm dan membawa koper kecil berjalan menuju lift. Udin terlihat di balik meja satpam."
+    },
+    {
+      "jenis": "benda",
+      "nama": "Keterangan Udin",
+      "benda": "kaset",
+      "body": "Direkam di pos satpam\n\n\"Yang pakai helm itu saya kira kurir. Dia bilang, lantai tiga, Pak, sebentar saja. Jam di kamera saya jam sini, bukan jam Jakarta.\"",
+      "rekaman": "/suara/brankas.mp3"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Buku parkir",
+      "body": "Jam Denpasar\n\n20.35  DK 2208 keluar\n21.02  DK 4417 masuk\n21.22  DK 4417 keluar\n\nHanya itu kendaraan setelah pukul 20.00."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Data karyawan",
+      "body": "Pak Hadi   DK 1190\nTika       DK 2208\nReno       DK 4417\nUdin       tidak membawa kendaraan\n\nKode brankas diketahui semua staf lantai 3."
+    },
+    {
+      "jenis": "benda",
+      "nama": "Pulpen",
+      "benda": "pulpen",
+      "body": "Ditemukan di depan brankas.\n\nUkiran nama: \"TIKA\"."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Surat audit",
+      "body": "\"Kami menemukan selisih kas tiga bulan berturut-turut. Pemeriksaan brankas dijadwalkan hari Senin.\"\n\nTembusan: Pak Hadi, Reno."
+    }
+  ]
+}

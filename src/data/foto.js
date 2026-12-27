@@ -65,5 +65,125 @@ export const FOTO = {
     judul: "Pesta pernikahan",
     alt: "Selvi bernyanyi di panggung pesta pernikahan pada 12 Maret pukul 22.12",
     back: "Biduan malam itu: Selvi. Tampil 21.30 sampai 22.45."
+  },
+  laci: {
+    src: "/gambar/f-laci.svg",
+    judul: "Laci dapur, 06.20",
+    alt: "Laci terbuka tanpa kerusakan. Hanya tersisa selembar kertas",
+    back: "Tidak ada goresan di lubang kunci. Dibuka dengan rapi."
+  },
+  pasar: {
+    src: "/gambar/f-pasar.svg",
+    judul: "Pasar pagi",
+    alt: "Ratih tersenyum di pasar buah pukul 07:05. Gantungan kunci berbentuk roti kuning tergantung di pinggangnya",
+    back: "Difoto pedagang buah, pagi kejadian. Ratih memborong buah untuk lomba."
+  },
+  basket: {
+    src: "/gambar/f-basket.svg",
+    judul: "Latihan basket, 16.15",
+    alt: "Dimas bermain basket memakai kaus putih",
+    back: "Dimas latihan sampai pukul lima. Ia mengeluh kedinginan."
+  },
+  lemari: {
+    src: "/gambar/f-lemari.svg",
+    judul: "Lemari piala, 17.05",
+    alt: "Rak tengah lemari kaca kosong. Ada serpihan emas kecil di alasnya",
+    back: "Ada serpihan cat emas di rak. Pialanya memang sudah tua."
+  },
+  kursikucing: {
+    src: "/gambar/f-kursikucing.svg",
+    judul: "Kursi jendela",
+    alt: "Kursi empuk di dekat jendela hujan. Bantalnya penuh bulu putih, kucingnya tidak ada",
+    back: "Selimut kesayangan si Putih juga ikut hilang."
+  },
+  pasarhujan: {
+    src: "/gambar/f-pasarhujan.svg",
+    judul: "Pasar, 13.20",
+    alt: "Bi Inah berdiri di pasar memegang payung merah saat hujan",
+    back: "Bi Inah menawar ikan. Tukang ikan masih ingat."
+  },
+  studio: {
+    src: "/gambar/f-studio.svg",
+    judul: "Ruang siar, 00.15",
+    alt: "Lampu ON AIR menyala di atas kaca studio. Tirainya tertutup rapat",
+    back: "Difoto kru dari luar. Kata Fitri, tirai itu tidak pernah ditutup."
+  },
+  sulap: {
+    src: "/gambar/f-sulap.svg",
+    judul: "Pertunjukan sulap, 22.30",
+    alt: "Pesulap bertopeng harimau mengangkat tongkat dengan tangan kanannya. Meja alat ada di sisi kirinya",
+    back: "Penonton bersorak. Trik kartunya agak kaku malam ini."
+  },
+  tamupesta: {
+    src: "/gambar/f-tamupesta.svg",
+    judul: "Bersama tamu, 22.33",
+    alt: "Arman berdiri di antara dua tamu bertopeng yang diangkat ke dahi",
+    back: "Pak Arman tidak berhenti mengajak orang berfoto."
+  },
+  petaselasa: {
+    src: "/gambar/f-petaselasa.svg",
+    judul: "Pameran, Selasa 15.00",
+    alt: "Peta kapal karam di lemari pamer. Ada noda cokelat melingkar di sudut kiri bawah",
+    back: "Difoto pengunjung, Selasa sore, sebelum tutup."
+  },
+  petarabu: {
+    src: "/gambar/f-petarabu.svg",
+    judul: "Pameran, Rabu 09.00",
+    alt: "Peta kapal karam di lemari pamer. Kertasnya bersih tanpa noda",
+    back: "Difoto rombongan sekolah, Rabu pagi."
+  },
+  kain: {
+    src: "/gambar/f-kain.svg",
+    judul: "Halaman, 01.16",
+    alt: "Bu Wati dan Nining ketakutan. Di belakang mereka, kain putih menggantung pada tali yang terentang di antara dua pohon",
+    back: "Difoto Nining tanpa sengaja. Hanya mereka berdua di sini. Yang lain di mana?"
+  },
+  ultah: {
+    src: "/gambar/f-ultah.svg",
+    judul: "Ulang tahun, 21.10",
+    alt: "Tika bersama temannya di depan kue ulang tahun",
+    back: "Jam restoran, waktu Denpasar. Tika datang 20.50."
+  },
+  jalur: {
+    src: "/gambar/f-jalur.svg",
+    judul: "Pantai, 01.40",
+    alt: "Seseorang berjaket kuning membawa ember di jalan pasir menuju mercusuar yang masih menyala",
+    back: "Kamera pengamat penyu. Orangnya terlalu jauh untuk dikenali."
+  },
+  jaket: {
+    src: "/gambar/f-jaket.svg",
+    judul: "Pembagian jaket",
+    alt: "Ucok, Rosa, dan Meri memakai jaket kuning yang sama",
+    back: "Januari. Tiga puluh jaket dibagikan ke warga pantai."
+  },
+  bunga: {
+    src: "/gambar/f-bunga.svg",
+    judul: "Rangkaian bunga, 20.46",
+    alt: "Rangkaian bunga dalam vas besar. Di belakangnya, kotak kaca berisi beberapa lembar partitur",
+    back: "Foto dari petugas bunga untuk laporan ke bosnya. Bunganya segar!"
+  },
+  kotakkaca: {
+    src: "/gambar/f-kotakkaca.svg",
+    judul: "Kotak kaca, 20.52",
+    alt: "Kotak kaca kosong di atas meja kayu",
+    back: "Kuncinya masih tergantung di sisi kotak sejak sore."
+  },
+  pecahan: {
+    src: "/gambar/f-pecahan.svg",
+    judul: "Di luar rumah kaca",
+    alt: "Satu kaca jendela pecah. Pecahannya berserakan di rumput bagian luar",
+    back: "Semua pecahan ada di rumput. Lantai di dalam bersih."
+  },
+  feri: {
+    src: "/gambar/f-feri.svg",
+    judul: "Kapal feri, Kamis 22.00",
+    alt: "Tasya berdiri di dek kapal feri pada malam hari",
+    back: "Dikirim Tasya ke keluarganya. Kapal baru bersandar pagi."
+  },
+  kafe: {
+    src: "/gambar/f-kafe.svg",
+    judul: "Kafe seberang kota",
+    alt: "Yosep memegang ponsel di dalam kafe. Jam dinding terlihat menunjukkan 8.10. Tulisan di papan dan meja kasir terbaca terbalik",
+    back: "Foto dari Yosep. \"Lihat jamnya, saya di sini.\""
   }
 };

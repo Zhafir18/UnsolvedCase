@@ -1,0 +1,125 @@
+{
+  "id": "resep",
+  "level": "Mudah",
+  "judul": "Resep yang Hilang",
+  "tanya": "Siapa yang mengambil buku resep?",
+  "cerita": "Buku resep turun-temurun Toko Roti Kenari hilang pada pagi hari lomba roti kota. Malam sebelumnya buku itu masih terkunci di laci dapur.",
+  "orang": [
+    {
+      "id": "ratih",
+      "nama": "Ratih",
+      "kerja": "pemilik toko",
+      "alibi": "\"Kunci laci saya hilang seminggu lalu. Siapa pun bisa memakainya.\""
+    },
+    {
+      "id": "gilang",
+      "nama": "Gilang",
+      "kerja": "pembuat roti baru",
+      "alibi": "\"Saya baru datang hampir jam enam.\""
+    },
+    {
+      "id": "mira",
+      "nama": "Mira",
+      "kerja": "pemilik toko saingan",
+      "alibi": "\"Saya di aula lomba sejak subuh.\""
+    },
+    {
+      "id": "usman",
+      "nama": "Usman",
+      "kerja": "pemasok tepung",
+      "alibi": "\"Pagi itu saya mengantar ke toko lain.\""
+    }
+  ],
+  "bukti": [
+    {
+      "jenis": "amplop",
+      "nama": "Laporan dapur",
+      "body": "21.00  Buku resep masih di laci, dilihat Gilang.\n06.10  Laci terbuka, buku tidak ada.\n\nLaci tidak dirusak. Kuncinya hanya satu, bergantungan roti kuning.\nPintu belakang juga dibuka dengan kunci."
+    },
+    {
+      "jenis": "foto",
+      "nama": "Laci dapur, 06.20",
+      "foto": "laci"
+    },
+    {
+      "jenis": "foto",
+      "nama": "Pasar pagi",
+      "foto": "pasar"
+    },
+    {
+      "jenis": "video",
+      "nama": "Kamera dapur",
+      "video": {
+        "latar": "dapur",
+        "mulai": "05:39:50",
+        "laju": 4,
+        "durasi": 20,
+        "aktor": [
+          {
+            "baju": "#efe9d6",
+            "kepala": "koki",
+            "jalur": [
+              [
+                2,
+                -60
+              ],
+              [
+                8,
+                330
+              ],
+              [
+                12,
+                330
+              ],
+              [
+                18,
+                700
+              ]
+            ],
+            "bawa": "tas",
+            "bawaDari": 12
+          }
+        ]
+      },
+      "body": "Kamera di atas kompor. Pukul 05.40, seseorang bercelemek putih dan bertopi koki masuk, berhenti di laci, lalu keluar membawa tas. Wajahnya tidak terlihat."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Absen Gilang",
+      "body": "Ojek: naik 05.31, turun 05.54\nMesin sidik jari toko: 05.55\n\nCatatan: hari kerja ketiga."
+    },
+    {
+      "jenis": "benda",
+      "nama": "Telepon Mira",
+      "benda": "kaset",
+      "body": "Pesan suara untuk Ratih, sehari sebelum lomba\n\n\"Ratih, dengar baik-baik. Tahun ini piala itu milikku. Aku tidak butuh resep tuamu untuk menang.\"",
+      "rekaman": "/suara/resep.mp3"
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Nota tepung",
+      "body": "Penerima: Toko Fajar, Jalan Selatan\nPengantar: Usman\nBongkar muat: 05.25 sampai 06.05\n\nDitandatangani pemilik Toko Fajar."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Surat pabrik roti",
+      "body": "\"Kami setuju dengan harga yang Anda minta. Uang dibayarkan begitu buku resep ASLI kami terima, paling lambat Senin.\n\nMohon rahasiakan dari keluarga Anda.\"\n\nNama penerima sudah disobek."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Perjanjian keluarga",
+      "body": "Resep Toko Roti Kenari adalah milik bersama dua bersaudara: Ratih dan Seno.\n\nTidak boleh dijual tanpa tanda tangan keduanya."
+    },
+    {
+      "jenis": "benda",
+      "nama": "Topi koki",
+      "benda": "topikoki",
+      "body": "Ditemukan di tempat sampah belakang toko.\n\nDi dalamnya ada jepit rambut dan sehelai rambut panjang."
+    },
+    {
+      "jenis": "amplop",
+      "nama": "Daftar hadir lomba",
+      "body": "Aula kota\n\n05.20  Mira, menata meja\n05.45  Mira, diperiksa juri\n06.30  Mira, keluar mengambil oven\n\nPintu aula dijaga panitia."
+    }
+  ]
+}
