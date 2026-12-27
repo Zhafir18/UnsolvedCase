@@ -82,31 +82,10 @@
       "jenis": "video",
       "nama": "Kamera gerbang",
       "video": {
-        "latar": "gerbangkebun",
-        "mulai": "23:09:40",
-        "laju": 4,
-        "durasi": 20,
-        "aktor": [
-          {
-            "baju": "#5c7040",
-            "kepala": "topi",
-            "jalur": [
-              [
-                2,
-                -60
-              ],
-              [
-                11,
-                350
-              ],
-              [
-                19,
-                710
-              ]
-            ],
-            "bawa": "karung"
-          }
-        ]
+        "berkas": "gerbangkebun",
+        "mulai": "23:10:05",
+        "laju": 1,
+        "durasi": 7.625
       },
       "body": "Gerbang kebun, Kamis pukul 23.10. Iqbal keluar memanggul karung besar. Buku harian kebun mencatat ia membuang kompos setiap Kamis malam."
     },

@@ -57,27 +57,10 @@
       "jenis": "video",
       "nama": "Kamera halaman",
       "video": {
-        "latar": "halamanmalam",
-        "mulai": "01:14:40",
-        "laju": 4,
-        "durasi": 20,
-        "aktor": [
-          {
-            "kepala": "hantu",
-            "jalur": [
-              [
-                2,
-                60,
-                -20
-              ],
-              [
-                17,
-                600,
-                -20
-              ]
-            ]
-          }
-        ]
+        "berkas": "halamanmalam",
+        "mulai": "01:15:20",
+        "laju": 1,
+        "durasi": 6.875
       },
       "body": "Halaman samping, pukul 01.15. Sosok putih melintas lurus di antara dua pohon tanpa menggerakkan kaki. Kecepatannya tidak berubah sama sekali."
     },

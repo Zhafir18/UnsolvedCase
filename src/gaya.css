@@ -75,8 +75,13 @@ button:focus-visible, textarea:focus-visible { outline: 3px solid #ffd27f; outli
 .garis-maju { height: 8px; border-radius: 4px; background: #9fb0b3; overflow: hidden; }
 .garis-maju span { display: block; height: 100%; background: var(--merah); }
 .cctv { padding: 12px; border-radius: 10px; background: #15181c; }
-.cctv > svg { display: block; width: 100%; height: auto; border-radius: 4px; }
-.gambar-cctv { filter: saturate(.65) contrast(1.08); }
+.layar-cctv { position: relative; overflow: hidden; border-radius: 4px; }
+.layar-cctv video { display: block; width: 100%; aspect-ratio: 640 / 440; background: #000; }
+.layar-cctv::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(rgba(0, 0, 0, .2) 0 1px, transparent 1px 3px), radial-gradient(ellipse, transparent 58%, rgba(0, 0, 0, .55)); }
+.info-cctv { position: absolute; z-index: 1; left: 0; right: 0; top: 0; display: flex; justify-content: space-between; padding: 10px 14px; color: #fff; font: 700 clamp(15px, 3.6vw, 20px)/1.2 var(--ketik); text-shadow: 0 0 3px #000, 0 1px 2px #000; }
+.rek::before { content: ''; display: inline-block; width: .7em; height: .7em; margin-right: .5em; border-radius: 50%; background: #f0382b; }
+.berkedip::before { animation: kedip 1s steps(2, jump-none) infinite; }
+.cctv-gagal { padding-top: 10px; color: #fff; }
 .kendali { display: flex; gap: 14px; align-items: center; margin-top: 12px; }
 .kendali .tombol { flex: none; min-width: 96px; }
 .kendali input { flex: 1; min-width: 0; height: 32px; accent-color: #e8b04b; }
@@ -181,6 +186,7 @@ button:focus-visible, textarea:focus-visible { outline: 3px solid #ffd27f; outli
 }
 
 @keyframes naik { from { opacity: 0; transform: translateY(60px); } }
+@keyframes kedip { to { opacity: .2; } }
 @keyframes gulung { to { transform: rotate(360deg); } }
 @keyframes jatuh { from { opacity: 0; transform: translateY(-90px) rotate(14deg); } }
 @keyframes tutup { 0% { transform: rotateX(0); z-index: 4; } 50% { z-index: 4; } 51% { z-index: 0; } 100% { transform: rotateX(180deg); z-index: 0; } }

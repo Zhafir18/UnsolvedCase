@@ -50,35 +50,10 @@
       "jenis": "video",
       "nama": "Kamera Kamis",
       "video": {
-        "latar": "perpus",
-        "mulai": "09:39:40",
-        "laju": 4,
-        "durasi": 20,
-        "aktor": [
-          {
-            "baju": "#6b4a2f",
-            "kepala": "abu",
-            "jalur": [
-              [
-                1,
-                -60
-              ],
-              [
-                7,
-                360
-              ],
-              [
-                14,
-                360
-              ],
-              [
-                19,
-                700
-              ]
-            ],
-            "bawa": "tabung"
-          }
-        ]
+        "berkas": "perpus",
+        "mulai": "09:40:15",
+        "laju": 1,
+        "durasi": 9.75
       },
       "body": "Ruang pamer, Kamis pukul 09.40. Seorang pria membawa tabung panjang, berdiri lama di depan lemari pamer, lalu pergi."
     },

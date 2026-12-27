@@ -10,7 +10,7 @@ export default function Tuduhan({ kasus, status, bukti, ubah, kunciJawaban }) {
         <div className="pilihan-orang">
           {kasus.orang.map((o) => (
             <button key={o.id} aria-pressed={status.orang === o.id} onClick={() => { bunyikan('klik'); ubah({ orang: o.id }); }}>
-              <img src={`/gambar/p-${o.id}.svg`} alt="" />
+              <img src={`/gambar/p-${o.id}.webp`} alt="" />
               {o.nama}
             </button>
           ))}

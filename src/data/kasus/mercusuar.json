@@ -99,31 +99,10 @@
       "jenis": "video",
       "nama": "Kamera dermaga",
       "video": {
-        "latar": "dermaga",
-        "mulai": "02:27:40",
-        "laju": 4,
-        "durasi": 20,
-        "aktor": [
-          {
-            "baju": "#e0b02c",
-            "kepala": "tudungkuning",
-            "jalur": [
-              [
-                2,
-                700
-              ],
-              [
-                11,
-                300
-              ],
-              [
-                19,
-                -70
-              ]
-            ],
-            "bawa": "ember"
-          }
-        ]
+        "berkas": "dermaga",
+        "mulai": "02:28:05",
+        "laju": 1,
+        "durasi": 5.875
       },
       "body": "Dermaga stasiun riset, pukul 02.28. Seseorang berjaket kuning berjalan dari arah pantai menuju stasiun, membawa ember kosong. Celananya basah sampai lutut."
     },

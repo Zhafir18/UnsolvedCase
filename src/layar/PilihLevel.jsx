@@ -9,9 +9,9 @@ export default function PilihLevel({ selesai }) {
         <h1>Berkas Buntu</h1>
         <p>Polisi menyerah. Tarik satu laci, periksa buktinya di meja, lalu tunjuk pelakunya.</p>
         <div className="papan" aria-hidden="true">
-          <img src="/gambar/f-peron.svg" alt="" />
-          <img src="/gambar/f-sulap.svg" alt="" />
-          <img src="/gambar/f-jalur.svg" alt="" />
+          <img src="/gambar/f-peron.webp" alt="" />
+          <img src="/gambar/f-sulap.webp" alt="" />
+          <img src="/gambar/f-jalur.webp" alt="" />
           <svg viewBox="0 0 100 100" preserveAspectRatio="none">
             <path d="M25 9L76 8L50 53Z" />
           </svg>

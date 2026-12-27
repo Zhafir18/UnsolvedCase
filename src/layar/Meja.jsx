@@ -25,7 +25,7 @@ function Barang({ b, i, dilihat, klik }) {
       )}
       {b.jenis === 'video' && (
         <button className="monitor angkat" onClick={klik}>
-          <img src={`/gambar/l-${b.video.latar}.svg`} alt="" />
+          <img src={`/gambar/l-${b.video.berkas}.webp`} alt="" />
           <span className="label">{b.nama}</span>
         </button>
       )}
@@ -90,7 +90,7 @@ export default function Meja({ kasus, level, status, bukti, ubah }) {
       <div className="tersangka">
         {kasus.orang.map((o) => (
           <div key={o.id} className="kartu-orang">
-            <img src={`/gambar/p-${o.id}.svg`} alt={`Potret ${o.nama}`} />
+            <img src={`/gambar/p-${o.id}.webp`} alt={`Potret ${o.nama}`} />
             <div>
               <div className="tebal">{o.nama}, {o.kerja}</div>
               <div className="alibi">{o.alibi}</div>

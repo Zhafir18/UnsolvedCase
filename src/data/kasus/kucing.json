@@ -45,35 +45,10 @@
       "jenis": "video",
       "nama": "Kamera samping",
       "video": {
-        "latar": "hujan",
-        "mulai": "13:24:40",
-        "laju": 4,
-        "durasi": 20,
-        "aktor": [
-          {
-            "baju": "#e0b02c",
-            "kepala": "tudungkuning",
-            "jalur": [
-              [
-                2,
-                700
-              ],
-              [
-                9,
-                380
-              ],
-              [
-                12,
-                380
-              ],
-              [
-                19,
-                -70
-              ]
-            ],
-            "bawa": "keranjang"
-          }
-        ]
+        "berkas": "hujan",
+        "mulai": "13:25:08",
+        "laju": 1,
+        "durasi": 7.375
       },
       "body": "Halaman samping, pukul 13.25, hujan deras. Seseorang memakai jas hujan kuning keluar membawa keranjang rotan. Ia berhenti sebentar dan menutupi keranjang itu."
     },

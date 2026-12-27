@@ -66,33 +66,12 @@
       "jenis": "video",
       "nama": "Kamera lobi",
       "video": {
-        "latar": "kantor",
-        "mulai": "21:05:40",
-        "laju": 4,
-        "durasi": 20,
-        "aktor": [
-          {
-            "baju": "#8a8f96",
-            "kepala": "helm",
-            "jalur": [
-              [
-                2,
-                -60
-              ],
-              [
-                10,
-                340
-              ],
-              [
-                18,
-                700
-              ]
-            ],
-            "bawa": "koper"
-          }
-        ]
+        "berkas": "kantor",
+        "mulai": "21:06:10",
+        "laju": 1,
+        "durasi": 6.25
       },
-      "body": "Lobi kantor, jam Denpasar, pukul 21.06. Seseorang memakai helm dan membawa koper kecil berjalan menuju lift. Udin terlihat di balik meja satpam."
+      "body": "Lobi kantor, jam Denpasar, pukul 21.06. Seseorang memakai helm dan membawa koper berjalan menuju lift. Udin terlihat di balik meja satpam."
     },
     {
       "jenis": "benda",

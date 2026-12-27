@@ -45,40 +45,10 @@
       "jenis": "video",
       "nama": "Kamera lorong rias",
       "video": {
-        "latar": "lorongpesta",
-        "mulai": "22:31:40",
-        "laju": 4,
-        "durasi": 20,
-        "aktor": [
-          {
-            "baju": "#1c1f26",
-            "kepala": "burung",
-            "jalur": [
-              [
-                2,
-                -60
-              ],
-              [
-                8,
-                430
-              ]
-            ]
-          },
-          {
-            "baju": "#1c1f26",
-            "kepala": "burung",
-            "jalur": [
-              [
-                13,
-                430
-              ],
-              [
-                19,
-                -70
-              ]
-            ]
-          }
-        ]
+        "berkas": "lorongpesta",
+        "mulai": "22:32:10",
+        "laju": 1,
+        "durasi": 11.75
       },
       "body": "Lorong kamar rias, pukul 22.32. Seseorang bertopeng burung biru dan berjas hitam masuk ke kamar rias, lalu keluar tidak lama kemudian."
     },

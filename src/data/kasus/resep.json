@@ -50,38 +50,12 @@
       "jenis": "video",
       "nama": "Kamera dapur",
       "video": {
-        "latar": "dapur",
-        "mulai": "05:39:50",
-        "laju": 4,
-        "durasi": 20,
-        "aktor": [
-          {
-            "baju": "#efe9d6",
-            "kepala": "koki",
-            "jalur": [
-              [
-                2,
-                -60
-              ],
-              [
-                8,
-                330
-              ],
-              [
-                12,
-                330
-              ],
-              [
-                18,
-                700
-              ]
-            ],
-            "bawa": "tas",
-            "bawaDari": 12
-          }
-        ]
+        "berkas": "dapur",
+        "mulai": "05:40:06",
+        "laju": 1,
+        "durasi": 7.875
       },
-      "body": "Kamera di atas kompor. Pukul 05.40, seseorang bercelemek putih dan bertopi koki masuk, berhenti di laci, lalu keluar membawa tas. Wajahnya tidak terlihat."
+      "body": "Pukul 05.40, seseorang berpakaian koki putih dan bertopi koki masuk, berhenti di laci, lalu keluar membawa tas. Wajahnya tidak terlihat."
     },
     {
       "jenis": "amplop",

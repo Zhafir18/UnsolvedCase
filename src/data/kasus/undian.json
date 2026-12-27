@@ -51,34 +51,10 @@
       "jenis": "video",
       "nama": "Kamera warung",
       "video": {
-        "latar": "warung",
-        "mulai": "20:09:40",
-        "laju": 4,
-        "durasi": 20,
-        "aktor": [
-          {
-            "baju": "#3f8a4f",
-            "kepala": "helm",
-            "jalur": [
-              [
-                2,
-                -60
-              ],
-              [
-                8,
-                400
-              ],
-              [
-                12,
-                400
-              ],
-              [
-                18,
-                -70
-              ]
-            ]
-          }
-        ]
+        "berkas": "warung",
+        "mulai": "20:10:05",
+        "laju": 1,
+        "durasi": 8.875
       },
       "body": "Depan Warung Pojok, pukul 20.10. Seseorang berjaket hijau kurir dan memakai helm mendekati meja samping, lalu pergi dengan tergesa-gesa."
     },

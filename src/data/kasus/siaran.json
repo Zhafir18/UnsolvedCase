@@ -52,36 +52,10 @@
       "jenis": "video",
       "nama": "Kamera lorong siar",
       "video": {
-        "latar": "lorongradio",
-        "mulai": "00:11:40",
-        "laju": 4,
-        "durasi": 20,
-        "aktor": [
-          {
-            "baju": "#23262c",
-            "kepala": "tudung",
-            "jalur": [
-              [
-                2,
-                700
-              ],
-              [
-                8,
-                300
-              ],
-              [
-                12,
-                300
-              ],
-              [
-                18,
-                720
-              ]
-            ],
-            "bawa": "kaset",
-            "bawaDari": 12
-          }
-        ]
+        "berkas": "lorongradio",
+        "mulai": "00:12:05",
+        "laju": 1,
+        "durasi": 6.75
       },
       "body": "Lorong rak pita, pukul 00.12. Seseorang berjaket hitam datang dari arah ruang siar, mengambil sesuatu dari rak, lalu kembali ke arah yang sama."
     },

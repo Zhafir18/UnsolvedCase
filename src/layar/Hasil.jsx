@@ -27,7 +27,7 @@ export default function Hasil({ kasus, level, status, kunci, ubah, bukaKasus }) 
         {terbuka && (
           <div className="hasil-isi">
             <div className="hasil-pelaku">
-              <img src={`/gambar/p-${pelaku.id}.svg`} alt={`Potret ${pelaku.nama}`} />
+              <img src={`/gambar/p-${pelaku.id}.webp`} alt={`Potret ${pelaku.nama}`} />
               <h2>{pelaku.nama}, {pelaku.kerja}</h2>
               <p><strong>Bukti kunci:</strong> {kunci.kunci}</p>
             </div>

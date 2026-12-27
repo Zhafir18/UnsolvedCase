@@ -56,47 +56,12 @@
       "jenis": "video",
       "nama": "Kamera panggung",
       "video": {
-        "latar": "panggungkonser",
-        "mulai": "20:44:40",
+        "berkas": "panggungkonser",
+        "mulai": "20:45:10",
         "laju": 6,
-        "durasi": 24,
-        "aktor": [
-          {
-            "baju": "#15181d",
-            "kepala": "keriting",
-            "jalur": [
-              [
-                0,
-                330
-              ],
-              [
-                22,
-                330
-              ]
-            ]
-          },
-          {
-            "baju": "#15181d",
-            "kepala": "abu",
-            "jalur": [
-              [
-                0,
-                470
-              ],
-              [
-                6,
-                470
-              ],
-              [
-                13,
-                720
-              ]
-            ],
-            "bawa": "map"
-          }
-        ]
+        "durasi": 8.5
       },
-      "body": "Panggung, pukul 20.45. Elang tetap berdiri memberi hormat sampai lewat 20.46. Johan turun lebih dulu lewat sisi kanan sambil mengepit map."
+      "body": "Panggung, pukul 20.45. Elang tetap berdiri memberi hormat sampai lewat 20.46. Johan turun lebih dulu lewat sisi kanan sambil membawa map."
     },
     {
       "jenis": "benda",

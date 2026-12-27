@@ -45,38 +45,10 @@
       "jenis": "video",
       "nama": "Kamera lorong",
       "video": {
-        "latar": "sekolah",
-        "mulai": "16:09:40",
-        "laju": 4,
-        "durasi": 20,
-        "aktor": [
-          {
-            "baju": "#c23b2e",
-            "kepala": "tudung",
-            "jalur": [
-              [
-                2,
-                -60
-              ],
-              [
-                9,
-                420
-              ],
-              [
-                13,
-                420
-              ],
-              [
-                19,
-                -80
-              ]
-            ],
-            "bawa": "kotak",
-            "bawaDari": 13,
-            "nomor": "7"
-          }
-        ],
-        "sampai": 12
+        "berkas": "sekolah",
+        "mulai": "16:10:12",
+        "laju": 1,
+        "durasi": 10.125
       },
       "body": "Lorong lemari piala, pukul 16.10. Seseorang berjaket basket merah nomor 7 dan bertudung datang, lalu kembali sambil membawa kotak."
     },
