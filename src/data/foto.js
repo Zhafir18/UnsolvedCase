@@ -196,7 +196,7 @@ export const FOTO = {
     src: "/gambar/f-ruangtamu.webp",
     judul: "Ruang tamu, 22.18",
     alt: "Haris, Marlina, dr. Salma, dan Yoga berdiri berjajar di depan perapian ruang tamu",
-    back: "dr. Salma yang mengajak semua orang berfoto. Dua puluh dua menit kemudian Baskoro ditemukan."
+    back: "Difoto Pak Darmo dengan ponsel Marlina. Dua puluh dua menit kemudian Baskoro ditemukan."
   },
   pospendaki: {
     src: "/gambar/f-pospendaki.webp",
@@ -214,7 +214,7 @@ export const FOTO = {
     src: "/gambar/f-sandera.webp",
     judul: "Foto dari penculik",
     alt: "Kirana duduk tenang di kursi sambil memegang koran. Di belakangnya ada gulungan kertas latar dan lampu studio",
-    back: "Dikirim pukul 20.30. Kirana tidak terluka. Perhatikan ruangannya."
+    back: "Dikirim pukul 20.30. Kirana tidak terluka. Koran itu terbitan Selasa pagi."
   },
   mejaempat: {
     src: "/gambar/f-mejaempat.webp",

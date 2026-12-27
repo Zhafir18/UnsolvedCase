@@ -469,170 +469,193 @@
     ]
   },
   "makanmalam": {
-    "pelaku": "salma",
-    "kunci": "Log telepon rumah sakit",
+    "pelaku": "marlina",
+    "soal": [
+      "Antara 22.02 dan 22.09",
+      "dr. Salma"
+    ],
     "jalan": [
       {
-        "waktu": "21.10",
-        "kejadian": "Baskoro menelepon pengacaranya. Ia akan melaporkan pencurian dana klinik, tetapi mau memberi pelakunya kesempatan mengaku."
-      },
-      {
         "waktu": "21.21",
-        "kejadian": "dr. Salma masuk ke ruang kerja memakai mantel keluarga. Pertengkaran itu berakhir dengan kematian Baskoro."
+        "kejadian": "dr. Salma masuk memakai mantel keluarga. Ia mengaku menandatangani pembelian obat tanpa memeriksa. Ia pergi pukul 21.28, dan Baskoro masih hidup."
       },
       {
-        "waktu": "Setelahnya",
-        "kejadian": "Ia memutar jarum jam tangan ke 22.20 dan merusaknya, tetapi memasangnya di tangan yang salah."
+        "waktu": "21.55",
+        "kejadian": "Baskoro meninggalkan pesan untuk pengacaranya. Ponsel di Makassar mencatat 22.55 karena waktunya lebih cepat satu jam."
       },
       {
-        "waktu": "22.18",
-        "kejadian": "Ia memastikan dirinya berfoto bersama semua orang."
+        "waktu": "22.02",
+        "kejadian": "Marlina masuk. Perusahaan pemasok obat palsu itu milik adiknya, Rudi Hartono. Ia membunuh Baskoro dengan pemberat kertas."
       },
       {
-        "waktu": "22.42",
-        "kejadian": "Sebagai dokter, ia yang pertama memeriksa dan menyebut waktu kematian palsu."
+        "waktu": "22.08",
+        "kejadian": "Ia menurunkan suhu ruangan supaya kematian tampak terjadi saat ia masih menelepon adiknya."
       },
       {
-        "waktu": "Kesalahannya",
-        "kejadian": "Telepon pukul 21.20 yang ia sebut sebagai alibi tidak pernah ada."
+        "waktu": "22.09",
+        "kejadian": "Ia sengaja memasang jam tangan di tangan yang salah dan menyobek sarung tangan, supaya dr. Salma terlihat memalsukan waktu."
+      },
+      {
+        "waktu": "Koreksinya",
+        "kejadian": "Ruangan 8 derajat lebih dingin, jadi perkiraan forensik bergeser 40 menit: 21.55 sampai 22.25. Hanya Marlina yang tidak punya saksi pada 22.02 sampai 22.09."
       }
     ],
     "jebak": [
-      "Pukul 22.20 semua orang punya alibi, karena waktu itu memang dikarang.",
-      "Yoga dan Haris punya alasan untuk marah, tetapi tidak ada di rumah antara 21.15 dan 21.45.",
-      "Orang yang paling tenang di tempat kejadian belum tentu paling bisa dipercaya."
+      "dr. Salma berbohong soal telepon pukul 21.20, tetapi pada saat pembunuhan ia benar-benar sedang menelepon rumah sakit.",
+      "Alibi Marlina paling kuat, tetapi untuk waktu yang salah.",
+      "Haris dan Yoga punya alasan untuk marah, tetapi keduanya ada di luar gerbang."
     ]
   },
   "pendaki": {
-    "pelaku": "bima",
-    "kunci": "Log pintu penginapan",
-    "jalan": [
-      {
-        "waktu": "Sabtu, 23.05",
-        "kejadian": "Arga tahu siapa yang mengubah laporan gudang dan berniat bicara malam itu juga."
-      },
-      {
-        "waktu": "Tengah malam",
-        "kejadian": "Bima memancingnya ke pondok kebun, mengambil jaketnya, lalu menguncinya dari luar."
-      },
-      {
-        "waktu": "Minggu, 04.52",
-        "kejadian": "Bima keluar dari kamar 5 dan pergi ke pos pendakian memakai jaket oranye milik Arga."
-      },
-      {
-        "waktu": "05.30",
-        "kejadian": "Ia mendaftar sebagai Arga, tetapi menulis ukuran sepatunya sendiri, 41. Tubuhnya juga lebih pendek dari papan 180 cm."
-      },
-      {
-        "waktu": "06.35",
-        "kejadian": "Ia kembali ke kamar. Semua orang mencari ke gunung."
-      },
-      {
-        "waktu": "Akhirnya",
-        "kejadian": "Kunci di selokan membawa tim ke pondok. Arga ditemukan lemas, tetapi selamat."
-      }
+    "pelaku": "fandi",
+    "soal": [
+      "Bima",
+      "Di pondok kebun"
     ],
-    "jebak": [
-      "Arga tidak pernah mendaki. Mencari di gunung adalah hal yang diinginkan pelakunya.",
-      "Pesan Livia kejam, tetapi ia sudah di dalam bus.",
-      "Akun gudang juga milik Fandi, tetapi pagi itu ia mengantar pasien."
-    ]
-  },
-  "tebusan": {
-    "pelaku": "gita",
-    "kunci": "Telepon tebusan",
-    "jalan": [
-      {
-        "waktu": "Sebelumnya",
-        "kejadian": "Studio foto Gita akan disita hari Jumat. Ia tahu keluarga Kirana sanggup membayar."
-      },
-      {
-        "waktu": "Selasa, 17.42",
-        "kejadian": "Gita menjemput Kirana. Karena bersahabat, Kirana ikut tanpa curiga."
-      },
-      {
-        "waktu": "19.50",
-        "kejadian": "Gita menelepon dari studionya. Lonceng berdentang delapan kali, padahal belum pukul delapan. Hanya menara Kota Lama yang terlalu cepat."
-      },
-      {
-        "waktu": "20.30",
-        "kejadian": "Ia mengirim foto Kirana, tetapi lampu studio dan gulungan kertas latar ikut terlihat."
-      },
-      {
-        "waktu": "Kebohongannya",
-        "kejadian": "Ia mengaku di luar kota sejak Senin, tetapi kartu tolnya tidak pernah dipakai."
-      },
-      {
-        "waktu": "Akhirnya",
-        "kejadian": "Kirana ditemukan di Jalan Menara 3 dalam keadaan selamat."
-      }
-    ],
-    "jebak": [
-      "Faisal butuh uang untuk utang judi, tetapi ia rapat sampai pukul 21.00.",
-      "Ancaman Jonas nyata, tetapi ia di dalam kereta.",
-      "Orang yang membuat korban merasa aman justru yang membawanya pergi."
-    ]
-  },
-  "kopi": {
-    "pelaku": "amara",
-    "kunci": "Nota pesanan",
-    "jalan": [
-      {
-        "waktu": "Sebelumnya",
-        "kejadian": "Wira menemukan bahwa novel Amara dicuri dari naskah orang yang sudah meninggal."
-      },
-      {
-        "waktu": "Seminggu terakhir",
-        "kejadian": "Amara membuat surat ancaman untuk dirinya sendiri dan bercerita kepada semua orang."
-      },
-      {
-        "waktu": "15.32",
-        "kejadian": "Ia memesan kopi susu almon atas namanya. Ia alergi almon, jadi cangkir itu memang bukan untuknya."
-      },
-      {
-        "waktu": "15.49",
-        "kejadian": "Ia mengambil kedua cangkir, memasukkan racun, lalu memberikan cangkir \"AMARA\" kepada Wira."
-      },
-      {
-        "waktu": "16.05",
-        "kejadian": "Wira ambruk, dan semua orang mengira Amara yang jadi sasaran."
-      }
-    ],
-    "jebak": [
-      "Nama di cangkir membuat Amara terlihat seperti korban.",
-      "Leo memang menghina novelnya, tetapi tidak pernah mendekati meja 4.",
-      "Indah menginap di hotel yang sama, tetapi ia menjaga pintu sepanjang acara."
-    ]
-  },
-  "kembali": {
-    "pelaku": "yusuf",
-    "kunci": "Tanda terima lab",
     "jalan": [
       {
         "waktu": "April",
-        "kejadian": "Pak Yusuf mendirikan CV Rukun Abadi di alamat kantornya sendiri untuk membayar seorang pria."
+        "kejadian": "Laporan gudang diubah saat Bima berada di laut tanpa internet. Hanya Fandi yang masih bisa memakai akun itu."
+      },
+      {
+        "waktu": "Sabtu, 22.40",
+        "kejadian": "Fandi meminjam kunci pondok kebun dengan alasan mengambil tandu, lalu bertukar jaga dengan petugas 12."
+      },
+      {
+        "waktu": "23.12",
+        "kejadian": "Arga keluar dari kamar untuk menemuinya. Fandi mengambil jaketnya dan menguncinya di pondok."
+      },
+      {
+        "waktu": "Minggu, 05.30",
+        "kejadian": "Fandi mendaftar sebagai Arga. Ia lebih pendek dari papan 180 cm dan menulis ukuran sepatunya sendiri, 41."
+      },
+      {
+        "waktu": "Setelahnya",
+        "kejadian": "Ia kembali lewat jalan pintas dan masuk kerja pukul delapan. Jadwal lama membuatnya terlihat bertugas sejak subuh."
+      },
+      {
+        "waktu": "Akhirnya",
+        "kejadian": "Kunci tua itu membawa tim ke pondok kebun. Arga ditemukan lemas, tetapi selamat."
+      }
+    ],
+    "jebak": [
+      "Bima berbohong soal tidurnya. Ia pergi ke warung tebing karena Arga berjanji menemuinya, lalu takut dituduh.",
+      "Ukuran sepatu Pak Sugeng juga 41, tetapi penjaga pos 2 minum teh bersamanya.",
+      "Jadwal ambulans dicetak hari Jumat, sebelum jaga ditukar."
+    ]
+  },
+  "tebusan": {
+    "pelaku": "rendra",
+    "soal": [
+      "Selasa, 07.50",
+      "Gita"
+    ],
+    "jalan": [
+      {
+        "waktu": "Senin malam",
+        "kejadian": "Kirana membatalkan pernikahan. Rendra kehilangan jalan keluar dari utangnya."
+      },
+      {
+        "waktu": "Selasa, 07.50",
+        "kejadian": "Rendra merekam ancaman di dekat Jalan Pasar. Lonceng berdentang delapan kali karena menaranya sepuluh menit terlalu cepat."
+      },
+      {
+        "waktu": "17.18",
+        "kejadian": "Ia keluar lewat tangga darurat, menjemput Kirana, dan membawanya ke studio milik Gita yang ia sewa lewat aplikasi."
+      },
+      {
+        "waktu": "18.37",
+        "kejadian": "Ia kembali ke kantor memakai kartunya. Lift tidak pernah merekamnya."
+      },
+      {
+        "waktu": "19.50",
+        "kejadian": "Rekaman diputar otomatis. Malam itu lonceng sudah dimatikan, jadi suaranya tidak mungkin langsung."
+      },
+      {
+        "waktu": "Akhirnya",
+        "kejadian": "Nomor berakhiran 4471 di pemesanan studio sama dengan nomor calon pengantin pria. Kirana ditemukan selamat."
+      }
+    ],
+    "jebak": [
+      "Gita berbohong karena malu menggadaikan kamera. Studio dan gelangnya membuat ia tampak bersalah.",
+      "Faisal menghilang saat telepon masuk, tetapi pukul 17.42 ia sedang membacakan laporan.",
+      "Alibi pukul 19.50 tidak berarti apa-apa, karena teleponnya hanya rekaman."
+    ]
+  },
+  "kopi": {
+    "pelaku": "vino",
+    "soal": [
+      "Antara 15.27 dan 15.36",
+      "Amara"
+    ],
+    "jalan": [
+      {
+        "waktu": "Enam tahun lalu",
+        "kejadian": "Vino, waktu itu kepala redaksi, menyimpan naskah kiriman orang lain dan kemudian menjualnya kepada Amara."
+      },
+      {
+        "waktu": "Seminggu terakhir",
+        "kejadian": "Amara membuat surat ancaman sendiri supaya bukunya ramai dibicarakan. Vino memanfaatkannya."
+      },
+      {
+        "waktu": "15.27",
+        "kejadian": "Vino masuk ke ruang tunggu dengan tanda pengenal cadangan K-07 dan memberi Wira air jahe beracun."
+      },
+      {
+        "waktu": "15.45",
+        "kejadian": "Ia naik ke panggung supaya punya alibi saat minuman diantar."
+      },
+      {
+        "waktu": "16.05",
+        "kejadian": "Wira ambruk. Dalam kekacauan, Vino menaburkan serbuk ke cangkir \"AMARA\" yang masih hampir penuh."
+      },
+      {
+        "waktu": "Hitungannya",
+        "kejadian": "Racun bekerja 30 sampai 40 menit. Artinya Wira menelannya antara 15.25 dan 15.35, sebelum ada kopi di meja."
+      }
+    ],
+    "jebak": [
+      "Amara memesan kopi almon untuk Wira memakai namanya sendiri karena minuman penulis gratis.",
+      "Surat ancaman itu palsu, tetapi pembuatnya bukan pembunuhnya.",
+      "Alibi Vino di panggung benar, hanya saja untuk waktu yang tidak penting."
+    ]
+  },
+  "kembali": {
+    "pelaku": "wahyu",
+    "soal": [
+      "Kedua sampel berasal dari pria itu",
+      "Bruno lahir setelah Satya hilang"
+    ],
+    "jalan": [
+      {
+        "waktu": "April",
+        "kejadian": "Wahyu mendirikan CV Rukun Abadi di meja kerja sewaan, satu lantai di bawah kantornya sendiri, untuk membayar seorang pria."
       },
       {
         "waktu": "Juni",
-        "kejadian": "Ia meminjam album keluarga tiga minggu untuk melatih pria itu menghafal kenangan Satya."
+        "kejadian": "Pak Yusuf meminjam album, lalu menyerahkannya kepada Wahyu sebagai bahan pencarian. Wahyu memakainya untuk melatih pria itu."
+      },
+      {
+        "waktu": "12 Juli",
+        "kejadian": "Wahyu mengaku di Surabaya, tetapi menagih karcis peron 0831 yang dibeli di kota ini sebelas menit sebelum penyerahan amplop."
+      },
+      {
+        "waktu": "9 Agustus",
+        "kejadian": "Motor AB 4417 XY miliknya mengantar dua sampel ke lab. Keduanya dari pria yang sama, sehingga hasilnya identik."
       },
       {
         "waktu": "Kesalahan album",
         "kejadian": "Keterangan foto Bruno salah tahun. Bruno baru lahir dua tahun setelah Satya hilang."
       },
       {
-        "waktu": "Agustus",
-        "kejadian": "Pria itu muncul. Pak Yusuf mengantar kedua sampel ke lab, keduanya dari orang yang sama, sehingga hasilnya identik."
-      },
-      {
         "waktu": "Alasannya",
-        "kejadian": "Selama \"Satya\" belum berumur 30 tahun, seluruh harta dikelola oleh Pak Yusuf."
+        "kejadian": "Hadiah sepersepuluh warisan, yang dibayar begitu tes DNA cocok."
       }
     ],
     "jebak": [
-      "Hasil DNA 100% terdengar meyakinkan, padahal itu justru bukti kecurangan.",
-      "Rio dan Mirna juga pernah meminjam album, tetapi keduanya rugi kalau Satya kembali.",
-      "Wahyu menemukan pria itu karena petunjuknya memang sengaja dikirim."
+      "Alamat gedung, album, dan wasiat lama membuat Pak Yusuf tampak bersalah. Padahal ia sedang dirawat dan sudah tidak mengelola hartanya.",
+      "DNA identik terdengar meyakinkan, padahal nenek dan cucu tidak mungkin identik.",
+      "Mirna dan Rio justru rugi kalau Satya kembali."
     ]
   }
 }

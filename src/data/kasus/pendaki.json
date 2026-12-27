@@ -1,15 +1,16 @@
 {
   "id": "pendaki",
+  "versi": 2,
   "level": "Berat",
   "judul": "Jaket Oranye di Gunung Sunyi",
   "tanya": "Siapa yang membuat Arga menghilang?",
-  "cerita": "Arga tercatat mulai mendaki pukul 05.30 dan tidak pernah turun. Tim mencari di gunung selama dua hari tanpa menemukan satu jejak pun.",
+  "cerita": "Arga tercatat mulai mendaki pukul 05.30 dan tidak pernah turun. Tim mencari di gunung selama dua hari tanpa menemukan satu jejak pun. Semua orang terdekatnya punya alasan untuk tidak menyukainya.",
   "orang": [
     {
       "id": "fandi",
       "nama": "Fandi",
       "kerja": "sahabat",
-      "alibi": "\"Pagi itu saya sedang bertugas di ambulans.\""
+      "alibi": "\"Pagi itu saya bertugas di ambulans.\""
     },
     {
       "id": "livia",
@@ -38,52 +39,55 @@
   ],
   "bukti": [
     {
+      "tahap": 1,
       "jenis": "amplop",
       "nama": "Laporan orang hilang",
-      "body": "Nama: ARGA, 27 tahun\n\nTerakhir terlihat: pos pendakian, 05.30\nPakaian: jaket oranye, topi, masker\n\nPetugas pos tidak melihat wajahnya."
+      "body": "Nama: ARGA, 27 tahun\nTinggi: 186 cm\n\nTerakhir terlihat: pos pendakian, 05.30\nPakaian: jaket oranye, topi, masker\n\nPetugas pos tidak melihat wajahnya."
     },
     {
-      "jenis": "amplop",
-      "nama": "Ciri fisik Arga",
-      "body": "Tinggi        186 cm\nUkuran sepatu  45\n\nSumber: kartu kesehatan kantor, bulan lalu."
-    },
-    {
+      "tahap": 1,
       "jenis": "amplop",
       "nama": "Buku pendaki",
       "body": "05.30  ARGA, sendirian\n\nTujuan: puncak, turun hari yang sama\nUkuran sepatu (untuk pelacakan jejak): 41\nTanda tangan: huruf cetak"
     },
     {
+      "tahap": 1,
       "jenis": "foto",
       "nama": "Pos pendakian, 05.31",
       "foto": "pospendaki"
     },
     {
+      "tahap": 1,
       "jenis": "video",
       "nama": "Kamera gerbang gunung",
-      "body": "Gerbang pendakian, pukul 05.29. Seseorang berjaket oranye, bertopi, dan bermasker berjalan masuk ke jalur. Langkahnya tenang, tanpa menoleh ke kamera.",
+      "body": "Gerbang pendakian, pukul 05.29. Seseorang berjaket oranye, bertopi, dan bermasker berjalan masuk ke jalur. Dari jalur ini ada jalan pintas kembali ke desa.",
       "video": {
         "berkas": "gerbanggunung",
         "mulai": "05:29:10",
         "laju": 1,
-        "durasi": 7.0
+        "durasi": 7
       }
     },
     {
+      "tahap": 1,
       "jenis": "foto",
       "nama": "Warung, malam sebelumnya",
       "foto": "warungmalam"
     },
     {
+      "tahap": 1,
       "jenis": "amplop",
       "nama": "Log pintu penginapan",
-      "body": "Kunci elektronik, hari Minggu\n\n04.40  Kamar 2 keluar\n04.52  Kamar 5 keluar\n04.58  Kamar 2 masuk\n06.35  Kamar 5 masuk\n\nPintu lain tidak dibuka sampai 07.50."
+      "body": "Kunci elektronik\n\nSabtu\n23.12  Kamar 3 keluar\n\nMinggu\n04.40  Kamar 2 keluar\n04.52  Kamar 5 keluar\n04.58  Kamar 2 masuk\n06.35  Kamar 5 masuk"
     },
     {
+      "tahap": 2,
       "jenis": "amplop",
       "nama": "Daftar kamar",
-      "body": "Kamar 2   Pasangan turis\nKamar 3   Arga\nKamar 5   Bima\nKamar 6   Kosong, tamu pulang malam\n\nKamar 3 tidak dipakai tidur. Seprainya masih rapi."
+      "body": "Kamar 2   Pasangan turis\nKamar 3   Arga\nKamar 5   Bima\nKamar 6   Livia, keluar Sabtu 21.10\n\nFandi menginap di mes ambulans. Pak Sugeng tinggal di desa."
     },
     {
+      "tahap": 2,
       "jenis": "benda",
       "nama": "Pesan suara Arga",
       "benda": "kaset",
@@ -91,35 +95,111 @@
       "rekaman": "/suara/pendaki.mp3"
     },
     {
+      "tahap": 2,
       "jenis": "amplop",
       "nama": "Riwayat laporan gudang",
-      "body": "Diubah 14 kali, selalu setelah jam kerja\nAkun: gudang-02\n\nPemegang akun: Bima, Fandi (keluar dari perusahaan tahun lalu, akun belum dihapus)"
+      "body": "Diubah 14 kali lewat internet\nAkun: gudang-02\n\nPerubahan terakhir: 6, 9, dan 15 April\n\nPemegang akun: Bima, serta Fandi (keluar dari perusahaan tahun lalu, akun belum dihapus)"
     },
     {
+      "tahap": 2,
       "jenis": "amplop",
       "nama": "Jadwal ambulans",
-      "body": "Minggu, 04.00 sampai 12.00\nPetugas: Fandi dan sopir\n\n05.15 sampai 06.10  Mengantar pasien ke kota\n\nFandi berutang banyak kepada Arga. Utang itu jatuh tempo Senin."
+      "body": "Minggu, 04.00 sampai 12.00\nPetugas: 07 (Fandi)\nSopir: 03\n\n05.15 sampai 06.10  Mengantar pasien ke kota\n\nCatatan kantor: jadwal ini dicetak hari Jumat."
     },
     {
+      "tahap": 2,
       "jenis": "amplop",
       "nama": "Tiket bus Livia",
-      "body": "Sabtu, 21.30, kursi 4\nTiba di kota Minggu 01.10\n\nPesan terakhirnya kepada Arga: \"Jangan cari aku. Semoga kamu tersesat.\""
+      "body": "Sabtu, 21.30, kursi 4\n\nCatatan kondektur: kursi 4 kosong sejak istirahat pukul 22.20.\n\nPesan terakhirnya kepada Arga: \"Jangan cari aku. Semoga kamu tersesat.\""
     },
     {
+      "tahap": 2,
       "jenis": "amplop",
       "nama": "Radio pemandu",
-      "body": "Rombongan Pak Sugeng\n\n04.10  Berangkat dari pos\n05.30  Pos 2, tujuh orang lengkap\n06.45  Pos 3\n\n\"Tidak ada pendaki berjaket oranye yang menyusul kami.\""
+      "body": "Suara Pak Sugeng, direkam di pos bawah\n\n04.10  \"Kami berangkat.\"\n05.30  \"Sampai pos 2, tujuh orang.\"\n06.45  \"Sampai pos 3.\"\n\nPak Sugeng pernah dilaporkan Arga karena pungutan liar."
     },
     {
+      "tahap": 2,
+      "jenis": "amplop",
+      "nama": "Kartu anggota klub",
+      "body": "A-11  Arga\nA-14  Bima\nA-17  Fandi\nA-20  Pak Sugeng\nA-23  Livia\n\nNora bukan anggota."
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Penyewaan sepatu",
+      "body": "Dicatat menurut nomor anggota\n\nA-11  ukuran 45\nA-14  ukuran 43\nA-17  ukuran 41\nA-20  ukuran 41\nA-23  ukuran 38"
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Buku tukar jaga",
+      "body": "Diisi tangan, Sabtu malam\n\nMinggu, 04.00 sampai 08.00\n07 diganti 12\n03 tetap\n\nAlasan: \"urusan keluarga\"."
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Nota warung tebing",
+      "body": "Minggu\n\n05.34  Kopi dan mi rebus, dibayar dari ponsel atas nama Bima\n\nPemilik: \"Dia menunggu seseorang yang tidak datang.\"\n\nJarak ke pos pendakian: 40 menit berjalan kaki."
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Catatan personalia",
+      "body": "Bima, cuti 2 sampai 20 April\nIkut kapal survei, tanpa sinyal telepon dan internet.\n\nPesan kapten: \"Dia ada di kapal sepanjang perjalanan.\""
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Buku pos 2",
+      "body": "Ditulis penjaga pos\n\n05.32  Rombongan tujuh orang. Pemandunya minum teh bersama saya sampai 05.50.\n\nTidak ada pendaki sendirian yang lewat pagi itu."
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Buku kunci penginapan",
+      "body": "Sabtu, 22.40\nKunci dipinjam untuk mengambil tandu lama.\nBelum dikembalikan.\n\nNama kunci tertutup noda kopi."
+    },
+    {
+      "tahap": 3,
+      "jenis": "benda",
+      "nama": "Kunci tua",
+      "benda": "kuncipondok",
+      "body": "Ditemukan di selokan belakang penginapan.\n\nPondok itu kosong sejak lama, 300 meter dari penginapan. Tim belum memeriksanya karena jauh dari jalur gunung."
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Keterangan ibu Livia",
+      "body": "\"Livia mabuk perjalanan, jadi saya jemput di terminal antara pukul 22.20. Kami sampai rumah sebelum tengah malam. Paginya kami ke pasar bersama.\"\n\nRumah mereka berjarak tiga jam dari gunung."
+    },
+    {
+      "tahap": 3,
       "jenis": "amplop",
       "nama": "Daftar hadir ujian",
-      "body": "Minggu, 07.00\nNORA, hadir, tempat duduk 18\n\nKampus berjarak empat jam dari gunung."
+      "body": "Minggu, 07.00\nNORA, hadir, tempat duduk 18\n\nKampus berjarak empat jam dari gunung.\n\nNora dan Arga sedang berebut rumah warisan."
+    }
+  ],
+  "soal": [
+    {
+      "tanya": "Siapa yang berbohong soal keberadaannya, tetapi bukan pelakunya?",
+      "pilihan": [
+        "Fandi",
+        "Livia",
+        "Pak Sugeng",
+        "Nora",
+        "Bima"
+      ]
     },
     {
-      "jenis": "benda",
-      "nama": "Kunci pondok",
-      "benda": "kuncipondok",
-      "body": "Ditemukan di selokan belakang penginapan.\n\nGantungannya bertuliskan \"PONDOK KEBUN\". Pondok itu kosong sejak lama, 300 meter dari penginapan."
+      "tanya": "Di mana Arga berada saat tim mencarinya?",
+      "pilihan": [
+        "Di jurang dekat pos 2",
+        "Di kota, bersama Livia",
+        "Di puncak gunung",
+        "Di pondok kebun",
+        "Di mes ambulans"
+      ]
     }
   ]
 }

@@ -1,15 +1,16 @@
 {
   "id": "makanmalam",
+  "versi": 2,
   "level": "Berat",
   "judul": "Makan Malam Terakhir",
   "tanya": "Siapa yang membunuh Baskoro?",
-  "cerita": "Baskoro, pengusaha dermawan, ditemukan tewas di ruang kerjanya setelah menjamu keluarga dan teman dekat. Jam tangannya berhenti di 22.20, tepat saat semua orang berkumpul di ruang tamu.",
+  "cerita": "Baskoro, pengusaha dermawan, ditemukan tewas di ruang kerjanya setelah menjamu keluarga dan teman dekat. Jam tangannya, ahli forensik, dan kamera rumah menunjuk ke waktu yang berbeda-beda.",
   "orang": [
     {
       "id": "marlina",
       "nama": "Marlina",
       "kerja": "istri",
-      "alibi": "\"Saya menelepon adik saya lama sekali malam itu.\""
+      "alibi": "\"Saya menelepon adik saya lama sekali, lalu merapikan ruang tamu.\""
     },
     {
       "id": "yoga",
@@ -38,89 +39,155 @@
   ],
   "bukti": [
     {
+      "tahap": 1,
       "jenis": "amplop",
       "nama": "Laporan penemuan",
-      "body": "22.40  Pak Darmo mengantar teh dan menemukan Baskoro.\n22.42  dr. Salma memeriksa lebih dulu.\n\nKeterangan dr. Salma: \"Meninggal belum lama, sekitar pukul 22.20.\"\n\nPenyebab: pukulan benda tumpul. Pintu tidak dikunci."
+      "body": "22.40  Pak Darmo mengantar teh dan menemukan Baskoro.\n22.42  dr. Salma memeriksa lebih dulu.\n\nKeterangan dr. Salma: \"Dari jam tangannya, kira-kira pukul 22.20.\"\n\nPenyebab: pukulan benda tumpul."
     },
     {
+      "tahap": 1,
       "jenis": "benda",
       "nama": "Jam tangan korban",
       "benda": "jamtangan",
       "body": "Kacanya retak, jarumnya berhenti di 22.20.\n\nDitemukan terpasang di pergelangan tangan KANAN korban."
     },
     {
+      "tahap": 1,
       "jenis": "foto",
       "nama": "Makan malam, 20.30",
       "foto": "makan"
     },
     {
+      "tahap": 1,
       "jenis": "amplop",
       "nama": "Hasil forensik",
-      "body": "Diperiksa ahli dari kota pukul 01.15\n\nPerkiraan waktu kematian: antara 21.15 dan 21.45.\n\nCatatan: jam tangan rusak SETELAH korban meninggal."
+      "body": "Diperiksa ahli dari kota pukul 01.15, berdasarkan suhu tubuh\n\nPerkiraan waktu kematian: antara 21.15 dan 21.45.\n\nDasar hitungan: suhu ruang rata-rata rumah, 24 derajat."
     },
     {
+      "tahap": 1,
       "jenis": "video",
       "nama": "Kamera lorong rumah",
-      "body": "Lorong menuju ruang kerja, pukul 21.21. Seseorang bermantel gelap dan bertudung masuk ke ruang kerja. Mantel itu milik keluarga dan biasa tergantung di dekat pintu depan.",
+      "body": "Lorong menuju ruang kerja, pukul 21.21. Seseorang bermantel gelap dan bertudung masuk ke ruang kerja. Mantel itu milik keluarga dan biasa tergantung di dekat pintu depan. Setelah rekaman ini, kamera mati.",
       "video": {
         "berkas": "lorongrumah",
         "mulai": "21:21:05",
         "laju": 1,
-        "durasi": 8.0
+        "durasi": 8
       }
     },
     {
+      "tahap": 1,
+      "jenis": "amplop",
+      "nama": "Audit klinik amal",
+      "body": "Penyandang dana: Baskoro\n\nDana obat hilang selama dua tahun. Semua pembelian disetujui dr. Salma.\nPemasok terbesar: CV Hartono Medika. Obatnya tidak pernah datang.\n\nCatatan tangan Baskoro: \"Bicarakan malam ini.\""
+    },
+    {
+      "tahap": 2,
+      "jenis": "benda",
+      "nama": "Pesan untuk pengacara",
+      "benda": "kaset",
+      "body": "Dari kotak suara pengacara. Menurut ponselnya, pesan masuk pukul 22.55\n\n\"Besok pagi semua buktinya saya serahkan. Tapi malam ini saya beri dia kesempatan mengaku dulu. Kami sudah lama saling percaya.\"",
+      "rekaman": "/suara/makanmalam.mp3"
+    },
+    {
+      "tahap": 2,
+      "jenis": "amplop",
+      "nama": "Riwayat telepon Marlina",
+      "body": "Panggilan video dengan Rudi (adik)\n21.08 sampai 21.52\n\nRudi: \"Kak Marlina duduk di taman terus. Wajahnya kelihatan sepanjang waktu.\""
+    },
+    {
+      "tahap": 2,
+      "jenis": "amplop",
+      "nama": "Struk minimarket",
+      "body": "Pelanggan: Yoga, memakai kartu\n\n21.12  Kopi kaleng\n21.38  Mi instan, dimakan di tempat\n\nJarak ke rumah: 15 menit berjalan kaki.\n\nPesannya kepada teman, 20.55: \"Ayah mencoret namaku dari perusahaan.\""
+    },
+    {
+      "tahap": 2,
+      "jenis": "amplop",
+      "nama": "Catatan taksi",
+      "body": "Penumpang: Haris\nNaik   21.05, bandara\nTurun  21.54, rumah Baskoro\n\nHaris membawa surat pembatalan kontrak bernilai besar.\n\nCatatan sopir: \"Dompetnya tertinggal. Saya putar balik.\""
+    },
+    {
+      "tahap": 2,
+      "jenis": "amplop",
+      "nama": "Catatan dapur",
+      "body": "21.00 sampai 22.05\nPak Darmo dan juru masak mencuci peralatan makan.\n\nJuru masak: \"Dia tidak keluar dapur. Bu Marlina sempat mengambil es pukul 21.56, lalu pergi lagi.\""
+    },
+    {
+      "tahap": 2,
       "jenis": "foto",
       "nama": "Ruang tamu, 22.18",
       "foto": "ruangtamu"
     },
     {
+      "tahap": 3,
       "jenis": "amplop",
-      "nama": "Riwayat telepon Marlina",
-      "body": "Panggilan video dengan adiknya\n21.08 sampai 21.52\n\nAdiknya: \"Kak Marlina duduk di taman terus. Wajahnya kelihatan sepanjang waktu.\""
+      "nama": "Surat kuasa",
+      "body": "Pemberi kuasa: Baskoro\nPenerima kuasa: Kantor Hukum Daeng, Makassar\n\nJam layanan 08.00 sampai 17.00 WITA.\n\nRumah Baskoro berada di Bandung."
     },
     {
+      "tahap": 3,
       "jenis": "amplop",
-      "nama": "Struk minimarket",
-      "body": "Pelanggan: Yoga, memakai kartu\n\n21.12  Kopi kaleng\n21.38  Mi instan, dimakan di tempat\n\nPenjaga toko mengenalinya. Jarak ke rumah: 15 menit."
+      "nama": "Sensor pintu ruang kerja",
+      "body": "Mencatat setiap kali pintu dibuka\n\n21.05\n21.21\n21.28\n22.02\n22.09\n22.40\n\nSatu-satunya pintu. Jendela terkunci dari dalam."
     },
     {
+      "tahap": 3,
       "jenis": "amplop",
-      "nama": "Pesan Yoga",
-      "body": "Kepada temannya, 20.55:\n\n\"Ayah mencoret namaku dari perusahaan. Aku tidak tahan lagi tinggal di rumah ini.\""
+      "nama": "Panel pendingin ruang kerja",
+      "body": "21.05  Menyala, 24 derajat\n22.08  Diubah ke 16 derajat, dari tombol di dalam ruangan\n\nTidak ada perubahan lagi sampai polisi datang."
     },
     {
+      "tahap": 3,
       "jenis": "amplop",
-      "nama": "Catatan taksi",
-      "body": "Penumpang: Haris\nNaik   21.05, bandara\nTurun  21.54, rumah Baskoro\n\nHaris membawa surat pembatalan kontrak bernilai besar."
+      "nama": "Pedoman suhu tubuh",
+      "body": "Ruang yang lebih dingin membuat korban tampak meninggal lebih awal.\n\nKoreksi: untuk setiap 2 derajat di bawah dasar hitungan, geser perkiraan 10 menit lebih lambat."
     },
     {
-      "jenis": "amplop",
-      "nama": "Catatan dapur",
-      "body": "21.00 sampai 22.05\nPak Darmo dan juru masak mencuci peralatan makan.\n\nJuru masak: \"Dia tidak keluar dapur sama sekali.\""
-    },
-    {
-      "jenis": "benda",
-      "nama": "Pesan untuk pengacara",
-      "benda": "kaset",
-      "body": "Ditinggalkan Baskoro di kotak suara, pukul 21.10\n\n\"Besok pagi semua buktinya saya serahkan. Tapi malam ini saya beri dia kesempatan mengaku dulu. Kami sudah lama saling percaya.\"",
-      "rekaman": "/suara/makanmalam.mp3"
-    },
-    {
-      "jenis": "amplop",
-      "nama": "Audit klinik amal",
-      "body": "Penyandang dana: Baskoro\n\nDana obat hilang selama dua tahun. Semua pengeluaran ditandatangani penanggung jawab medis.\n\nCatatan tangan Baskoro: \"Bicarakan malam ini.\""
-    },
-    {
+      "tahap": 3,
       "jenis": "amplop",
       "nama": "Log telepon rumah sakit",
-      "body": "Panggilan masuk ke ruang jaga\n\n20.47  Keluarga pasien\n22.05  dr. Salma\n23.10  Ambulans\n\nTidak ada panggilan lain malam itu."
+      "body": "Panggilan masuk ke ruang jaga\n\n20.47 sampai 20.51  Keluarga pasien\n22.01 sampai 22.10  dr. Salma, dari telepon rumah Baskoro di ruang depan\n23.10 sampai 23.12  Ambulans\n\nTidak ada panggilan lain malam itu."
     },
     {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Catatan gerbang",
+      "body": "21.54  Haris masuk\n22.00  Haris keluar, bicara dengan sopir taksi di depan gerbang\n22.10  Haris masuk\n22.11  Yoga masuk\n\nGerbang adalah satu-satunya jalan masuk. Dicatat oleh satpam."
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Akta pemasok obat",
+      "body": "CV HARTONO MEDIKA\n\nDirektur: Rudi Hartono\nAlamat: sebuah garasi kosong\n\nPenerima manfaat: \"keluarga direktur\"."
+    },
+    {
+      "tahap": 3,
       "jenis": "benda",
       "nama": "Pemberat kertas",
       "benda": "pemberat",
-      "body": "Bola kaca berat dari meja kerja. Permukaannya sudah dilap bersih.\n\nDi celah alasnya tersangkut sobekan kecil sarung tangan karet tipis."
+      "body": "Bola kaca berat dari meja kerja. Permukaannya sudah dilap bersih.\n\nDi celah alasnya tersangkut sobekan sarung tangan karet tipis. Jenis yang sama ada di tas dr. Salma dan di laci dapur."
+    }
+  ],
+  "soal": [
+    {
+      "tanya": "Kapan Baskoro dibunuh?",
+      "pilihan": [
+        "Antara 21.21 dan 21.28",
+        "Antara 21.28 dan 21.45",
+        "Antara 22.02 dan 22.09",
+        "Pukul 22.20"
+      ]
+    },
+    {
+      "tanya": "Siapa orang bermantel di kamera lorong?",
+      "pilihan": [
+        "Marlina",
+        "Yoga",
+        "Haris",
+        "dr. Salma",
+        "Pak Darmo"
+      ]
     }
   ]
 }

@@ -40,7 +40,7 @@ function Barang({ b, i, dilihat, klik }) {
   );
 }
 
-export default function Meja({ kasus, level, status, bukti, ubah }) {
+export default function Meja({ kasus, level, status, bukti, siap, ubah }) {
   const [isi, setIsi] = useState(null);
   const [foto, setFoto] = useState(null);
 
@@ -55,8 +55,8 @@ export default function Meja({ kasus, level, status, bukti, ubah }) {
     <main className="meja">
       <div className="bilah">
         <button className="tombol gelap" onClick={() => { bunyikan('map'); pergi(`/level/${level.id}`); }}>Tutup berkas</button>
-        <div className="hitung" role="status">{status.dilihat.length} dari {bukti.length} bukti</div>
-        <button className="tombol merah-isi" onClick={() => { bunyikan('kertas'); pergi(`/kasus/${kasus.id}/tuduh`); }}>Tunjuk pelaku</button>
+        <div className="hitung" role="status">{status.dilihat.length} dari {kasus.bukti.length} bukti</div>
+        <button className="tombol merah-isi" disabled={!siap} onClick={() => { bunyikan('kertas'); pergi(`/kasus/${kasus.id}/tuduh`); }}>Tunjuk pelaku</button>
       </div>
 
       <div className="meja-isi">
@@ -86,6 +86,14 @@ export default function Meja({ kasus, level, status, bukti, ubah }) {
           ))}
         </div>
       </div>
+
+      {!siap && (
+        <p className="susulan">
+          {bukti.length < kasus.bukti.length
+            ? `Masih ada ${kasus.bukti.length - bukti.length} bukti susulan. Periksa semua yang di meja supaya bukti berikutnya datang.`
+            : 'Ini semua buktinya. Periksa sampai habis sebelum menunjuk pelaku.'}
+        </p>
+      )}
 
       <div className="tersangka">
         {kasus.orang.map((o) => (

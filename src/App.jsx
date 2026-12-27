@@ -62,21 +62,29 @@ export default function App() {
     const status = { ...KASUS_BARU, ...data.kasus[kasus.id] };
     const urutSah = status.urut?.length === kasus.bukti.length;
     const kunci = jawaban[kasus.id];
+    // Kasus bertahap: bukti susulan baru datang setelah semua bukti sebelumnya diperiksa.
+    const sudah = (b) => status.dilihat.includes(b.nama);
+    const tahap = kasus.bukti.reduce((t, b) => (sudah(b) ? t : Math.min(t, b.tahap ?? 1)), Infinity);
+    const siap = !kasus.soal || kasus.bukti.every(sudah);
     const levelKasus = LEVEL.find((l) => l.kasus.includes(kasus));
     const umum = {
       level: levelKasus,
       kasus,
       status,
-      bukti: (urutSah ? status.urut : kasus.bukti.map((_, i) => i)).map((i) => kasus.bukti[i]),
+      bukti: (urutSah ? status.urut : kasus.bukti.map((_, i) => i)).map((i) => kasus.bukti[i])
+        .filter((b) => (b.tahap ?? 1) <= tahap)
+        .sort((a, b) => (a.tahap ?? 1) - (b.tahap ?? 1)),
+      siap,
       ubah: (u) => ubahKasus(kasus.id, u),
     };
 
-    if (layar === 'tuduh') {
+    if (layar === 'tuduh' && siap) {
       const kunciJawaban = () => {
-        umum.ubah({ terkunci: true });
-        if (status.orang === kunci.pelaku) tandaiSelesai(kasus.id);
+        const benar = status.orang === kunci.pelaku && (kunci.soal ?? []).every((j, i) => status.jawab[i] === j);
+        umum.ubah({ terkunci: true, salah: status.salah + (benar ? 0 : 1) });
+        if (benar) tandaiSelesai(kasus.id);
         bunyikan('cap');
-        bunyikan(status.orang === kunci.pelaku ? 'benar' : 'salah');
+        bunyikan(benar ? 'benar' : 'salah');
         pergi(`/kasus/${kasus.id}/hasil`);
       };
       return <Tuduhan {...umum} kunciJawaban={kunciJawaban} />;

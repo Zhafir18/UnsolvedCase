@@ -2,17 +2,18 @@ import { pergi } from '../alamat.js';
 import { bunyikan } from '../suara.js';
 
 export default function Hasil({ kasus, level, status, kunci, ubah, bukaKasus }) {
-  const benar = status.orang === kunci.pelaku;
-  const tepat = benar && status.bukti === kunci.kunci;
+  const benar = status.orang === kunci.pelaku && (kunci.soal ?? []).every((j, i) => status.jawab[i] === j);
+  const tepat = benar && (kunci.soal || status.bukti === kunci.kunci);
   const terbuka = benar || status.menyerah;
   const berikut = level.kasus[level.kasus.indexOf(kasus) + 1];
   const pelaku = kasus.orang.find((o) => o.id === kunci.pelaku);
 
   let judul = 'Bukan dia pelakunya';
   let teks = 'Cocokkan lagi alibi setiap orang dengan jam di barang bukti.';
-  if (tepat) [judul, teks] = ['Tepat sekali', 'Pelaku dan bukti kuncinya cocok.'];
+  if (tepat) [judul, teks] = ['Tepat sekali', kunci.soal ? 'Semua kesimpulan Anda cocok.' : 'Pelaku dan bukti kuncinya cocok.'];
   else if (benar) [judul, teks] = ['Pelakunya benar', 'Tapi ada bukti lain yang lebih menjerat.'];
   else if (terbuka) [judul, teks] = ['Ini jawabannya', 'Pelakunya lolos dari tuduhan Anda kali ini.'];
+  else if (kunci.soal) [judul, teks] = ['Kesimpulan belum cocok', `Setidaknya satu jawaban keliru, tapi kami tidak memberi tahu yang mana. Percobaan gagal: ${status.salah}.`];
 
   return (
     <main className="meja-polos">
@@ -29,7 +30,9 @@ export default function Hasil({ kasus, level, status, kunci, ubah, bukaKasus }) 
             <div className="hasil-pelaku">
               <img src={`/gambar/p-${pelaku.id}.webp`} alt={`Potret ${pelaku.nama}`} />
               <h2>{pelaku.nama}, {pelaku.kerja}</h2>
-              <p><strong>Bukti kunci:</strong> {kunci.kunci}</p>
+              {kunci.soal
+                ? kunci.soal.map((j, i) => <p key={kasus.soal[i].tanya}><strong>{kasus.soal[i].tanya}</strong> {j}</p>)
+                : <p><strong>Bukti kunci:</strong> {kunci.kunci}</p>}
             </div>
             <div className="hasil-cerita">
               <h2>Yang sebenarnya terjadi</h2>

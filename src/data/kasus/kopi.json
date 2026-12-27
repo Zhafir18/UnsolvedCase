@@ -1,9 +1,10 @@
 {
   "id": "kopi",
+  "versi": 2,
   "level": "Berat",
   "judul": "Cangkir Bertuliskan Amara",
   "tanya": "Siapa yang meracuni Wira?",
-  "cerita": "Di peluncuran novel Amara, editornya, Wira, tewas setelah minum dari cangkir yang bertuliskan nama Amara. Semua orang yakin racun itu salah sasaran.",
+  "cerita": "Di peluncuran novel Amara, editornya, Wira, tewas setelah minum dari cangkir yang bertuliskan nama Amara. Salah sasaran, atau justru itu yang ingin diperlihatkan?",
   "orang": [
     {
       "id": "amara",
@@ -21,7 +22,7 @@
       "id": "indah",
       "nama": "Indah",
       "kerja": "asisten Amara",
-      "alibi": "\"Saya sibuk mengurus tamu di pintu.\""
+      "alibi": "\"Saya menjaga pintu sepanjang acara.\""
     },
     {
       "id": "leo",
@@ -33,36 +34,36 @@
       "id": "vino",
       "nama": "Vino",
       "kerja": "penerbit",
-      "alibi": "\"Saya di panggung, membuka acara.\""
+      "alibi": "\"Saya di panggung waktu minuman itu diantar.\""
     }
   ],
   "bukti": [
     {
+      "tahap": 1,
       "jenis": "amplop",
       "nama": "Laporan kejadian",
-      "body": "15.50  Minuman diantar ke meja 4\n16.05  Wira tidak sadarkan diri\n16.30  Wira dinyatakan meninggal\n\nIa minum dari cangkir bertuliskan \"AMARA\"."
+      "body": "15.50  Minuman diantar ke meja 4\n16.05  Wira tidak sadarkan diri\n16.30  Wira dinyatakan meninggal\n\nIa sempat minum dari cangkir bertuliskan \"AMARA\"."
     },
     {
+      "tahap": 1,
       "jenis": "amplop",
       "nama": "Hasil laboratorium",
-      "body": "Cangkir \"AMARA\": mengandung racun\nCangkir \"WIRA\": bersih\nTeko, susu, dan gula di bar: bersih\n\nKesimpulan: racun dimasukkan setelah minuman selesai dibuat."
+      "body": "Cangkir \"AMARA\": ada serbuk racun, masih mengendap di dasar\nCangkir \"WIRA\": bersih\nTeko, susu, dan gula di bar: bersih\n\nKedua cangkir masih hampir penuh."
     },
     {
+      "tahap": 1,
       "jenis": "foto",
       "nama": "Meja 4, 16.20",
       "foto": "mejaempat"
     },
     {
+      "tahap": 1,
       "jenis": "amplop",
       "nama": "Nota pesanan",
-      "body": "15.32  Meja 4\n\n1 kopi susu almon, nama: AMARA\n1 teh tawar, nama: WIRA\n\nDipesan langsung oleh: Amara\nCatatan barista: \"Minta susu almon, bukan susu biasa.\""
+      "body": "15.32  Meja 4\n\n1 kopi susu almon, nama: AMARA\n1 teh tawar, nama: WIRA\n\nDipesan langsung oleh: Amara\nSelesai dibuat: 15.38"
     },
     {
-      "jenis": "amplop",
-      "nama": "Kartu medis Amara",
-      "body": "Selalu dibawa di dalam dompet\n\nALERGI BERAT: kacang almon\nReaksi: sesak napas\nTindakan: segera ke rumah sakit"
-    },
-    {
+      "tahap": 1,
       "jenis": "video",
       "nama": "Kamera bar",
       "body": "Bar kafe, pukul 15.49. Amara mengambil dua cangkir dari meja bar, berhenti sebentar membelakangi kamera, lalu membawanya ke meja.",
@@ -74,11 +75,19 @@
       }
     },
     {
+      "tahap": 1,
       "jenis": "amplop",
       "nama": "Surat ancaman",
-      "body": "Diterima Amara minggu lalu:\n\n\"PELUNCURAN BUKUMU AKAN JADI HARI TERAKHIRMU.\"\n\nCatatan polisi: perangkonya tidak dicap. Surat ini tidak pernah lewat kantor pos."
+      "body": "Diterima Amara minggu lalu:\n\n\"PELUNCURAN BUKUMU AKAN JADI HARI TERAKHIRMU.\"\n\nPerangkonya tidak dicap pos. Hasil cetaknya khas: ekor setiap huruf R terputus."
     },
     {
+      "tahap": 2,
+      "jenis": "amplop",
+      "nama": "Kartu medis Amara",
+      "body": "Selalu dibawa di dalam dompet\n\nALERGI BERAT: kacang almon\nReaksi: sesak napas\nTindakan: segera ke rumah sakit"
+    },
+    {
+      "tahap": 2,
       "jenis": "benda",
       "nama": "Keterangan Indah",
       "benda": "kaset",
@@ -86,40 +95,111 @@
       "rekaman": "/suara/kopi.mp3"
     },
     {
+      "tahap": 2,
       "jenis": "amplop",
       "nama": "Catatan editor",
-      "body": "Tulisan tangan Wira:\n\n\"Bab 3 sampai 9 sama persis dengan naskah kiriman orang lain enam tahun lalu. Penulisnya sudah meninggal.\n\nSetelah acara ini, aku harus bicara ke penerbit.\""
+      "body": "Tulisan tangan Wira:\n\n\"Bab 3 sampai 9 sama persis dengan naskah orang lain enam tahun lalu. Penulisnya sudah meninggal. Amara bersumpah ia membelinya secara sah.\n\nBesok aku ke polisi. Yang menjualnya harus ikut bertanggung jawab.\""
     },
     {
-      "jenis": "benda",
-      "nama": "Botol kecil",
-      "benda": "botol",
-      "body": "Ditemukan di pot tanaman dekat toilet.\n\nTidak ada sidik jari. Dibungkus tisu berlogo \"Hotel Cakrawala\"."
-    },
-    {
-      "jenis": "amplop",
-      "nama": "Nota hotel",
-      "body": "Hotel Cakrawala\n\nKamar 808: Amara, dua malam\nKamar 809: Indah, dua malam\n\nDibayar oleh penerbit."
-    },
-    {
+      "tahap": 2,
       "jenis": "amplop",
       "nama": "Ulasan Leo",
-      "body": "\"Novel ini terasa seperti ditulis dua orang. Yang satu jenius, yang satu Amara.\"\n\nTerbit tiga hari sebelum acara."
+      "body": "\"Novel ini terasa seperti ditulis dua orang. Yang satu jenius, yang satu Amara.\"\n\nKomentar Leo di bawahnya: \"Editornya pun seharusnya malu.\"\n\nWira pernah membuat Leo dipecat."
     },
     {
+      "tahap": 2,
       "jenis": "amplop",
       "nama": "Daftar tamu",
-      "body": "15.10  Indah, menjaga pintu sampai acara selesai\n15.58  Leo, duduk di baris belakang\n\nLeo tidak mendekati meja 4."
+      "body": "Dijaga Indah sejak 15.10 sampai acara selesai\n\n15.14  Empat pembaca\n15.31  Dua wartawan\n15.58  Leo, duduk di baris belakang"
     },
     {
+      "tahap": 2,
       "jenis": "foto",
       "nama": "Pembukaan, 15.48",
       "foto": "panggungbuku"
     },
     {
+      "tahap": 2,
+      "jenis": "benda",
+      "nama": "Botol kecil",
+      "benda": "botol",
+      "body": "Ditemukan di pot tanaman dekat toilet. Bekas racun, tanpa sidik jari.\n\nDibungkus tisu berlogo \"Hotel Cakrawala\"."
+    },
+    {
+      "tahap": 2,
+      "jenis": "amplop",
+      "nama": "Nota hotel",
+      "body": "Hotel Cakrawala\n\nKamar 808: Amara, dua malam\nKamar 809: Indah, dua malam\nRestoran: sarapan rapat hari ini, tiga orang\n\nDibayar oleh penerbit."
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Lembar racun",
+      "body": "Bentuk: serbuk, bisa dicampur ke minuman apa pun\n\nKorban hilang kesadaran 30 sampai 40 menit setelah menelannya.\n\nIsi lambung korban: racun bercampur air jahe. Kopi hanya satu teguk."
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Pintu ruang tunggu",
+      "body": "Dibuka dengan tanda pengenal\n\n15.15  K-04 masuk\n15.17  K-01 masuk\n15.22  K-01 keluar\n15.27  K-07 masuk\n15.36  K-07 keluar\n15.40  K-04 keluar"
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Daftar tanda pengenal",
+      "body": "K-01  Amara\nK-02  Vino\nK-03  Indah\nK-04  Wira\nK-05 sampai K-09  Cadangan\n\nLeo dan karyawan kafe tidak mendapat tanda pengenal."
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Catatan meja depan",
+      "body": "Tulisan Indah\n\n15.05  Kunci mobil Amara dititipkan\n15.11  K-02 tertinggal di hotel. Cadangan diberikan, minta dikembalikan sore ini\n15.20  Bunga datang"
+    },
+    {
+      "tahap": 3,
       "jenis": "amplop",
       "nama": "Pernyataan bar",
-      "body": "Semua minuman dibuat Teguh di depan dua pelanggan. Setelah selesai, cangkir ditaruh di meja ambil.\n\nTeguh pernah ditegur Amara karena salah pesanan bulan lalu."
+      "body": "Teguh tidak meninggalkan bar dari 15.00 sampai 16.05. Dibenarkan enam pelanggan.\n\nCangkir ditaruh di meja ambil sejak 15.38.\nMinuman atas nama penulis digratiskan. Jahe tidak ada di menu."
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Bukti kirim naskah",
+      "body": "Enam tahun lalu\n\nIsi: naskah novel tanpa judul\nDiterima dan diparaf oleh: kepala redaksi\n\nTidak pernah dibalas. Pengirim meninggal setahun kemudian."
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Siaran pers",
+      "body": "\"Penerbit ini didirikan Vino tiga tahun lalu, setelah sepuluh tahun menjadi kepala redaksi di tempat lain. Amara adalah penulis pertamanya.\""
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Cetakan bab 10",
+      "body": "Dari printer di rumah Amara, untuk dikoreksi Wira\n\nCatatan Wira di pinggir halaman: \"Printermu rusak. Semua huruf R putus ekornya.\""
+    }
+  ],
+  "soal": [
+    {
+      "tanya": "Kapan Wira sebenarnya diracun?",
+      "pilihan": [
+        "Antara 15.17 dan 15.22",
+        "Antara 15.27 dan 15.36",
+        "Saat minuman dibuat, 15.38",
+        "Saat cangkir dibawa, 15.49",
+        "Setelah duduk di meja 4, 15.58"
+      ]
+    },
+    {
+      "tanya": "Siapa yang membuat surat ancaman?",
+      "pilihan": [
+        "Amara",
+        "Teguh",
+        "Indah",
+        "Leo",
+        "Vino"
+      ]
     }
   ]
 }

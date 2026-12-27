@@ -1,12 +1,22 @@
 import { useEffect, useState } from 'react';
+import { KASUS } from './data/index.js';
 
 const KUNCI = 'berkas-buntu-v1';
-export const KASUS_BARU = { urut: null, dilihat: [], catatan: '', orang: null, bukti: null, terkunci: false, menyerah: false };
+export const KASUS_BARU = { urut: null, dilihat: [], catatan: '', orang: null, bukti: null, jawab: {}, salah: 0, terkunci: false, menyerah: false };
 
 function baca() {
   try {
     const isi = JSON.parse(localStorage.getItem(KUNCI));
-    return { kasus: isi?.kasus ?? {}, selesai: isi?.selesai ?? {} };
+    const kasus = isi?.kasus ?? {};
+    const selesai = isi?.selesai ?? {};
+    // Kasus yang ceritanya sudah ditulis ulang dimulai dari awal.
+    for (const k of KASUS) {
+      if (k.versi && kasus[k.id]?.versi !== k.versi) {
+        delete kasus[k.id];
+        delete selesai[k.id];
+      }
+    }
+    return { kasus, selesai };
   } catch {
     return { kasus: {}, selesai: {} };
   }
@@ -26,7 +36,7 @@ export function useSimpanan() {
     setData((d) => {
       const lama = { ...KASUS_BARU, ...d.kasus[id] };
       const baru = typeof ubahan === 'function' ? ubahan(lama) : ubahan;
-      return { ...d, kasus: { ...d.kasus, [id]: { ...lama, ...baru } } };
+      return { ...d, kasus: { ...d.kasus, [id]: { ...lama, ...baru, versi: KASUS.find((k) => k.id === id).versi } } };
     });
   const tandaiSelesai = (id) => setData((d) => ({ ...d, selesai: { ...d.selesai, [id]: true } }));
   const hapusSemua = () => setData({ kasus: {}, selesai: {} });

@@ -22,6 +22,7 @@ Ubah alamat `https://unsolvedcase-silk.vercel.app` di `index.html`, supaya prati
 ## Menambah atau mengubah kasus
 
 - `src/data/kasus/<id>.json`: cerita, tersangka, dan barang bukti. Nama bukti dalam satu kasus tidak boleh sama.
+- Kasus sulit bisa memakai `tahap` di tiap bukti (bukti susulan) dan `soal` (pertanyaan tambahan, jawabannya di `jawaban.json`). Naikkan `versi` kalau ceritanya ditulis ulang.
 - `src/data/index.js`: daftar dan urutan kasus di tiap level.
 - `src/data/jawaban.json` (bocoran): pelaku, bukti kunci, kronologi, dan petunjuk jebakan.
 - `src/data/foto.js`: foto beserta tulisan di baliknya.

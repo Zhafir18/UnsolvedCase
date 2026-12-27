@@ -151,6 +151,8 @@ button:focus-visible, textarea:focus-visible { outline: 3px solid #ffd27f; outli
 .foto-depan img { width: 100%; margin-bottom: 10px; }
 .foto-belakang { position: absolute; inset: 0; padding: 24px; display: flex; align-items: center; justify-content: center; background: #e9e1cb; color: #1f2f57; transform: rotateY(180deg); }
 
+.susulan { margin: 0 auto 28px; max-width: 640px; padding: 12px 18px; border-radius: 4px; background: #1d140d; color: #f3ecd9; text-align: center; font-weight: 600; }
+
 /* Tuduhan dan hasil */
 .meja-polos { overflow: hidden; min-height: 100vh; min-height: 100svh; padding: 36px 5% 76px; display: flex; justify-content: center; align-items: flex-start; background: radial-gradient(ellipse at 50% 30%, rgba(255, 206, 128, .3), rgba(20, 10, 4, .7) 80%), #5a3820; }
 .lembar { width: 100%; max-width: 860px; padding: 36px clamp(20px, 5%, 48px); background: var(--kertas); color: var(--tinta); box-shadow: 0 20px 36px rgba(0, 0, 0, .5); display: flex; flex-direction: column; gap: 22px; }

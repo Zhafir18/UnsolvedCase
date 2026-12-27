@@ -1,5 +1,6 @@
 {
   "id": "kembali",
+  "versi": 2,
   "level": "Berat",
   "judul": "Anak yang Kembali",
   "tanya": "Siapa yang menyewa pria yang mengaku sebagai Satya?",
@@ -33,21 +34,24 @@
       "id": "wahyu",
       "nama": "Wahyu",
       "kerja": "penyelidik swasta",
-      "alibi": "\"Saya menemukannya karena petunjuk tanpa nama.\""
+      "alibi": "\"Saya menemukannya karena petunjuk tanpa nama. Tanggal 12 Juli saya masih mencari di Surabaya.\""
     }
   ],
   "bukti": [
     {
+      "tahap": 1,
       "jenis": "amplop",
       "nama": "Ringkasan kasus",
-      "body": "2014  Satya hilang di sungai, umur 12 tahun\n2026  Seorang pria mengaku sebagai Satya\n\nJika Satya masih hidup, seluruh warisan jatuh kepadanya. Hartanya dikelola pengacara sampai ia berumur 30 tahun."
+      "body": "2014  Satya hilang di sungai, umur 12 tahun\n2026  Seorang pria mengaku sebagai Satya\n\nJika Satya masih hidup, seluruh warisan jatuh kepadanya. Menurut wasiat, hartanya dikelola Pak Yusuf sampai ia berumur 30 tahun."
     },
     {
+      "tahap": 1,
       "jenis": "foto",
       "nama": "Hari kepulangan",
       "foto": "sambut"
     },
     {
+      "tahap": 1,
       "jenis": "benda",
       "nama": "Wawancara dengan Satya",
       "benda": "kaset",
@@ -55,55 +59,52 @@
       "rekaman": "/suara/kembali.mp3"
     },
     {
+      "tahap": 1,
       "jenis": "amplop",
-      "nama": "Kartu vaksin Bruno",
-      "body": "Nama: BRUNO\nWarna: cokelat\nLahir: Maret 2016\n\nPemilik: keluarga Satya"
+      "nama": "Hasil tes DNA",
+      "body": "Sampel A: pria yang mengaku Satya\nSampel B: pembanding keluarga, dari Nenek\n\nKecocokan: 100%, IDENTIK\n\nCatatan kaki: \"Nenek dan cucu biasanya berbagi sekitar seperempat DNA.\""
     },
     {
+      "tahap": 1,
       "jenis": "foto",
       "nama": "Album keluarga",
       "foto": "album"
     },
     {
-      "jenis": "amplop",
-      "nama": "Buku pinjam album",
-      "body": "Dicatat Bu Endang\n\nJanuari  Tante Mirna, dua hari\nMaret    Rio, satu hari\nJuni     Pak Yusuf, tiga minggu, \"untuk berkas\"\n\nPria itu muncul pada bulan Agustus."
-    },
-    {
-      "jenis": "amplop",
-      "nama": "Hasil tes DNA",
-      "body": "Sampel A: pria yang mengaku Satya\nSampel B: pembanding keluarga, dari Nenek\n\nKecocokan: 100%, IDENTIK\n\nCatatan kaki: \"Kerabat sedarah berbagi sebagian DNA. Hasil identik hanya muncul pada orang yang sama atau kembar identik.\""
-    },
-    {
-      "jenis": "amplop",
-      "nama": "Tanda terima lab",
-      "body": "Sampel A dan B diterima bersamaan\nDiantar oleh: pemegang kartu tamu 21\n\nBuku tamu lab:\n20  Teknisi listrik\n21  Kantor Hukum, Jalan Veteran 12\n22  Kurir makanan"
-    },
-    {
-      "jenis": "benda",
-      "nama": "Sikat gigi Nenek",
-      "benda": "sikat",
-      "body": "Seharusnya dipakai sebagai sampel B.\n\nMasih tersegel di kantong aslinya. Label: \"Belum diuji\"."
-    },
-    {
-      "jenis": "amplop",
-      "nama": "Catatan puskesmas",
-      "body": "2012\nPasien: Satya, 10 tahun\nPatah tulang lengan KIRI, dijahit\n\nPemeriksaan pria itu, 2026:\nBekas luka di lengan KANAN. Tulang lengan kiri tidak pernah patah."
-    },
-    {
+      "tahap": 1,
       "jenis": "amplop",
       "nama": "Rekening pria itu",
       "body": "Setoran setiap bulan sejak Mei\nPengirim: CV Rukun Abadi\n\nCatatan: \"honor latihan\""
     },
     {
+      "tahap": 2,
+      "jenis": "amplop",
+      "nama": "Buku pinjam album",
+      "body": "Dicatat Bu Endang\n\nJanuari  Tante Mirna, dua hari\nMaret    Rio, satu hari\nJuni     Pak Yusuf, tiga minggu, \"untuk berkas\"\n\nPria itu muncul pada bulan Agustus."
+    },
+    {
+      "tahap": 2,
       "jenis": "amplop",
       "nama": "Akta CV Rukun Abadi",
       "body": "Berdiri: April 2026\nBidang usaha: tidak dijelaskan\nAlamat: Jalan Veteran 12, lantai 2\n\nNama pemilik ditutup atas permintaan."
     },
     {
+      "tahap": 2,
+      "jenis": "amplop",
+      "nama": "Surat Bu Endang",
+      "body": "\"Satya takut anjing. Ia menangis setiap kali ada anjing mendekat. Pria ini tersenyum waktu melihat foto Bruno. Dia bukan anak saya.\""
+    },
+    {
+      "tahap": 2,
+      "jenis": "amplop",
+      "nama": "Pesan Rio",
+      "body": "12 Juli, 20.12, dikirim bersama foto dirinya di meja kasir toko:\n\n\"Masih jaga toko. Kalau sampai ada Satya palsu yang menang, aku bangkrut.\""
+    },
+    {
+      "tahap": 2,
       "jenis": "video",
       "nama": "Kamera stasiun",
-      "body": "Stasiun, sebulan sebelum kepulangan. Pria yang mengaku Satya berdiri menunggu. Seorang pria berjas datang, menyerahkan amplop besar, lalu pergi. Wajahnya membelakangi kamera.",
+      "body": "Stasiun kota ini, 12 Juli, pukul 20.14. Pria yang mengaku Satya berdiri di peron. Seorang pria berjas menyerahkan amplop besar, lalu pergi. Wajahnya tidak terlihat. Ia tidak naik kereta.",
       "video": {
         "berkas": "stasiun",
         "mulai": "20:14:10",
@@ -112,14 +113,93 @@
       }
     },
     {
+      "tahap": 2,
       "jenis": "amplop",
-      "nama": "Pesan Rio",
-      "body": "Kepada temannya:\n\n\"Kalau penipu itu sampai menang, aku bangkrut. Utangku tidak akan pernah lunas.\""
+      "nama": "Buku tamu lab",
+      "body": "9 Agustus\n\n20  Teknisi listrik, motor AB 2085 QN\n21  Pengantar sampel A dan B, Jalan Veteran 12, motor AB 4417 XY\n22  Kurir makanan, motor AB 6120 LD"
     },
     {
+      "tahap": 2,
       "jenis": "amplop",
-      "nama": "Surat Bu Endang",
-      "body": "\"Satya takut anjing. Ia menangis setiap kali ada anjing mendekat. Pria ini tersenyum waktu melihat foto Bruno. Dia bukan anak saya.\""
+      "nama": "Tawaran untuk rumah",
+      "body": "Pembeli bersedia membayar tunai bulan ini.\n\nCatatan Tante Mirna: \"Kalau Satya muncul, rumah tidak bisa dijual. Kalau Satya dinyatakan meninggal, aku dapat separuh.\""
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Kartu vaksin Bruno",
+      "body": "Nama: BRUNO\nWarna: cokelat\nLahir: Maret 2016\n\nPemilik: keluarga Satya"
+    },
+    {
+      "tahap": 3,
+      "jenis": "benda",
+      "nama": "Sikat gigi Nenek",
+      "benda": "sikat",
+      "body": "Seharusnya dipakai sebagai sampel B.\n\nMasih tersegel di kantong aslinya. Label: \"Belum diuji\"."
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Papan nama gedung",
+      "body": "Jalan Veteran 12\n\nLantai 1  Kantor Hukum Yusuf\nLantai 2  Meja kerja sewaan, terbuka untuk umum\nLantai 3  Mata Angin, jasa pencarian orang"
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Tanda terima album",
+      "body": "5 Juni\n\nDiserahkan oleh: Kantor Hukum Yusuf\nKeperluan: bahan pencarian di lapangan\nDikembalikan: 24 Juni\n\nTanda tangan penerima tidak terbaca."
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Perubahan wasiat",
+      "body": "Februari 2026, ditandatangani Nenek\n\nPengelolaan harta Satya dipindahkan dari Pak Yusuf ke bank. Pak Yusuf ikut menyetujui."
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Surat rumah sakit",
+      "body": "Pasien: Yusuf\nOperasi usus buntu\n\nRawat inap 10 sampai 14 Juli\nTidak pernah meninggalkan ruang perawatan."
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Klaim biaya",
+      "body": "Diajukan ke keluarga, belum dibayar\n\n5 Juni   Pindai foto\n12 Juli  Hotel di Surabaya, satu malam\n12 Juli  Karcis nomor 0831\n9 Agu    Bensin motor AB 4417 XY"
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Loket stasiun",
+      "body": "Karcis peron, untuk pengantar yang tidak naik kereta\n\n12 Juli\n0828  18.55\n0829  19.20\n0830  19.41\n0831  20.03\n0832  20.40"
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Pengumuman keluarga",
+      "body": "\"Siapa pun yang berhasil membawa Satya pulang menerima sepersepuluh dari seluruh warisan. Dibayar segera setelah tes DNA menyatakan cocok.\""
+    }
+  ],
+  "soal": [
+    {
+      "tanya": "Mengapa hasil tes DNA identik?",
+      "pilihan": [
+        "Pria itu memang Satya",
+        "Pria itu saudara kembar Satya",
+        "Kedua sampel berasal dari pria itu",
+        "Sampel Nenek tertukar dengan milik Rio",
+        "Laboratorium disuap"
+      ]
+    },
+    {
+      "tanya": "Apa yang membuktikan kenangannya hafalan?",
+      "pilihan": [
+        "Bruno tidak berwarna cokelat",
+        "Rumah itu tidak punya ayunan",
+        "Bruno lahir setelah Satya hilang",
+        "Satya tidak pernah bersekolah",
+        "Bruno milik Rio"
+      ]
     }
   ]
 }
