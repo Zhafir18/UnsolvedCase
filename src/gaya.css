@@ -153,6 +153,43 @@ button:focus-visible, textarea:focus-visible { outline: 3px solid #ffd27f; outli
 
 .susulan { margin: 0 auto 28px; max-width: 640px; padding: 12px 18px; border-radius: 4px; background: #1d140d; color: #f3ecd9; text-align: center; font-weight: 600; }
 
+/* Papan detektif */
+.ruang-papan { min-height: 100vh; min-height: 100svh; padding: 20px 3% 80px; display: flex; flex-direction: column; gap: 18px; background: linear-gradient(#2f3d47, #1b242b); }
+.ruang-papan h1 { font-size: 30px; }
+.ruang-papan .bilah { justify-content: flex-start; padding-right: 60px; }
+.ruang-papan .bilah > * { flex: 0 1 auto; }
+.papan-gulung { overflow-x: auto; border: 14px solid #4a2f1d; box-shadow: 0 18px 30px rgba(0, 0, 0, .45); }
+.gabus { position: relative; min-width: 720px; height: 780px; overflow: hidden; background: radial-gradient(#b98a55 1px, transparent 1.6px) 0 0 / 9px 9px, #a87a48; }
+.gabus svg { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; pointer-events: none; }
+.gabus line { stroke: #c4271b; stroke-width: 3; vector-effect: non-scaling-stroke; }
+.pin { position: absolute; z-index: 1; width: clamp(92px, 11%, 132px); padding: 6px 6px 7px; border: 0; background: #f7f3e8; color: var(--tinta); font-weight: 600; font-size: 14px; line-height: 1.15; overflow-wrap: anywhere; box-shadow: 0 6px 10px rgba(0, 0, 0, .4); transform: translate(-50%, -50%); touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; cursor: grab; }
+.pin::before { content: ''; position: absolute; z-index: 1; left: calc(50% - 7px); top: -6px; width: 14px; height: 14px; border-radius: 50%; background: #c4271b; box-shadow: inset -2px -2px 3px rgba(0, 0, 0, .35), 0 2px 3px rgba(0, 0, 0, .5); }
+.pin img, .pin-amplop { display: block; width: 100%; height: 66px; margin-bottom: 5px; object-fit: cover; pointer-events: none; }
+.pin img.utuh { object-fit: contain; background: #dde6e7; }
+.pin-orang { background: #1d140d; color: #f0eadb; }
+.pin-orang img { height: 88px; object-position: 50% 20%; }
+.pin-amplop { background: linear-gradient(#cb9c63, #cb9c63) 0 0 / 100% 0 no-repeat, #bd8d55; clip-path: none; position: relative; }
+.pin-amplop::after { content: ''; position: absolute; inset: 0; background: #a97a45; clip-path: polygon(0 0, 100% 0, 50% 60%); }
+.pin[aria-pressed='true'] { outline: 4px solid #ffd27f; z-index: 3; }
+.diseret { z-index: 4; cursor: grabbing; box-shadow: 0 16px 24px rgba(0, 0, 0, .5); }
+.ket-tali { position: absolute; z-index: 3; max-width: 150px; padding: 1px 8px 3px; background: #f6e39a; color: #1f2f57; font: 600 19px/1.05 var(--tangan); text-align: center; transform: translate(-50%, -50%); pointer-events: none; }
+.papan-aksi { position: sticky; bottom: 0; z-index: 4; min-height: 82px; padding: 14px 76px 14px 18px; border-radius: 4px; background: #1d140d; display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; justify-content: space-between; }
+.papan-aksi p { flex: 1 1 300px; }
+.papan-tombol { display: flex; flex-wrap: wrap; gap: 10px; }
+.papan-bawah { display: flex; flex-wrap: wrap; gap: 28px; }
+.papan-bawah section { flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 12px; }
+.papan-bawah h2 { font-size: 23px; font-weight: 500; }
+.belum { display: flex; flex-wrap: wrap; gap: 10px; }
+.belum .tombol { min-height: 44px; padding: 6px 14px; font-size: 16px; }
+.tali { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.tali div { display: flex; gap: 10px; margin-top: 6px; }
+.tali input { flex: 1; min-width: 0; min-height: 44px; padding: 4px 12px; border: 0; border-radius: 4px; background: #f6e39a; color: #1f2f57; font: 600 22px/1.2 var(--tangan); }
+.tali input::placeholder { color: #655a33; }
+.tali input:focus-visible { outline: 3px solid #ffd27f; outline-offset: 2px; }
+.tali .tombol { min-height: 44px; padding: 6px 14px; font-size: 16px; }
+
+.daftar-petunjuk { padding-left: 26px; display: flex; flex-direction: column; gap: 12px; font-size: 18px; }
+
 /* Tuduhan dan hasil */
 .meja-polos { overflow: hidden; min-height: 100vh; min-height: 100svh; padding: 36px 5% 76px; display: flex; justify-content: center; align-items: flex-start; background: radial-gradient(ellipse at 50% 30%, rgba(255, 206, 128, .3), rgba(20, 10, 4, .7) 80%), #5a3820; }
 .lembar { width: 100%; max-width: 860px; padding: 36px clamp(20px, 5%, 48px); background: var(--kertas); color: var(--tinta); box-shadow: 0 20px 36px rgba(0, 0, 0, .5); display: flex; flex-direction: column; gap: 22px; }
@@ -176,8 +213,14 @@ button:focus-visible, textarea:focus-visible { outline: 3px solid #ffd27f; outli
 .hasil-cerita { flex: 3 1 340px; display: flex; flex-direction: column; gap: 14px; }
 .hasil-cerita ol { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 14px; }
 .hasil-cerita ol li { display: flex; gap: 16px; }
-.hasil-cerita ol span { flex: none; width: 92px; font: 700 17px/1.4 var(--ketik); color: var(--merah-tua); }
+.hasil-cerita ol span { flex: none; width: 122px; font: 700 17px/1.4 var(--ketik); color: var(--merah-tua); }
 .hasil-cerita ul { padding-left: 20px; display: flex; flex-direction: column; gap: 8px; }
+
+.pangkat { display: flex; flex-wrap: wrap; gap: 6px 22px; align-items: center; padding: 14px 20px; border: 2px solid #a39878; background: #fffdf7; }
+.bintang { font-size: 40px; line-height: 1; color: var(--merah); letter-spacing: 3px; }
+.kartu-hasil { display: flex; flex-wrap: wrap; gap: 28px; align-items: center; border-top: 2px solid; padding-top: 22px; }
+.kartu-hasil img, .kartu-tunggu { width: 230px; aspect-ratio: 4 / 5; box-shadow: 0 10px 20px rgba(0, 0, 0, .35); background: #a87a48; }
+.kartu-hasil > div:last-child { flex: 1 1 240px; display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
 
 #root { position: relative; }
 @media (max-width: 560px) {
@@ -188,7 +231,7 @@ button:focus-visible, textarea:focus-visible { outline: 3px solid #ffd27f; outli
   .lembar h1 { font-size: 31px; }
   .pilihan-orang button { flex-basis: 40%; }
   .hasil-cerita { flex-basis: 100%; }
-  .hasil-cerita ol span { width: 88px; font-size: 16px; }
+  .hasil-cerita ol span { width: 112px; font-size: 16px; }
 }
 
 @keyframes naik { from { opacity: 0; transform: translateY(60px); } }

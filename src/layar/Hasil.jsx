@@ -1,7 +1,9 @@
 import { pergi } from '../alamat.js';
 import { bunyikan } from '../suara.js';
+import KartuHasil from '../bagian/KartuHasil.jsx';
+import { NAMA_PANGKAT, catatan, kataBintang } from '../pangkat.js';
 
-export default function Hasil({ kasus, level, status, kunci, ubah, bukaKasus }) {
+export default function Hasil({ kasus, level, status, kunci, pangkat, bocorkan, ubah, bukaKasus }) {
   const benar = status.orang === kunci.pelaku && (kunci.soal ?? []).every((j, i) => status.jawab[i] === j);
   const tepat = benar && (kunci.soal || status.bukti === kunci.kunci);
   const terbuka = benar || status.menyerah;
@@ -25,6 +27,15 @@ export default function Hasil({ kasus, level, status, kunci, ubah, bukaKasus }) 
           </div>
           <div className={benar ? 'cap hijau' : 'cap'}>{benar ? 'KASUS DITUTUP' : 'BELUM TERBUKTI'}</div>
         </div>
+        {benar && (pangkat ? (
+          <div className="pangkat">
+            <span className="bintang" role="img" aria-label={`${pangkat.bintang} dari 3 bintang`}>{kataBintang(pangkat.bintang)}</span>
+            <div>
+              <h2>{NAMA_PANGKAT[pangkat.bintang]}</h2>
+              <p>{catatan(pangkat)}. Pangkat diambil dari percobaan pertama Anda.</p>
+            </div>
+          </div>
+        ) : <p className="pangkat">Tanpa pangkat, karena jawaban kasus ini pernah Anda buka.</p>)}
         {terbuka && (
           <div className="hasil-isi">
             <div className="hasil-pelaku">
@@ -46,6 +57,7 @@ export default function Hasil({ kasus, level, status, kunci, ubah, bukaKasus }) 
             </div>
           </div>
         )}
+        {benar && pangkat && <KartuHasil kasus={kasus} pangkat={pangkat} />}
         <div className="dua-tombol">
           {terbuka ? (
             <>
@@ -55,7 +67,7 @@ export default function Hasil({ kasus, level, status, kunci, ubah, bukaKasus }) 
           ) : (
             <>
               <button className="tombol merah-isi" onClick={() => { bunyikan('kertas'); ubah({ terkunci: false }); pergi(`/kasus/${kasus.id}`); }}>Periksa bukti lagi</button>
-              <button className="tombol garis" onClick={() => { bunyikan('kertas'); ubah({ menyerah: true }); }}>Menyerah, lihat jawaban</button>
+              <button className="tombol garis" onClick={() => { bunyikan('kertas'); bocorkan(); ubah({ menyerah: true }); }}>Menyerah, lihat jawaban</button>
             </>
           )}
         </div>

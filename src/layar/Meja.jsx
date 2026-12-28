@@ -2,6 +2,8 @@ import { useState } from 'react';
 import { FOTO } from '../data/foto.js';
 import { pergi } from '../alamat.js';
 import { bunyikan } from '../suara.js';
+import Petunjuk from '../bagian/Petunjuk.jsx';
+import { BATAS_PETUNJUK } from '../pangkat.js';
 import { PopupFoto, PopupIsi } from '../bagian/Popup.jsx';
 
 const MIRING = [-3, 3, 1.5, 2.5, 2, -2, -1.5, -2.5];
@@ -40,9 +42,10 @@ function Barang({ b, i, dilihat, klik }) {
   );
 }
 
-export default function Meja({ kasus, level, status, bukti, siap, ubah }) {
+export default function Meja({ kasus, level, status, bukti, siap, petunjuk, ubah }) {
   const [isi, setIsi] = useState(null);
   const [foto, setFoto] = useState(null);
+  const [minta, setMinta] = useState(false);
 
   const periksa = (b) => {
     ubah((s) => ({ dilihat: s.dilihat.includes(b.nama) ? s.dilihat : [...s.dilihat, b.nama] }));
@@ -56,6 +59,8 @@ export default function Meja({ kasus, level, status, bukti, siap, ubah }) {
       <div className="bilah">
         <button className="tombol gelap" onClick={() => { bunyikan('map'); pergi(`/level/${level.id}`); }}>Tutup berkas</button>
         <div className="hitung" role="status">{status.dilihat.length} dari {kasus.bukti.length} bukti</div>
+        <button className="tombol kuning" onClick={() => { bunyikan('foto'); pergi(`/kasus/${kasus.id}/papan`); }}>Papan detektif</button>
+        <button className="tombol terang" onClick={() => { bunyikan('kertas'); setMinta(true); }}>Petunjuk ({status.petunjuk} dari {BATAS_PETUNJUK})</button>
         <button className="tombol merah-isi" disabled={!siap} onClick={() => { bunyikan('kertas'); pergi(`/kasus/${kasus.id}/tuduh`); }}>Tunjuk pelaku</button>
       </div>
 
@@ -107,6 +112,15 @@ export default function Meja({ kasus, level, status, bukti, siap, ubah }) {
         ))}
       </div>
 
+      {minta && (
+        <Petunjuk
+          isi={petunjuk}
+          terbuka={status.petunjuk}
+          siap={siap}
+          buka={() => ubah((s) => ({ petunjuk: Math.min(BATAS_PETUNJUK, s.petunjuk + 1) }))}
+          tutup={() => setMinta(false)}
+        />
+      )}
       {isi && <PopupIsi bukti={isi} bukaFoto={(f) => { bunyikan('foto'); setFoto(f); }} tutup={() => { bunyikan('kertas'); setIsi(null); }} />}
       {foto && <PopupFoto foto={FOTO[foto]} tutup={() => { bunyikan('kertas'); setFoto(null); }} />}
     </main>

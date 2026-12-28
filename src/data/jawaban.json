@@ -28,6 +28,11 @@
       "Kartu Damar memang dipakai, tetapi bukan oleh Damar.",
       "Obeng Bayu tertinggal saat ia memperbaiki engsel pukul 16.00.",
       "Sinta punya utang, tetapi ia terlihat di podium."
+    ],
+    "petunjuk": [
+      "Kartu akses mencatat kartunya, bukan orangnya.",
+      "Siapa yang menerima titipan kartu itu pukul 20.25?",
+      "Bandingkan jam dinding di foto \"Laporan lobi\" dengan cap waktunya."
     ]
   },
   "kereta": {
@@ -59,6 +64,11 @@
       "Syal dan asuransi menunjuk ke Harun. Asuransi itu ternyata syarat dari pembeli.",
       "Rini juga bercelana garis kuning, tetapi ia di kabin masinis sampai 05.20.",
       "Galih masih terjebak di gerbong 4 pada 05.14."
+    ],
+    "petunjuk": [
+      "Ada nama di daftar penumpang yang tidak pernah dilihat siapa pun dengan jelas.",
+      "Syal bisa berpindah tangan. Celana lebih sulit diganti.",
+      "Lihat celana di \"Peron tujuan, 05.10\", lalu cari siapa yang terlambat bekerja pagi itu."
     ]
   },
   "hotel": {
@@ -90,6 +100,11 @@
       "\"S\" di tiket adalah Satrio, yang duduk di sebelah Lukman. Keduanya di luar kota.",
       "Sepatu hak Selvi berukuran 40 dan lama tidak dipakai. Malam itu ia bernyanyi di pesta.",
       "Lukman tampak paling diuntungkan, padahal surat itu dibuat untuk gagal."
+    ],
+    "petunjuk": [
+      "Orang yang paling diuntungkan justru dirugikan oleh surat ini. Siapa yang untung kalau surat itu dianggap palsu?",
+      "Tanggal di surat sengaja dibuat aneh. Surat itu diketik semalam sebelumnya.",
+      "Cocokkan ukuran dan debu di sepatu, lalu lihat siapa yang membayar notanya."
     ]
   },
   "resep": {
@@ -121,6 +136,11 @@
       "Mira memang mengancam, tetapi ia tidak keluar aula sampai 06.30.",
       "Topi koki mengarah ke Gilang, padahal ia baru tiba 05.54 dan rambutnya pendek.",
       "Orang yang melapor kehilangan belum tentu korbannya."
+    ],
+    "petunjuk": [
+      "Laci itu dibuka tanpa dirusak. Pikirkan siapa saja yang bisa punya kuncinya.",
+      "Topi koki sengaja dibuang di sana. Cocokkan isinya dengan rambut para tersangka, lalu cek jam absen.",
+      "Perhatikan benda kecil di \"Pasar pagi\". Bukankah benda itu katanya hilang?"
     ]
   },
   "piala": {
@@ -152,6 +172,11 @@
       "Jaket nomor 7 milik Dimas, tetapi sudah hilang sejak Selasa. Pukul 16.15 ia sedang bermain.",
       "Nama Bu Lestari dipakai sebagai alasan. Ia tidak keluar dari rapat.",
       "Gunting Pak Karyo tertinggal begitu saja. Rumputnya selesai 16.45."
+    ],
+    "petunjuk": [
+      "Jaket di kamera belum tentu dipakai pemiliknya.",
+      "Cek apakah orang yang disebut di \"Buku pinjam kunci\" benar-benar menyuruh.",
+      "Bandingkan nomor telepon di \"Nota bengkel\" dengan \"Kontak panitia\"."
     ]
   },
   "kucing": {
@@ -183,6 +208,11 @@
       "Alergi bukan berarti tidak mau menolong. Obatnya justru jadi petunjuk.",
       "Jas hujan itu milik Bi Inah, tetapi ia sedang di pasar.",
       "Vera cuma besar mulut. Ia di salon sampai pukul tiga."
+    ],
+    "petunjuk": [
+      "Mungkin yang membawa si Putih tidak berniat jahat.",
+      "Ada orang yang mengaku berada di suatu tempat sampai pukul tiga. Cek suratnya.",
+      "Obat dan masker dibeli untuk apa? Hubungkan \"Nota apotek\" dengan \"Kartu klinik hewan\"."
     ]
   },
   "siaran": {
@@ -214,6 +244,11 @@
       "Citra ingin wawancaranya dibatalkan, tetapi ia sudah naik taksi 23.20.",
       "Suara di radio bukan bukti seseorang sedang duduk di studio.",
       "Fitri dan Anton punya catatan waktu yang tidak bisa dibantah."
+    ],
+    "petunjuk": [
+      "Suara di radio tidak membuktikan ada orang di studio.",
+      "Penyiar menyebut cuaca. Benarkah cuacanya seperti itu?",
+      "Bandingkan \"Siaran pukul 00.05\" dengan \"Laporan cuaca\", malam demi malam."
     ]
   },
   "topeng": {
@@ -245,6 +280,11 @@
       "Topeng burung milik Lidya, tetapi bukan Lidya yang memakainya.",
       "Kenaikan asuransi Arman hanya kebetulan. Ia difoto bersama tamu pukul 22.33.",
       "Utang Sekar lunas dari honor lembur."
+    ],
+    "petunjuk": [
+      "Topeng menutupi wajah di dua tempat, bukan hanya di lorong.",
+      "Kontrak meminta sesuatu untuk dua orang. Siapa orang keduanya?",
+      "Lihat tangan mana yang memegang tongkat, lalu cocokkan dengan sarung tangan yang tertinggal."
     ]
   },
   "peta": {
@@ -276,6 +316,11 @@
       "Video hari Kamis tidak ada artinya. Petanya sudah ditukar sejak Selasa malam.",
       "Laila yang menemukan kepalsuan, dan kartunya keluar pukul 17.00.",
       "Kaca pembesar Dewa sudah tertinggal sejak dua minggu sebelumnya."
+    ],
+    "petunjuk": [
+      "Semua orang membahas hari Kamis. Apakah pencuriannya benar terjadi hari itu?",
+      "Bandingkan kedua foto \"Pameran\". Ada noda yang hilang.",
+      "Cari siapa yang masuk antara Selasa sore dan Rabu pagi, lalu cocokkan nomornya di \"Daftar kartu\"."
     ]
   },
   "vila": {
@@ -307,6 +352,11 @@
       "Pengeras suara itu milik Bu Wati, tetapi sedang dipinjam kamar 2.",
       "Burhan ingin membeli murah, tetapi ia main catur di pos ronda.",
       "Nining memang butuh uang, tetapi malam itu sudah menerimanya."
+    ],
+    "petunjuk": [
+      "Dengarkan \"Suara hantu\" sampai habis. Ada suara lain di belakangnya.",
+      "Lihat \"Peta daerah\". Dari mana suara itu bisa berasal?",
+      "Cari tamu yang rumahnya dekat rel, lalu cek siapa yang meminjam pengeras suara."
     ]
   },
   "brankas": {
@@ -338,6 +388,11 @@
       "Tika orang terakhir di lantai 3, tetapi ia pulang 20.32 dan berada di pesta pukul 21.10.",
       "Pulpen Tika wajar ada di sana, karena meja kerjanya di lantai yang sama.",
       "Tiket bioskop Reno asli. Yang keliru adalah jam yang dipakai untuk mencocokkannya."
+    ],
+    "petunjuk": [
+      "Jam di log brankas belum tentu jam kota Anda.",
+      "Kantor pusat dan kantor cabang ini berada di zona waktu yang berbeda. Cek \"Buku manual brankas\".",
+      "Setelah jamnya dikoreksi, cari kendaraan yang ada di \"Buku parkir\" pada jam itu."
     ]
   },
   "mercusuar": {
@@ -373,6 +428,11 @@
       "Alibi pukul 03.10 tidak penting, karena lampunya dimatikan pewaktu.",
       "Jaket kuning dibagikan kepada banyak orang. Ucok sendiri sedang di laut.",
       "Meri berharap ada kapal karam, tetapi ia di rumah sakit."
+    ],
+    "petunjuk": [
+      "Lampu padam pukul 03.10, tetapi pelakunya tidak harus ada di sana pada jam itu.",
+      "Mercusuar hanya bisa dicapai lewat jalan pasir saat surut. Kapan itu?",
+      "Ada angka pengukuran yang mustahil. Bandingkan dengan \"Tabel pasang surut\"."
     ]
   },
   "partitur": {
@@ -404,6 +464,11 @@
       "Semua orang mencari pelaku di babak pertama, padahal saat itu partitur belum hilang.",
       "Rudi memang menginginkannya, tetapi pukul 20.48 ia memesan kue.",
       "Elang merasa naskah itu miliknya, tetapi ia masih di panggung."
+    ],
+    "petunjuk": [
+      "Semua orang membahas babak pertama. Cari bukti kapan partitur itu masih ada.",
+      "Perhatikan latar belakang \"Rangkaian bunga, 20.46\".",
+      "Waktu pencurian kini hanya empat menit. Cari siapa yang masuk ruang tunggu, lalu hitung jumlah lembaran."
     ]
   },
   "anggrek": {
@@ -435,6 +500,11 @@
       "Sandinya terlalu mudah dibaca, karena memang dibuat untuk ditemukan.",
       "Karung Iqbal berisi kompos biasa. Setiap Kamis ia melakukan hal yang sama.",
       "Clara mengancam, tetapi ia di pesawat sepanjang malam."
+    ],
+    "petunjuk": [
+      "Periksa ke mana pecahan kaca jatuh. Dari sisi mana kacanya dipecahkan?",
+      "Sandi yang mudah dibaca biasanya memang ingin dibaca.",
+      "Mungkin anggrek itu tidak pernah dicuri. Hubungkan \"Log suhu rumah kaca\" dengan \"Akar kering\"."
     ]
   },
   "undian": {
@@ -466,6 +536,11 @@
       "Jaket hijau membuat Kiki terlihat bersalah, padahal ia 6 km dari sana.",
       "Tagihan Pak Broto mencurigakan, tetapi 23 warga melihatnya memimpin rapat.",
       "Foto bisa jujur soal tempat, tetapi menipu soal waktu."
+    ],
+    "petunjuk": [
+      "Jaket dan helm bisa dipakai siapa saja, apalagi kalau sedang dijemur.",
+      "Perhatikan tulisan di \"Kafe seberang kota\". Ada yang aneh.",
+      "Foto itu diambil lewat cermin. Baca jamnya sekali lagi, lalu cek jam tutup kafe."
     ]
   },
   "makanmalam": {
@@ -504,6 +579,11 @@
       "dr. Salma berbohong soal telepon pukul 21.20, tetapi pada saat pembunuhan ia benar-benar sedang menelepon rumah sakit.",
       "Alibi Marlina paling kuat, tetapi untuk waktu yang salah.",
       "Haris dan Yoga punya alasan untuk marah, tetapi keduanya ada di luar gerbang."
+    ],
+    "petunjuk": [
+      "Tiga sumber menyebut tiga waktu berbeda. Buktikan dulu sampai jam berapa Baskoro masih hidup.",
+      "Ponsel pengacara ada di zona waktu lain, dan ruang kerja lebih dingin daripada hitungan forensik. Koreksi keduanya.",
+      "Pembunuhan terjadi di antara dua catatan sensor setelah pukul 21.55. Coret semua orang yang punya saksi pada saat itu, lalu cek siapa kerabat pemasok obat."
     ]
   },
   "pendaki": {
@@ -542,6 +622,11 @@
       "Bima berbohong soal tidurnya. Ia pergi ke warung tebing karena Arga berjanji menemuinya, lalu takut dituduh.",
       "Ukuran sepatu Pak Sugeng juga 41, tetapi penjaga pos 2 minum teh bersamanya.",
       "Jadwal ambulans dicetak hari Jumat, sebelum jaga ditukar."
+    ],
+    "petunjuk": [
+      "Bandingkan orang di foto pos dengan ciri Arga di laporan. Apakah mereka orang yang sama?",
+      "Ukuran sepatu di \"Buku pendaki\" milik siapa? Pakai nomor anggota klub, tetapi hasilnya lebih dari satu orang.",
+      "Sebuah jadwal dicetak hari Jumat dan berubah hari Sabtu. Cek nomor petugas di \"Buku tukar jaga\"."
     ]
   },
   "tebusan": {
@@ -580,6 +665,11 @@
       "Gita berbohong karena malu menggadaikan kamera. Studio dan gelangnya membuat ia tampak bersalah.",
       "Faisal menghilang saat telepon masuk, tetapi pukul 17.42 ia sedang membacakan laporan.",
       "Alibi pukul 19.50 tidak berarti apa-apa, karena teleponnya hanya rekaman."
+    ],
+    "petunjuk": [
+      "Dengarkan latar telepon tebusan, lalu cek kapan lonceng itu boleh berbunyi.",
+      "Telepon itu rekaman, jadi alibi pukul 19.50 tidak penting. Lonceng delapan kali berarti jam berapa sebenarnya?",
+      "Cek pelat di Jalan Pasar pada jam itu, lalu cari siapa yang tidak punya saksi pukul 17.42. Nomor berakhiran 4471 muncul dua kali."
     ]
   },
   "kopi": {
@@ -618,6 +708,11 @@
       "Amara memesan kopi almon untuk Wira memakai namanya sendiri karena minuman penulis gratis.",
       "Surat ancaman itu palsu, tetapi pembuatnya bukan pembunuhnya.",
       "Alibi Vino di panggung benar, hanya saja untuk waktu yang tidak penting."
+    ],
+    "petunjuk": [
+      "Seberapa banyak kopi yang benar-benar diminum Wira? Cek hasil laboratorium dan \"Lembar racun\".",
+      "Racun butuh 30 sampai 40 menit untuk bekerja. Hitung mundur dari pukul 16.05.",
+      "Cocokkan hasil hitungan dengan \"Pintu ruang tunggu\". Kartu cadangan itu dipinjam orang yang meninggalkan kartunya di hotel."
     ]
   },
   "kembali": {
@@ -656,6 +751,11 @@
       "Alamat gedung, album, dan wasiat lama membuat Pak Yusuf tampak bersalah. Padahal ia sedang dirawat dan sudah tidak mengelola hartanya.",
       "DNA identik terdengar meyakinkan, padahal nenek dan cucu tidak mungkin identik.",
       "Mirna dan Rio justru rugi kalau Satya kembali."
+    ],
+    "petunjuk": [
+      "Tidak ada nenek dan cucu yang DNA-nya persis sama. Apa artinya kalau hasilnya identik?",
+      "Orang yang meminjam album belum tentu yang memakainya. Cek \"Tanda terima album\" dan \"Papan nama gedung\".",
+      "Bandingkan \"Klaim biaya\" baris demi baris dengan \"Loket stasiun\" dan \"Buku tamu lab\"."
     ]
   }
 }

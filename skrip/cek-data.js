@@ -20,6 +20,7 @@ for (const berkas of readdirSync(new URL('src/data/kasus/', akar))) {
   if (!j) lapor('belum punya jawaban');
   else {
     if (!k.orang.some((o) => o.id === j.pelaku)) lapor(`pelaku "${j.pelaku}" bukan tersangka`);
+    if (j.petunjuk?.length !== 3) lapor('petunjuk harus tiga');
     if (k.soal) {
       if (j.soal?.length !== k.soal.length || k.soal.some((s, i) => !s.pilihan.includes(j.soal[i]))) lapor('jawaban soal tidak ada di pilihan');
     } else if (!nama.includes(j.kunci)) lapor(`bukti kunci "${j.kunci}" tidak ada`);

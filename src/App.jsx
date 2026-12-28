@@ -8,10 +8,11 @@ import TombolSuara from './bagian/TombolSuara.jsx';
 import PilihLevel from './layar/PilihLevel.jsx';
 import PilihKasus from './layar/PilihKasus.jsx';
 import Meja from './layar/Meja.jsx';
+import Papan from './layar/Papan.jsx';
 import Tuduhan from './layar/Tuduhan.jsx';
 import Hasil from './layar/Hasil.jsx';
 
-// Alamat: #/level/<id>, #/kasus/<id>, #/kasus/<id>/tuduh, #/kasus/<id>/hasil. Tombol kembali browser ikut berfungsi.
+// Alamat: #/level/<id>, #/kasus/<id>, #/kasus/<id>/papan, #/kasus/<id>/tuduh, #/kasus/<id>/hasil. Tombol kembali browser ikut berfungsi.
 function bacaAlamat() {
   const [, bagian, id, layar = 'meja'] = window.location.hash.split('/');
   const level = bagian === 'level' ? LEVEL.find((l) => l.id === id) : null;
@@ -23,7 +24,7 @@ function bacaAlamat() {
 
 export default function App() {
   const [{ kasus, level, layar }, setAlamat] = useState(bacaAlamat);
-  const { data, ubahKasus, tandaiSelesai, hapusSemua } = useSimpanan();
+  const { data, ubahKasus, tandaiSelesai, bocorkan, hapusSemua } = useSimpanan();
 
   const pindah = useRef(false);
 
@@ -81,15 +82,18 @@ export default function App() {
     if (layar === 'tuduh' && siap) {
       const kunciJawaban = () => {
         const benar = status.orang === kunci.pelaku && (kunci.soal ?? []).every((j, i) => status.jawab[i] === j);
-        umum.ubah({ terkunci: true, salah: status.salah + (benar ? 0 : 1) });
-        if (benar) tandaiSelesai(kasus.id);
+        // Di kasus tanpa soal, pelaku benar dengan bukti yang kurang tepat tetap menutup kasus, tapi dihitung satu kesalahan.
+        const salah = status.salah + (benar && (kunci.soal || status.bukti === kunci.kunci) ? 0 : 1);
+        umum.ubah({ terkunci: true, salah });
+        if (benar) tandaiSelesai(kasus.id, salah, status.petunjuk);
         bunyikan('cap');
         bunyikan(benar ? 'benar' : 'salah');
         pergi(`/kasus/${kasus.id}/hasil`);
       };
       return <Tuduhan {...umum} kunciJawaban={kunciJawaban} />;
     }
-    if (layar === 'hasil' && status.terkunci) return <Hasil {...umum} kunci={kunci} bukaKasus={bukaKasus} />;
-    return <Meja key={kasus.id} {...umum} />;
+    if (layar === 'hasil' && status.terkunci) return <Hasil {...umum} kunci={kunci} pangkat={data.pangkat[kasus.id]} bocorkan={() => bocorkan(kasus.id)} bukaKasus={bukaKasus} />;
+    if (layar === 'papan') return <Papan key={kasus.id} {...umum} />;
+    return <Meja key={kasus.id} {...umum} petunjuk={kunci.petunjuk} />;
   }
 }

@@ -1,5 +1,6 @@
 import { pergi } from '../alamat.js';
 import { bunyikan } from '../suara.js';
+import { kataBintang } from '../pangkat.js';
 
 export default function PilihKasus({ level, data, bukaKasus }) {
   return (
@@ -23,7 +24,12 @@ export default function PilihKasus({ level, data, bukaKasus }) {
                   {jalan && `, ${s.dilihat.length} sudah diperiksa`}
                 </span>
               </span>
-              {data.selesai[k.id] && <span className="laci-cap">SELESAI</span>}
+              {data.selesai[k.id] && (
+                <span className="laci-cap">
+                  SELESAI
+                  {data.pangkat[k.id] && <span role="img" aria-label={`, ${data.pangkat[k.id].bintang} dari 3 bintang`}> {kataBintang(data.pangkat[k.id].bintang)}</span>}
+                </span>
+              )}
             </button>
           );
         })}
