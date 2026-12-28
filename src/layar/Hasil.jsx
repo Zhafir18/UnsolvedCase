@@ -1,9 +1,12 @@
 import { pergi } from '../alamat.js';
 import { bunyikan } from '../suara.js';
+import { useMedia } from '../ukuran.js';
+import { Lembaran } from '../bagian/Halaman.jsx';
 import KartuHasil from '../bagian/KartuHasil.jsx';
 import { NAMA_PANGKAT, catatan, kataBintang } from '../pangkat.js';
 
 export default function Hasil({ kasus, level, status, kunci, pangkat, bocorkan, ubah, bukaKasus }) {
+  const luas = useMedia('(min-width: 640px)');
   const benar = status.orang === kunci.pelaku && (kunci.soal ?? []).every((j, i) => status.jawab[i] === j);
   const tepat = benar && (kunci.soal || status.bukti === kunci.kunci);
   const terbuka = benar || status.menyerah;
@@ -18,7 +21,7 @@ export default function Hasil({ kasus, level, status, kunci, pangkat, bocorkan, 
   else if (kunci.soal) [judul, teks] = ['Kesimpulan belum cocok', `Setidaknya satu jawaban keliru, tapi kami tidak memberi tahu yang mana. Percobaan gagal: ${status.salah}.`];
 
   return (
-    <main className="meja-polos">
+    <main className="layar meja-polos">
       <div className="lembar lebar">
         <div className="hasil-atas">
           <div role="status">
@@ -27,6 +30,8 @@ export default function Hasil({ kasus, level, status, kunci, pangkat, bocorkan, 
           </div>
           <div className={benar ? 'cap hijau' : 'cap'}>{benar ? 'KASUS DITUTUP' : 'BELUM TERBUKTI'}</div>
         </div>
+        {terbuka && (
+          <Lembaran kolom={luas ? 2 : 1} className="hasil-lembaran">
         {benar && (pangkat ? (
           <div className="pangkat">
             <span className="bintang" role="img" aria-label={`${pangkat.bintang} dari 3 bintang`}>{kataBintang(pangkat.bintang)}</span>
@@ -58,6 +63,8 @@ export default function Hasil({ kasus, level, status, kunci, pangkat, bocorkan, 
           </div>
         )}
         {benar && pangkat && <KartuHasil kasus={kasus} pangkat={pangkat} />}
+          </Lembaran>
+        )}
         <div className="dua-tombol">
           {terbuka ? (
             <>

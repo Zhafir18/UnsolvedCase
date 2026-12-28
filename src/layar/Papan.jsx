@@ -1,21 +1,24 @@
 import { useRef, useState } from 'react';
+import { useUkuran } from '../ukuran.js';
+import { Lembaran } from '../bagian/Halaman.jsx';
 import { FOTO } from '../data/foto.js';
 import { pergi } from '../alamat.js';
 import { bunyikan } from '../suara.js';
-import { PopupFoto, PopupIsi } from '../bagian/Popup.jsx';
+import { Dialog, PopupFoto, PopupIsi } from '../bagian/Popup.jsx';
 
-const KOLOM = 7;
 const jepit = (n, a, b) => Math.min(b, Math.max(a, n));
 const kunciBukti = (b) => `b:${b.nama}`;
 const samaBenang = (t, a, b) => (t.a === a && t.b === b) || (t.a === b && t.b === a);
 
-// Slot kosong pertama di bawah deretan tersangka.
-function slotKosong(letak) {
+// Papan dibagi kotak-kotak. Baris pertama untuk tersangka, sisanya untuk bukti.
+const susunan = (w, h) => (w > h * 1.15 ? { kolom: 7, baris: 5 } : { kolom: 5, baris: 6 });
+
+function slotKosong(letak, { kolom, baris }) {
   const isi = Object.values(letak);
-  for (let i = 0; i < 28; i++) {
-    const x = (i % KOLOM + 0.5) / KOLOM;
-    const y = 0.33 + Math.floor(i / KOLOM) * 0.193;
-    if (!isi.some(([px, py]) => Math.abs(px - x) < 0.07 && Math.abs(py - y) < 0.09)) return [x, y];
+  for (let i = 0; i < kolom * (baris - 1); i++) {
+    const x = ((i % kolom) + 0.5) / kolom;
+    const y = (Math.floor(i / kolom) + 1.5) / baris;
+    if (!isi.some(([px, py]) => Math.abs(px - x) < 0.5 / kolom && Math.abs(py - y) < 0.5 / baris)) return [x, y];
   }
   return [0.5, 0.6];
 }
@@ -28,16 +31,21 @@ function Gambar({ b }) {
 }
 
 export default function Papan({ kasus, status, bukti, ubah }) {
-  const kotak = useRef(null);
+  const [kotak, ukuran] = useUkuran();
+  const kisi = susunan(ukuran.w, ukuran.h);
+  const pinW = Math.min(136, ukuran.w / kisi.kolom - 8);
+  const pinH = Math.min(124, ukuran.h / kisi.baris - 12);
+  const tepi = ([x, y]) => [jepit(x, pinW / 2 / ukuran.w, 1 - pinW / 2 / ukuran.w), jepit(y, (pinH / 2 + 7) / ukuran.h, 1 - pinH / 2 / ukuran.h)];
   const geser = useRef(null);
   const [seret, setSeret] = useState(null);
   const [pilih, setPilih] = useState(null);
   const [hubung, setHubung] = useState(false);
   const [isi, setIsi] = useState(null);
+  const [daftar, setDaftar] = useState(null);
   const [foto, setFoto] = useState(null);
 
   const { letak, benang } = status.papan;
-  const orang = kasus.orang.map((o, i) => ({ kunci: `o:${o.id}`, nama: o.nama, orang: o, awal: [(i + 0.5) / kasus.orang.length, 0.115] }));
+  const orang = kasus.orang.map((o, i) => ({ kunci: `o:${o.id}`, nama: o.nama, orang: o, awal: [(i + 0.5) / kasus.orang.length, 0.5 / kisi.baris] }));
   const terbuka = bukti.filter((b) => status.dilihat.includes(b.nama));
   const tertempel = terbuka.filter((b) => letak[kunciBukti(b)]);
   const sisa = terbuka.filter((b) => !letak[kunciBukti(b)]);
@@ -50,11 +58,20 @@ export default function Papan({ kasus, status, bukti, ubah }) {
   const ubahPapan = (f) => ubah((s) => ({ papan: { ...s.papan, ...f(s.papan) } }));
   const taruh = (k, di) => ubahPapan((p) => ({ letak: { ...p.letak, [k]: di } }));
 
-  const tempel = (daftar) => {
+  const tempel = (pilihan) => {
     bunyikan('foto');
     ubahPapan((p) => {
       const baru = { ...p.letak };
-      for (const b of daftar) baru[kunciBukti(b)] = slotKosong(baru);
+      for (const b of pilihan) baru[kunciBukti(b)] = slotKosong(baru, kisi);
+      return { letak: baru };
+    });
+    if (pilihan.length === sisa.length) setDaftar(null);
+  };
+  const rapikan = () => {
+    bunyikan('foto');
+    ubahPapan(() => {
+      const baru = {};
+      for (const b of tertempel) baru[kunciBukti(b)] = slotKosong(baru, kisi);
       return { letak: baru };
     });
   };
@@ -94,7 +111,7 @@ export default function Papan({ kasus, status, bukti, ubah }) {
     const dy = e.clientY - g.y;
     if (!g.di && Math.hypot(dx, dy) < 6) return;
     const r = kotak.current.getBoundingClientRect();
-    g.di = [jepit(g.dari[0] + dx / r.width, 0.05, 0.95), jepit(g.dari[1] + dy / r.height, 0.08, 0.93)];
+    g.di = tepi([g.dari[0] + dx / r.width, g.dari[1] + dy / r.height]);
     setSeret({ kunci: g.kunci, di: g.di });
   };
   const usai = () => {
@@ -113,7 +130,7 @@ export default function Papan({ kasus, status, bukti, ubah }) {
     if (!arah) return;
     e.preventDefault();
     const [x, y] = posisi(k);
-    taruh(k, [jepit(x + arah[0] * 0.02, 0.05, 0.95), jepit(y + arah[1] * 0.03, 0.08, 0.93)]);
+    taruh(k, tepi([x + arah[0] * 0.02, y + arah[1] * 0.03]));
   };
 
   const lihat = (b) => {
@@ -121,14 +138,17 @@ export default function Papan({ kasus, status, bukti, ubah }) {
   };
 
   return (
-    <main className="ruang-papan">
+    <main className="layar ruang-papan">
       <div className="bilah">
         <button className="tombol gelap" onClick={() => { bunyikan('kertas'); pergi(`/kasus/${kasus.id}`); }}>Kembali ke meja</button>
         <h1 tabIndex={-1}>Papan detektif</h1>
+        <button className="tombol kuning" onClick={() => { bunyikan('amplop'); setDaftar('bukti'); }}>Tempel bukti ({sisa.length})</button>
+        <button className="tombol terang" onClick={() => { bunyikan('kertas'); setDaftar('tali'); }}>Benang ({tali.length})</button>
+        <button className="tombol terang" onClick={rapikan}>Rapikan</button>
       </div>
 
-      <div className="papan-gulung" tabIndex={-1}>
-        <div className="gabus" ref={kotak}>
+      <div className="papan-bingkai">
+        <div className={`gabus ${pinH < 64 ? 'gabus-rendah' : ''}`} ref={kotak} style={{ '--pin-w': `${pinW}px`, '--pin-h': `${pinH}px`, '--pin-huruf': pinW < 96 ? '11px' : '13px' }}>
           <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
             {tali.map((t) => {
               const [a, b] = [posisi(t.a), posisi(t.b)];
@@ -177,9 +197,11 @@ export default function Papan({ kasus, status, bukti, ubah }) {
         )}
       </div>
 
-      <div className="papan-bawah">
-        <section aria-labelledby="belum-tempel">
-          <h2 id="belum-tempel">Bukti yang belum ditempel</h2>
+      {daftar === 'bukti' && (
+        <Dialog label="Tempel bukti ke papan" tutup={() => setDaftar(null)}>
+          <div className="dokumen">
+            <h2>Tempel bukti ke papan</h2>
+            <Lembaran>
           {terbuka.length === 0 && <p>Periksa bukti di meja dulu. Bukti yang sudah diperiksa akan muncul di sini.</p>}
           {terbuka.length > 0 && sisa.length === 0 && <p>Semua bukti yang sudah diperiksa ada di papan.</p>}
           {sisa.length > 0 && (
@@ -188,9 +210,16 @@ export default function Papan({ kasus, status, bukti, ubah }) {
               {sisa.map((b) => <button key={b.nama} className="tombol terang" onClick={() => tempel([b])}>{b.nama}</button>)}
             </div>
           )}
-        </section>
-        <section aria-labelledby="daftar-tali">
-          <h2 id="daftar-tali">Benang merah</h2>
+            </Lembaran>
+            <button className="tombol gelap" onClick={() => setDaftar(null)}>Kembali ke papan</button>
+          </div>
+        </Dialog>
+      )}
+      {daftar === 'tali' && (
+        <Dialog label="Benang merah" tutup={() => setDaftar(null)}>
+          <div className="dokumen">
+            <h2>Benang merah</h2>
+            <Lembaran>
           {tali.length === 0 && <p>Belum ada kartu yang dihubungkan.</p>}
           <ul className="tali">
             {tali.map((t) => {
@@ -216,8 +245,11 @@ export default function Papan({ kasus, status, bukti, ubah }) {
               );
             })}
           </ul>
-        </section>
-      </div>
+            </Lembaran>
+            <button className="tombol gelap" onClick={() => setDaftar(null)}>Kembali ke papan</button>
+          </div>
+        </Dialog>
+      )}
 
       {isi && <PopupIsi bukti={isi} bukaFoto={(f) => { bunyikan('foto'); setFoto(f); }} tutup={() => { bunyikan('kertas'); setIsi(null); }} />}
       {foto && <PopupFoto foto={FOTO[foto]} tutup={() => { bunyikan('kertas'); setFoto(null); }} />}

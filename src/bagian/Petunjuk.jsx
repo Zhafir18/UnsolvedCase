@@ -1,4 +1,5 @@
 import { Dialog } from './Popup.jsx';
+import { Lembaran } from './Halaman.jsx';
 import { BATAS_PETUNJUK } from '../pangkat.js';
 import { bunyikan } from '../suara.js';
 
@@ -14,9 +15,11 @@ export default function Petunjuk({ isi, terbuka, siap, buka, tutup }) {
           <>
             <p>Ada tiga petunjuk, dari yang paling samar sampai yang paling jelas. Setiap petunjuk menurunkan pangkat Anda.</p>
             {terbuka > 0 && (
-              <ol className="daftar-petunjuk" aria-live="polite">
-                {isi.slice(0, terbuka).map((x) => <li key={x}>{x}</li>)}
-              </ol>
+              <Lembaran>
+                <ol className="daftar-petunjuk" aria-live="polite">
+                  {isi.slice(0, terbuka).map((x) => <li key={x}>{x}</li>)}
+                </ol>
+              </Lembaran>
             )}
             {!habis && (
               <button className="tombol merah-isi" onClick={() => { bunyikan('kertas'); buka(); }}>

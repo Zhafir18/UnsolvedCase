@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { FOTO } from '../data/foto.js';
 import { bunyikan } from '../suara.js';
+import { Lembaran } from './Halaman.jsx';
 import Cctv from './Cctv.jsx';
 import Kaset from './Kaset.jsx';
 
@@ -42,7 +43,9 @@ export function PopupIsi({ bukti, bukaFoto, tutup }) {
           <div className="buka-tutup" />
         </div>
       )}
-      <div className={amplop ? 'dokumen dari-amplop' : 'dokumen'}>
+      <div className={`dokumen ${amplop ? 'dari-amplop' : 'bermedia'}`}>
+        {!amplop && (
+        <div className="dok-media">
         {bukti.video && <Cctv video={bukti.video} nama={bukti.nama} />}
         {bukti.rekaman && <Kaset src={bukti.rekaman} />}
         {bukti.benda && !bukti.rekaman && (
@@ -50,8 +53,11 @@ export function PopupIsi({ bukti, bukaFoto, tutup }) {
             <img src={`/gambar/o-${bukti.benda}.webp`} alt="" width="640" height="430" />
           </div>
         )}
+        </div>
+        )}
+        <div className="dok-teks">
         <h2>{bukti.nama}</h2>
-        <div className="ketik baris">{bukti.body}</div>
+        <Lembaran><div className="ketik baris">{bukti.body}</div></Lembaran>
         {foto && (
           <button className="lampiran angkat" onClick={() => bukaFoto(bukti.foto)}>
             <img src={foto.src} alt="" width="960" height="660" />
@@ -59,6 +65,7 @@ export function PopupIsi({ bukti, bukaFoto, tutup }) {
           </button>
         )}
         <button className="tombol gelap" onClick={tutup}>{amplop ? 'Kembalikan ke amplop' : bukti.video ? 'Matikan layar' : 'Letakkan kembali'}</button>
+        </div>
       </div>
     </Dialog>
   );

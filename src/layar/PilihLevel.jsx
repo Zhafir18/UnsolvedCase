@@ -7,7 +7,7 @@ export default function PilihLevel({ data, hapusSemua }) {
   const { selesai } = data;
   const adaProgres = Object.keys(selesai).length > 0 || Object.keys(data.kasus).length > 0;
   return (
-    <main className="ruang">
+    <main className="layar ruang">
       <div className="ruang-kiri">
         <h1 tabIndex={-1}>Berkas Buntu</h1>
         <p>Polisi menyerah. Tarik satu laci, periksa buktinya di meja, lalu tunjuk pelakunya.</p>
@@ -28,13 +28,16 @@ export default function PilihLevel({ data, hapusSemua }) {
           return (
             <button key={l.id} className="laci" onClick={() => { bunyikan('laci'); pergi(`/level/${l.id}`); }}>
               <span className="laci-label">
-                <span className="laci-judul">{l.nama}</span>
+                <span className="laci-baris">
+                  <span className="laci-judul">{l.nama}</span>
+                  {n === l.kasus.length
+                    ? <span className="laci-cap">TUNTAS</span>
+                    : <span className="merah">{n} dari {l.kasus.length} terpecahkan</span>}
+                </span>
                 <span>{l.kasus.length} kasus, {[...new Set([Math.min(...jumlah), Math.max(...jumlah)])].join(' sampai ')} bukti</span>
                 {l.ket && <span>{l.ket}</span>}
-                <span className="merah">{n} dari {l.kasus.length} terpecahkan</span>
               </span>
               <span className="laci-gagang" aria-hidden="true" />
-              {n === l.kasus.length && <span className="laci-cap">TUNTAS</span>}
             </button>
           );
         })}
