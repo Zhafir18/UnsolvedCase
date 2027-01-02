@@ -7,5 +7,6 @@ export const LEVEL = [
   { id: 'sedang', nama: 'Sedang', kasus: ['kereta', 'topeng', 'peta', 'vila', 'brankas'].map(ambil) },
   { id: 'sulit', nama: 'Sulit', kasus: ['hotel', 'mercusuar', 'partitur', 'anggrek', 'undian'].map(ambil) },
   { id: 'berat', nama: 'Berat', ket: 'Pembunuhan, 13 tahun ke atas', kasus: ['makanmalam', 'pendaki', 'tebusan', 'kopi', 'kembali'].map(ambil) },
+  { id: 'mustahil', nama: 'Mustahil', khusus: true, kasus: ['nirmala'].map(ambil) },
 ];
 export const KASUS = LEVEL.flatMap((l) => l.kasus);

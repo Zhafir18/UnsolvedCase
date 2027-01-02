@@ -239,5 +239,17 @@ export const FOTO = {
     judul: "Album keluarga",
     alt: "Foto anak laki-laki berbaju biru di samping anjing cokelat. Tulisan di bawahnya: Satya dan Bruno, 2013",
     back: "Tulisan tangan Nenek. Ia sering tertukar antara Satya dan Rio."
+  },
+  nirmala: {
+    src: "/gambar/f-nirmala.webp",
+    judul: "Makan malam di kapal",
+    alt: "Pak Adiguna berdiri di antara Ratna dan Viktor. Di depannya ada kotak biru terbuka berisi kalung permata. Jam dinding menunjukkan 20.40",
+    back: "Viktor tidak melepaskan pandangan dari kalung itu sepanjang malam."
+  },
+  lobikapal: {
+    src: "/gambar/f-lobikapal.webp",
+    judul: "Kamera lobi, 00.15",
+    alt: "Melati berdiri sendirian di lobi dek 6. Cap waktu kamera 00:15, tetapi jam dinding di belakangnya menunjukkan pukul 01.15",
+    back: "Dicetak langsung dari alat perekam kamera. Cap waktunya tidak diubah."
   }
 };

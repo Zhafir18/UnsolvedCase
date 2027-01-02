@@ -3,6 +3,7 @@ import { useUkuran } from '../ukuran.js';
 import { Lembaran } from '../bagian/Halaman.jsx';
 import { FOTO } from '../data/foto.js';
 import { pergi } from '../alamat.js';
+import GambarBukti from '../bagian/GambarBukti.jsx';
 import { bunyikan } from '../suara.js';
 import { Dialog, PopupFoto, PopupIsi } from '../bagian/Popup.jsx';
 
@@ -11,7 +12,10 @@ const kunciBukti = (b) => `b:${b.nama}`;
 const samaBenang = (t, a, b) => (t.a === a && t.b === b) || (t.a === b && t.b === a);
 
 // Papan dibagi kotak-kotak. Baris pertama untuk tersangka, sisanya untuk bukti.
-const susunan = (w, h) => (w > h * 1.15 ? { kolom: 7, baris: 5 } : { kolom: 5, baris: 6 });
+const susunan = (w, h, n) => {
+  const kolom = w > h * 1.15 ? 7 : 5;
+  return { kolom, baris: 1 + Math.max(kolom === 7 ? 4 : 5, Math.ceil(n / kolom)) };
+};
 
 function slotKosong(letak, { kolom, baris }) {
   const isi = Object.values(letak);
@@ -23,17 +27,10 @@ function slotKosong(letak, { kolom, baris }) {
   return [0.5, 0.6];
 }
 
-function Gambar({ b }) {
-  if (b.jenis === 'foto') return <img src={FOTO[b.foto].src} alt="" draggable="false" />;
-  if (b.jenis === 'video') return <img src={`/gambar/l-${b.video.berkas}.webp`} alt="" draggable="false" />;
-  if (b.jenis === 'benda') return <img className="utuh" src={`/gambar/o-${b.benda}.webp`} alt="" draggable="false" />;
-  return <span className="pin-amplop" aria-hidden="true" />;
-}
-
 export default function Papan({ kasus, status, bukti, ubah }) {
   const [kotak, ukuran] = useUkuran();
-  const kisi = susunan(ukuran.w, ukuran.h);
-  const pinW = Math.min(136, ukuran.w / kisi.kolom - 8);
+  const kisi = susunan(ukuran.w, ukuran.h, kasus.bukti.length);
+  const pinW = Math.min(136, ukuran.w / Math.max(kisi.kolom, kasus.orang.length) - 8);
   const pinH = Math.min(124, ukuran.h / kisi.baris - 12);
   const tepi = ([x, y]) => [jepit(x, pinW / 2 / ukuran.w, 1 - pinW / 2 / ukuran.w), jepit(y, (pinH / 2 + 7) / ukuran.h, 1 - pinH / 2 / ukuran.h)];
   const geser = useRef(null);
@@ -170,7 +167,7 @@ export default function Papan({ kasus, status, bukti, ubah }) {
                 onKeyDown={(e) => tombolPanah(e, k.kunci)}
                 onClick={() => geser.current !== 'baru' && klik(k.kunci)}
               >
-                {k.orang ? <img src={`/gambar/p-${k.orang.id}.webp`} alt="" draggable="false" /> : <Gambar b={k.bukti} />}
+                {k.orang ? <img src={`/gambar/p-${k.orang.id}.webp`} alt="" draggable="false" /> : <GambarBukti b={k.bukti} />}
                 <span>{k.nama}</span>
               </button>
             );

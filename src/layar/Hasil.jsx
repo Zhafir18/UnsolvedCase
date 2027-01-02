@@ -51,12 +51,6 @@ export default function Hasil({ kasus, level, status, kunci, pangkat, bocorkan, 
                 : <p><strong>Bukti kunci:</strong> {kunci.kunci}</p>}
             </div>
             <div className="hasil-cerita">
-              <h2>Yang sebenarnya terjadi</h2>
-              <ol>
-                {kunci.jalan.map((j) => (
-                  <li key={j.waktu}><span>{j.waktu}</span><p>{j.kejadian}</p></li>
-                ))}
-              </ol>
               <h2>Petunjuk yang menjebak</h2>
               <ul>{kunci.jebak.map((x) => <li key={x}>{x}</li>)}</ul>
             </div>
@@ -69,6 +63,7 @@ export default function Hasil({ kasus, level, status, kunci, pangkat, bocorkan, 
           {terbuka ? (
             <>
               <button className="tombol garis" onClick={() => { bunyikan('map'); pergi(`/level/${level.id}`); }}>Pilih kasus lain</button>
+              <button className="tombol merah-isi" onClick={() => { bunyikan('kertas'); pergi(`/kasus/${kasus.id}/kronologi`); }}>Lihat kronologi</button>
               {berikut && <button className="tombol gelap" onClick={() => bukaKasus(berikut)}>Kasus berikutnya</button>}
             </>
           ) : (

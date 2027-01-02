@@ -26,7 +26,7 @@ export default function PilihLevel({ data, hapusSemua }) {
           const n = l.kasus.filter((k) => selesai[k.id]).length;
           const jumlah = l.kasus.map((k) => k.bukti.length);
           return (
-            <button key={l.id} className="laci" onClick={() => { bunyikan('laci'); pergi(`/level/${l.id}`); }}>
+            <button key={l.id} className={l.khusus ? 'laci laci-khusus' : 'laci'} onClick={() => { bunyikan('laci'); pergi(`/level/${l.id}`); }}>
               <span className="laci-label">
                 <span className="laci-baris">
                   <span className="laci-judul">{l.nama}</span>

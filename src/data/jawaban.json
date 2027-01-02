@@ -5,23 +5,41 @@
     "jalan": [
       {
         "waktu": "20.08",
-        "kejadian": "Bayu menguji lampu darurat. Wulan memotret dirinya di lobi yang gelap. Jam dinding menunjukkan 20.10."
+        "kejadian": "Bayu menguji lampu darurat. Wulan memotret dirinya di lobi yang gelap. Jam dinding menunjukkan 20.10.",
+        "bukti": [
+          "Laporan lobi",
+          "Jadwal teknisi"
+        ]
       },
       {
         "waktu": "20.25",
-        "kejadian": "Damar menitipkan kartu aksesnya di meja depan."
+        "kejadian": "Damar menitipkan kartu aksesnya di meja depan.",
+        "bukti": [
+          "Kartu akses"
+        ]
       },
       {
         "waktu": "20.58",
-        "kejadian": "Wulan masuk gudang memakai kartu Damar, lalu memotong kanvas dari bingkainya."
+        "kejadian": "Wulan masuk gudang memakai kartu Damar, lalu memotong kanvas dari bingkainya.",
+        "bukti": [
+          "Log pintu gudang",
+          "Gudang, 21.15"
+        ]
       },
       {
         "waktu": "21.01",
-        "kejadian": "Damar menelepon dari lobi dan tidak menemukan siapa pun. Meja depan kosong."
+        "kejadian": "Damar menelepon dari lobi dan tidak menemukan siapa pun. Meja depan kosong.",
+        "bukti": [
+          "Rekaman telepon"
+        ]
       },
       {
         "waktu": "21.30",
-        "kejadian": "Wulan mengirim kanvas dalam tabung karton 90 cm. Cap waktu fotonya ia ubah menjadi 21:02."
+        "kejadian": "Wulan mengirim kanvas dalam tabung karton 90 cm. Cap waktu fotonya ia ubah menjadi 21:02.",
+        "bukti": [
+          "Buku paket",
+          "Laporan lobi"
+        ]
       }
     ],
     "jebak": [
@@ -33,6 +51,30 @@
       "Kartu akses mencatat kartunya, bukan orangnya.",
       "Siapa yang menerima titipan kartu itu pukul 20.25?",
       "Bandingkan jam dinding di foto \"Laporan lobi\" dengan cap waktunya."
+    ],
+    "bersih": [
+      {
+        "orang": "damar",
+        "alasan": "Kartunya sedang dititipkan di meja depan, dan pukul 21.01 sampai 21.05 ia menelepon dari lobi.",
+        "bukti": [
+          "Kartu akses",
+          "Rekaman telepon"
+        ]
+      },
+      {
+        "orang": "sinta",
+        "alasan": "Ia terlihat di panggung pukul 21.03.",
+        "bukti": [
+          "Panggung, 21.03"
+        ]
+      },
+      {
+        "orang": "bayu",
+        "alasan": "Mobilnya keluar pukul 20.31 dan tidak pernah kembali.",
+        "bukti": [
+          "Struk parkir"
+        ]
+      }
     ]
   },
   "kereta": {
@@ -41,23 +83,42 @@
     "jalan": [
       {
         "waktu": "Siang",
-        "kejadian": "Joko membeli tiket 5C atas nama \"H. Santosa\" agar jejaknya mengarah ke Harun."
+        "kejadian": "Joko membeli tiket 5C atas nama \"H. Santosa\" agar jejaknya mengarah ke Harun.",
+        "bukti": [
+          "Daftar penumpang"
+        ]
       },
       {
         "waktu": "Lewat 00.40",
-        "kejadian": "Restorasi tutup. Joko memancing Harun ke gerbong 7, mengambil syalnya, lalu menguncinya dari luar."
+        "kejadian": "Restorasi tutup. Joko memancing Harun ke gerbong 7, mengambil syalnya, lalu menguncinya dari luar.",
+        "bukti": [
+          "Nota restorasi",
+          "Kesaksian Harun"
+        ]
       },
       {
         "waktu": "01.15",
-        "kejadian": "Joko duduk di 5C memakai topi. Rini mengira ia penumpang biasa."
+        "kejadian": "Joko duduk di 5C memakai topi. Rini mengira ia penumpang biasa.",
+        "bukti": [
+          "Catatan kondektur",
+          "Topi hitam"
+        ]
       },
       {
         "waktu": "05.10",
-        "kejadian": "Joko turun memakai syal Harun, tetapi masih mengenakan celana seragam bergaris kuning."
+        "kejadian": "Joko turun memakai syal Harun, tetapi masih mengenakan celana seragam bergaris kuning.",
+        "bukti": [
+          "Peron tujuan, 05.10",
+          "Kru malam itu",
+          "Laporan stasiun"
+        ]
       },
       {
         "waktu": "05.45",
-        "kejadian": "Ia kembali dan baru membuka restorasi, terlambat 45 menit."
+        "kejadian": "Ia kembali dan baru membuka restorasi, terlambat 45 menit.",
+        "bukti": [
+          "Nota restorasi"
+        ]
       }
     ],
     "jebak": [
@@ -69,6 +130,30 @@
       "Ada nama di daftar penumpang yang tidak pernah dilihat siapa pun dengan jelas.",
       "Syal bisa berpindah tangan. Celana lebih sulit diganti.",
       "Lihat celana di \"Peron tujuan, 05.10\", lalu cari siapa yang terlambat bekerja pagi itu."
+    ],
+    "bersih": [
+      {
+        "orang": "harun",
+        "alasan": "Ia ditemukan terkunci dari luar. Asuransinya ternyata syarat dari pembeli.",
+        "bukti": [
+          "Kunci bagasi",
+          "Surat pembeli"
+        ]
+      },
+      {
+        "orang": "rini",
+        "alasan": "Ia di kabin masinis dari 01.30 sampai 05.20.",
+        "bukti": [
+          "Catatan kondektur"
+        ]
+      },
+      {
+        "orang": "galih",
+        "alasan": "Pukul 05.14 ia masih terjebak di gerbong 4, sesudah pencurinya turun.",
+        "bukti": [
+          "Laporan stasiun"
+        ]
+      }
     ]
   },
   "hotel": {
@@ -77,23 +162,43 @@
     "jalan": [
       {
         "waktu": "2 Februari",
-        "kejadian": "Nira menyimpan wasiat resmi. Ia tahu hotel akan dilelang kalau muncul wasiat lain."
+        "kejadian": "Nira menyimpan wasiat resmi. Ia tahu hotel akan dilelang kalau muncul wasiat lain.",
+        "bukti": [
+          "Wasiat resmi"
+        ]
       },
       {
         "waktu": "10 Maret",
-        "kejadian": "PT Kenanga Delapan, beralamat sama dengan kantor Nira, sudah membayar uang muka lelang. Saat itu surat palsunya belum ditemukan."
+        "kejadian": "PT Kenanga Delapan, beralamat sama dengan kantor Nira, sudah membayar uang muka lelang. Saat itu surat palsunya belum ditemukan.",
+        "bukti": [
+          "Peserta lelang"
+        ]
       },
       {
         "waktu": "12 Mar 21.45",
-        "kejadian": "Rapat istirahat satu jam. Nira berjalan lima menit ke hotel, masih memakai tali pengenal biru."
+        "kejadian": "Rapat istirahat satu jam. Nira berjalan lima menit ke hotel, masih memakai tali pengenal biru.",
+        "bukti": [
+          "Agenda rapat notaris",
+          "Kesaksian Tomo",
+          "Gerbang hotel, 22.10"
+        ]
       },
       {
         "waktu": "12 Mar 22.05",
-        "kejadian": "Ia mengetik di meja resepsionis dan sengaja memakai tanggal besok, supaya surat itu dicurigai dan sengketa dimulai."
+        "kejadian": "Ia mengetik di meja resepsionis dan sengaja memakai tanggal besok, supaya surat itu dicurigai dan sengketa dimulai.",
+        "bukti": [
+          "Lembar 13 Maret",
+          "Contoh ketikan",
+          "Log kunci kamar 12"
+        ]
       },
       {
         "waktu": "13 Mar 08.10",
-        "kejadian": "Ia membersihkan debu kamar 12 dari sepatu ukuran 37 dan mengganti tumitnya. Notanya ditagih ke kantornya sendiri."
+        "kejadian": "Ia membersihkan debu kamar 12 dari sepatu ukuran 37 dan mengganti tumitnya. Notanya ditagih ke kantornya sendiri.",
+        "bukti": [
+          "Nota tukang sepatu",
+          "Laporan kamar 12"
+        ]
       }
     ],
     "jebak": [
@@ -105,6 +210,37 @@
       "Orang yang paling diuntungkan justru dirugikan oleh surat ini. Siapa yang untung kalau surat itu dianggap palsu?",
       "Tanggal di surat sengaja dibuat aneh. Surat itu diketik semalam sebelumnya.",
       "Cocokkan ukuran dan debu di sepatu, lalu lihat siapa yang membayar notanya."
+    ],
+    "bersih": [
+      {
+        "orang": "lukman",
+        "alasan": "Ia di luar kota sejak 12 Maret sore, dan surat itu justru dibuat untuk gagal.",
+        "bukti": [
+          "Tiket bus Lukman"
+        ]
+      },
+      {
+        "orang": "tomo",
+        "alasan": "Ia difoto di gerbang pukul 22.10.",
+        "bukti": [
+          "Gerbang hotel, 22.10"
+        ]
+      },
+      {
+        "orang": "selvi",
+        "alasan": "Ia bernyanyi di pesta pernikahan. Sepatunya ukuran 40 dan sudah lama tidak dipakai.",
+        "bukti": [
+          "Pesta pernikahan",
+          "Sepatu hak"
+        ]
+      },
+      {
+        "orang": "satrio",
+        "alasan": "Ia \"S\" di tiket bus, duduk di sebelah Lukman sampai tujuan.",
+        "bukti": [
+          "Tiket bus Lukman"
+        ]
+      }
     ]
   },
   "resep": {
@@ -113,23 +249,41 @@
     "jalan": [
       {
         "waktu": "Seminggu lalu",
-        "kejadian": "Ratih mengaku kuncinya hilang, supaya nanti siapa pun bisa dicurigai."
+        "kejadian": "Ratih mengaku kuncinya hilang, supaya nanti siapa pun bisa dicurigai.",
+        "bukti": [
+          "Laci dapur, 06.20"
+        ]
       },
       {
         "waktu": "05.40",
-        "kejadian": "Ia masuk dengan kunci sendiri, memakai topi dan baju koki, lalu mengambil buku itu."
+        "kejadian": "Ia masuk dengan kunci sendiri, memakai topi dan baju koki, lalu mengambil buku itu.",
+        "bukti": [
+          "Kamera dapur",
+          "Topi koki"
+        ]
       },
       {
         "waktu": "06.10",
-        "kejadian": "Laci ditemukan terbuka. Tidak ada kerusakan karena memang dibuka dengan kunci."
+        "kejadian": "Laci ditemukan terbuka. Tidak ada kerusakan karena memang dibuka dengan kunci.",
+        "bukti": [
+          "Laporan dapur",
+          "Laci dapur, 06.20"
+        ]
       },
       {
         "waktu": "07.05",
-        "kejadian": "Ratih difoto di pasar. Kunci bergantungan roti kuning yang katanya hilang tergantung di pinggangnya."
+        "kejadian": "Ratih difoto di pasar. Kunci bergantungan roti kuning yang katanya hilang tergantung di pinggangnya.",
+        "bukti": [
+          "Pasar pagi"
+        ]
       },
       {
         "waktu": "Alasannya",
-        "kejadian": "Pabrik mau membeli buku aslinya. Seno tidak akan setuju, jadi buku itu harus tampak dicuri."
+        "kejadian": "Pabrik mau membeli buku aslinya. Seno tidak akan setuju, jadi buku itu harus tampak dicuri.",
+        "bukti": [
+          "Surat pabrik roti",
+          "Perjanjian keluarga"
+        ]
       }
     ],
     "jebak": [
@@ -141,6 +295,29 @@
       "Laci itu dibuka tanpa dirusak. Pikirkan siapa saja yang bisa punya kuncinya.",
       "Topi koki sengaja dibuang di sana. Cocokkan isinya dengan rambut para tersangka, lalu cek jam absen.",
       "Perhatikan benda kecil di \"Pasar pagi\". Bukankah benda itu katanya hilang?"
+    ],
+    "bersih": [
+      {
+        "orang": "gilang",
+        "alasan": "Ia masih di atas ojek sampai 05.54, sedangkan pencurinya terekam pukul 05.40.",
+        "bukti": [
+          "Absen Gilang"
+        ]
+      },
+      {
+        "orang": "mira",
+        "alasan": "Ia di aula lomba sejak 05.20 dan baru keluar pukul 06.30.",
+        "bukti": [
+          "Daftar hadir lomba"
+        ]
+      },
+      {
+        "orang": "usman",
+        "alasan": "Ia membongkar tepung di Toko Fajar dari 05.25 sampai 06.05.",
+        "bukti": [
+          "Nota tepung"
+        ]
+      }
     ]
   },
   "piala": {
@@ -149,23 +326,42 @@
     "jalan": [
       {
         "waktu": "Siang",
-        "kejadian": "Saat berlatih menyerahkan piala, Nadia menjatuhkannya. Gagangnya patah. Ia mengembalikannya ke lemari dan panik."
+        "kejadian": "Saat berlatih menyerahkan piala, Nadia menjatuhkannya. Gagangnya patah. Ia mengembalikannya ke lemari dan panik.",
+        "bukti": [
+          "Nota bengkel",
+          "Pesan OSIS"
+        ]
       },
       {
         "waktu": "16.05",
-        "kejadian": "Ia meminjam kunci dengan alasan disuruh Bu Lestari, yang saat itu sedang rapat."
+        "kejadian": "Ia meminjam kunci dengan alasan disuruh Bu Lestari, yang saat itu sedang rapat.",
+        "bukti": [
+          "Buku pinjam kunci",
+          "Keterangan Bu Lestari"
+        ]
       },
       {
         "waktu": "16.10",
-        "kejadian": "Ia memakai jaket Dimas yang tertinggal di ruang OSIS supaya tidak dikenali kamera."
+        "kejadian": "Ia memakai jaket Dimas yang tertinggal di ruang OSIS supaya tidak dikenali kamera.",
+        "bukti": [
+          "Kamera lorong",
+          "Barang hilang"
+        ]
       },
       {
         "waktu": "16.50",
-        "kejadian": "Piala sampai di bengkel las. Nomor teleponnya cocok dengan nomor Nadia di daftar panitia."
+        "kejadian": "Piala sampai di bengkel las. Nomor teleponnya cocok dengan nomor Nadia di daftar panitia.",
+        "bukti": [
+          "Nota bengkel",
+          "Kontak panitia"
+        ]
       },
       {
         "waktu": "16.55",
-        "kejadian": "Ia membatalkan gladi resik, karena pialanya baru selesai hari Jumat."
+        "kejadian": "Ia membatalkan gladi resik, karena pialanya baru selesai hari Jumat.",
+        "bukti": [
+          "Pesan OSIS"
+        ]
       }
     ],
     "jebak": [
@@ -177,6 +373,30 @@
       "Jaket di kamera belum tentu dipakai pemiliknya.",
       "Cek apakah orang yang disebut di \"Buku pinjam kunci\" benar-benar menyuruh.",
       "Bandingkan nomor telepon di \"Nota bengkel\" dengan \"Kontak panitia\"."
+    ],
+    "bersih": [
+      {
+        "orang": "dimas",
+        "alasan": "Jaketnya sudah hilang sejak Selasa, dan pukul 16.15 ia sedang bertanding.",
+        "bukti": [
+          "Barang hilang",
+          "Latihan basket, 16.15"
+        ]
+      },
+      {
+        "orang": "lestari",
+        "alasan": "Ia tidak keluar dari rapat dan berbicara tepat pukul 16.10.",
+        "bukti": [
+          "Notulen rapat guru"
+        ]
+      },
+      {
+        "orang": "karyo",
+        "alasan": "Ia memotong rumput di lapangan belakang sampai 16.45.",
+        "bukti": [
+          "Gunting rumput"
+        ]
+      }
     ]
   },
   "kucing": {
@@ -185,23 +405,39 @@
     "jalan": [
       {
         "waktu": "Beberapa hari lalu",
-        "kejadian": "Raka curiga si Putih sedang mengandung, tetapi Nyonya Hasan tetap ingin mengikutkannya lomba."
+        "kejadian": "Raka curiga si Putih sedang mengandung, tetapi Nyonya Hasan tetap ingin mengikutkannya lomba.",
+        "bukti": [
+          "Kartu klinik hewan"
+        ]
       },
       {
         "waktu": "Kemarin",
-        "kejadian": "Karena alergi, ia membeli obat dan masker sebagai persiapan."
+        "kejadian": "Karena alergi, ia membeli obat dan masker sebagai persiapan.",
+        "bukti": [
+          "Nota apotek"
+        ]
       },
       {
         "waktu": "12.30",
-        "kejadian": "Ia minta izin pulang dari sekolah."
+        "kejadian": "Ia minta izin pulang dari sekolah.",
+        "bukti": [
+          "Surat izin sekolah"
+        ]
       },
       {
         "waktu": "13.25",
-        "kejadian": "Ia keluar lewat pintu samping memakai jas hujan Bi Inah, membawa si Putih di dalam keranjang."
+        "kejadian": "Ia keluar lewat pintu samping memakai jas hujan Bi Inah, membawa si Putih di dalam keranjang.",
+        "bukti": [
+          "Kamera samping",
+          "Jas hujan kuning"
+        ]
       },
       {
         "waktu": "14.05",
-        "kejadian": "Klinik memastikan dugaannya. Si Putih aman dan dititipkan sampai lomba selesai."
+        "kejadian": "Klinik memastikan dugaannya. Si Putih aman dan dititipkan sampai lomba selesai.",
+        "bukti": [
+          "Kartu klinik hewan"
+        ]
       }
     ],
     "jebak": [
@@ -213,6 +449,29 @@
       "Mungkin yang membawa si Putih tidak berniat jahat.",
       "Ada orang yang mengaku berada di suatu tempat sampai pukul tiga. Cek suratnya.",
       "Obat dan masker dibeli untuk apa? Hubungkan \"Nota apotek\" dengan \"Kartu klinik hewan\"."
+    ],
+    "bersih": [
+      {
+        "orang": "tono",
+        "alasan": "Mobilnya melewati gerbang tol pukul 13.12 dan baru kembali 14.18, bersama Nyonya Hasan.",
+        "bukti": [
+          "Catatan tol"
+        ]
+      },
+      {
+        "orang": "inah",
+        "alasan": "Ia difoto di pasar pukul 13.20.",
+        "bukti": [
+          "Pasar, 13.20"
+        ]
+      },
+      {
+        "orang": "vera",
+        "alasan": "Ia di salon dari 12.30 sampai 15.05.",
+        "bukti": [
+          "Nota salon"
+        ]
+      }
     ]
   },
   "siaran": {
@@ -221,23 +480,42 @@
     "jalan": [
       {
         "waktu": "Minggu malam",
-        "kejadian": "Yudha merekam siaran palsu selama 20 menit. Di luar memang sedang hujan petir."
+        "kejadian": "Yudha merekam siaran palsu selama 20 menit. Di luar memang sedang hujan petir.",
+        "bukti": [
+          "Kaset cadangan",
+          "Laporan cuaca"
+        ]
       },
       {
         "waktu": "Senin, 00.05",
-        "kejadian": "Ia memutar rekaman itu seolah siaran langsung, lalu menutup tirai ruang siar."
+        "kejadian": "Ia memutar rekaman itu seolah siaran langsung, lalu menutup tirai ruang siar.",
+        "bukti": [
+          "Siaran pukul 00.05",
+          "Ruang siar, 00.15"
+        ]
       },
       {
         "waktu": "00.12",
-        "kejadian": "Ia keluar ke lorong, mengambil pita wawancara, dan kembali ke ruang siar."
+        "kejadian": "Ia keluar ke lorong, mengambil pita wawancara, dan kembali ke ruang siar.",
+        "bukti": [
+          "Kamera lorong siar",
+          "Laporan studio"
+        ]
       },
       {
         "waktu": "00.25",
-        "kejadian": "Rekaman selesai dan ia melanjutkan siaran seperti biasa."
+        "kejadian": "Rekaman selesai dan ia melanjutkan siaran seperti biasa.",
+        "bukti": [
+          "Siaran pukul 00.05"
+        ]
       },
       {
         "waktu": "Kesalahannya",
-        "kejadian": "Ia menyebut hujan deras, padahal Senin malam langit cerah."
+        "kejadian": "Ia menyebut hujan deras, padahal Senin malam langit cerah.",
+        "bukti": [
+          "Siaran pukul 00.05",
+          "Laporan cuaca"
+        ]
       }
     ],
     "jebak": [
@@ -249,6 +527,29 @@
       "Suara di radio tidak membuktikan ada orang di studio.",
       "Penyiar menyebut cuaca. Benarkah cuacanya seperti itu?",
       "Bandingkan \"Siaran pukul 00.05\" dengan \"Laporan cuaca\", malam demi malam."
+    ],
+    "bersih": [
+      {
+        "orang": "citra",
+        "alasan": "Satpam mengantarnya naik taksi pukul 23.20.",
+        "bukti": [
+          "Buku tamu"
+        ]
+      },
+      {
+        "orang": "fitri",
+        "alasan": "Ia makan di warung bersama dua kru dari 00.02 sampai 00.40.",
+        "bukti": [
+          "Nota warung"
+        ]
+      },
+      {
+        "orang": "anton",
+        "alasan": "Ia di atap dari 23.55 sampai 00.34, dan pintunya hanya satu.",
+        "bukti": [
+          "Log pintu atap"
+        ]
+      }
     ]
   },
   "topeng": {
@@ -257,23 +558,42 @@
     "jalan": [
       {
         "waktu": "Sebelum pesta",
-        "kejadian": "Bagas membawa seorang asisten. Karena itu ia meminta konsumsi untuk dua orang."
+        "kejadian": "Bagas membawa seorang asisten. Karena itu ia meminta konsumsi untuk dua orang.",
+        "bukti": [
+          "Kontrak pesulap"
+        ]
       },
       {
         "waktu": "22.20",
-        "kejadian": "Asistennya naik panggung memakai topeng harimau. Tidak ada yang tahu wajah di baliknya."
+        "kejadian": "Asistennya naik panggung memakai topeng harimau. Tidak ada yang tahu wajah di baliknya.",
+        "bukti": [
+          "Pertunjukan sulap, 22.30",
+          "Daftar topeng"
+        ]
       },
       {
         "waktu": "22.25",
-        "kejadian": "Lidya menaruh topeng burungnya di luar ruang medis. Bagas meminjamnya."
+        "kejadian": "Lidya menaruh topeng burungnya di luar ruang medis. Bagas meminjamnya.",
+        "bukti": [
+          "Kesaksian Lidya",
+          "Catatan ruang medis"
+        ]
       },
       {
         "waktu": "22.32",
-        "kejadian": "Ia masuk ke kamar rias. Sarung tangan kirinya terjatuh di sana."
+        "kejadian": "Ia masuk ke kamar rias. Sarung tangan kirinya terjatuh di sana.",
+        "bukti": [
+          "Kamera lorong rias",
+          "Sarung tangan putih"
+        ]
       },
       {
         "waktu": "Buktinya",
-        "kejadian": "Di foto, pesulap memegang tongkat dengan tangan kanan. Bagas kidal."
+        "kejadian": "Di foto, pesulap memegang tongkat dengan tangan kanan. Bagas kidal.",
+        "bukti": [
+          "Pertunjukan sulap, 22.30",
+          "Kontrak pesulap"
+        ]
       }
     ],
     "jebak": [
@@ -285,6 +605,29 @@
       "Topeng menutupi wajah di dua tempat, bukan hanya di lorong.",
       "Kontrak meminta sesuatu untuk dua orang. Siapa orang keduanya?",
       "Lihat tangan mana yang memegang tongkat, lalu cocokkan dengan sarung tangan yang tertinggal."
+    ],
+    "bersih": [
+      {
+        "orang": "arman",
+        "alasan": "Ia difoto bersama tamu pukul 22.33.",
+        "bukti": [
+          "Bersama tamu, 22.33"
+        ]
+      },
+      {
+        "orang": "lidya",
+        "alasan": "Ia di ruang medis dari 22.25 sampai 22.50, dijaga perawat.",
+        "bukti": [
+          "Catatan ruang medis"
+        ]
+      },
+      {
+        "orang": "sekar",
+        "alasan": "Ia menata piring dari 22.20 sampai 22.45, diawasi kepala dapur.",
+        "bukti": [
+          "Catatan dapur"
+        ]
+      }
     ]
   },
   "peta": {
@@ -293,23 +636,41 @@
     "jalan": [
       {
         "waktu": "Senin",
-        "kejadian": "Hendra memesan cetakan peta di atas kertas tua, atas nama fakultas."
+        "kejadian": "Hendra memesan cetakan peta di atas kertas tua, atas nama fakultas.",
+        "bukti": [
+          "Nota percetakan"
+        ]
       },
       {
         "waktu": "Selasa 15.00",
-        "kejadian": "Foto pengunjung masih menunjukkan peta asli, dengan noda cokelat di sudutnya."
+        "kejadian": "Foto pengunjung masih menunjukkan peta asli, dengan noda cokelat di sudutnya.",
+        "bukti": [
+          "Pameran, Selasa 15.00"
+        ]
       },
       {
         "waktu": "Selasa 18.20",
-        "kejadian": "Setelah semua pulang, Hendra masuk dengan kartu 07 dan menukar peta."
+        "kejadian": "Setelah semua pulang, Hendra masuk dengan kartu 07 dan menukar peta.",
+        "bukti": [
+          "Buku masuk arsip",
+          "Daftar kartu"
+        ]
       },
       {
         "waktu": "Rabu 09.00",
-        "kejadian": "Di foto pagi itu nodanya sudah tidak ada. Yang dipajang adalah cetakan."
+        "kejadian": "Di foto pagi itu nodanya sudah tidak ada. Yang dipajang adalah cetakan.",
+        "bukti": [
+          "Pameran, Rabu 09.00",
+          "Kesaksian Laila"
+        ]
       },
       {
         "waktu": "Kamis",
-        "kejadian": "Penukaran baru diketahui. Alibi mengajarnya benar, tetapi untuk hari yang salah."
+        "kejadian": "Penukaran baru diketahui. Alibi mengajarnya benar, tetapi untuk hari yang salah.",
+        "bukti": [
+          "Laporan arsip",
+          "Jadwal mengajar"
+        ]
       }
     ],
     "jebak": [
@@ -321,6 +682,31 @@
       "Semua orang membahas hari Kamis. Apakah pencuriannya benar terjadi hari itu?",
       "Bandingkan kedua foto \"Pameran\". Ada noda yang hilang.",
       "Cari siapa yang masuk antara Selasa sore dan Rabu pagi, lalu cocokkan nomornya di \"Daftar kartu\"."
+    ],
+    "bersih": [
+      {
+        "orang": "surya",
+        "alasan": "Ia tamu umum tanpa kartu. Video hari Kamis tidak penting, karena petanya sudah ditukar.",
+        "bukti": [
+          "Daftar kartu",
+          "Kamera Kamis"
+        ]
+      },
+      {
+        "orang": "laila",
+        "alasan": "Kartunya keluar Selasa pukul 17.00 dan baru masuk lagi Rabu pagi.",
+        "bukti": [
+          "Buku masuk arsip"
+        ]
+      },
+      {
+        "orang": "dewa",
+        "alasan": "Kartunya keluar Selasa pukul 16.30, dan datanya sudah lengkap tanpa peta itu.",
+        "bukti": [
+          "Buku masuk arsip",
+          "Skripsi Dewa"
+        ]
+      }
     ]
   },
   "vila": {
@@ -329,23 +715,43 @@
     "jalan": [
       {
         "waktu": "Di rumah",
-        "kejadian": "Jefri merekam suara hantu palsu. Rumahnya di pinggir rel, jadi klakson kereta ikut terekam."
+        "kejadian": "Jefri merekam suara hantu palsu. Rumahnya di pinggir rel, jadi klakson kereta ikut terekam.",
+        "bukti": [
+          "Suara hantu",
+          "Daftar tamu"
+        ]
       },
       {
         "waktu": "19.00",
-        "kejadian": "Ia meminjam pengeras suara milik vila dan menyembunyikannya di loteng."
+        "kejadian": "Ia meminjam pengeras suara milik vila dan menyembunyikannya di loteng.",
+        "bukti": [
+          "Buku pinjam barang",
+          "Pengeras suara"
+        ]
       },
       {
         "waktu": "01.10",
-        "kejadian": "Rekaman diputar. Seprai putih ditarik dengan tali jemuran di antara dua pohon."
+        "kejadian": "Rekaman diputar. Seprai putih ditarik dengan tali jemuran di antara dua pohon.",
+        "bukti": [
+          "Kamera halaman",
+          "Catatan jemuran"
+        ]
       },
       {
         "waktu": "01.12",
-        "kejadian": "Semua lari ke depan. Jefri mengaku mengejar suara ke belakang, lalu masuk lewat dapur."
+        "kejadian": "Semua lari ke depan. Jefri mengaku mengejar suara ke belakang, lalu masuk lewat dapur.",
+        "bukti": [
+          "Laporan vila",
+          "Halaman, 01.16"
+        ]
       },
       {
         "waktu": "Kesalahannya",
-        "kejadian": "Tidak ada rel dalam jarak 38 km dari vila, tetapi hantunya diiringi suara kereta."
+        "kejadian": "Tidak ada rel dalam jarak 38 km dari vila, tetapi hantunya diiringi suara kereta.",
+        "bukti": [
+          "Suara hantu",
+          "Peta daerah"
+        ]
       }
     ],
     "jebak": [
@@ -357,6 +763,31 @@
       "Dengarkan \"Suara hantu\" sampai habis. Ada suara lain di belakangnya.",
       "Lihat \"Peta daerah\". Dari mana suara itu bisa berasal?",
       "Cari tamu yang rumahnya dekat rel, lalu cek siapa yang meminjam pengeras suara."
+    ],
+    "bersih": [
+      {
+        "orang": "wati",
+        "alasan": "Pengeras suara miliknya sedang dipinjam kamar 2, dan ia difoto di halaman depan pukul 01.16.",
+        "bukti": [
+          "Buku pinjam barang",
+          "Halaman, 01.16"
+        ]
+      },
+      {
+        "orang": "nining",
+        "alasan": "Ia ada di halaman depan bersama Bu Wati, dan uang yang ia butuhkan sudah ditransfer.",
+        "bukti": [
+          "Halaman, 01.16",
+          "Pesan Nining"
+        ]
+      },
+      {
+        "orang": "burhan",
+        "alasan": "Ia bermain catur di pos ronda, 2 km dari vila.",
+        "bukti": [
+          "Buku ronda"
+        ]
+      }
     ]
   },
   "brankas": {
@@ -365,23 +796,41 @@
     "jalan": [
       {
         "waktu": "Tiga bulan ini",
-        "kejadian": "Reno memakai uang kas. Audit hari Senin akan membongkarnya, jadi isi brankas harus tampak dicuri."
+        "kejadian": "Reno memakai uang kas. Audit hari Senin akan membongkarnya, jadi isi brankas harus tampak dicuri.",
+        "bukti": [
+          "Surat audit"
+        ]
       },
       {
         "waktu": "20.50",
-        "kejadian": "Film selesai. Ia punya alibi untuk pukul 20.10 jam Denpasar."
+        "kejadian": "Film selesai. Ia punya alibi untuk pukul 20.10 jam Denpasar.",
+        "bukti": [
+          "Tiket bioskop"
+        ]
       },
       {
         "waktu": "21.02",
-        "kejadian": "Motornya, DK 4417, masuk ke parkiran kantor."
+        "kejadian": "Motornya, DK 4417, masuk ke parkiran kantor.",
+        "bukti": [
+          "Buku parkir",
+          "Data karyawan",
+          "Kamera lobi"
+        ]
       },
       {
         "waktu": "21.10",
-        "kejadian": "Brankas dibuka. Log menulis 20.10 karena memakai jam Jakarta, selisih satu jam dari Denpasar."
+        "kejadian": "Brankas dibuka. Log menulis 20.10 karena memakai jam Jakarta, selisih satu jam dari Denpasar.",
+        "bukti": [
+          "Log brankas",
+          "Buku manual brankas"
+        ]
       },
       {
         "waktu": "21.22",
-        "kejadian": "Ia keluar dan pulang seperti orang yang baru selesai menonton."
+        "kejadian": "Ia keluar dan pulang seperti orang yang baru selesai menonton.",
+        "bukti": [
+          "Buku parkir"
+        ]
       }
     ],
     "jebak": [
@@ -393,6 +842,30 @@
       "Jam di log brankas belum tentu jam kota Anda.",
       "Kantor pusat dan kantor cabang ini berada di zona waktu yang berbeda. Cek \"Buku manual brankas\".",
       "Setelah jamnya dikoreksi, cari kendaraan yang ada di \"Buku parkir\" pada jam itu."
+    ],
+    "bersih": [
+      {
+        "orang": "hadi",
+        "alasan": "Pukul 21.10 waktu Denpasar ia masih rapat daring di depan 14 orang.",
+        "bukti": [
+          "Notulen rapat daring"
+        ]
+      },
+      {
+        "orang": "tika",
+        "alasan": "Ia pulang pukul 20.32 dan difoto di pesta pukul 21.10.",
+        "bukti": [
+          "Absen Tika",
+          "Ulang tahun, 21.10"
+        ]
+      },
+      {
+        "orang": "udin",
+        "alasan": "Ia terekam di balik meja satpam saat orang berhelm itu lewat.",
+        "bukti": [
+          "Kamera lobi"
+        ]
+      }
     ]
   },
   "mercusuar": {
@@ -401,27 +874,50 @@
     "jalan": [
       {
         "waktu": "Sebelumnya",
-        "kejadian": "Permintaan Rosa untuk memindahkan jalur kapal ditolak tiga kali."
+        "kejadian": "Permintaan Rosa untuk memindahkan jalur kapal ditolak tiga kali.",
+        "bukti": [
+          "Surat terumbu"
+        ]
       },
       {
         "waktu": "23.30",
-        "kejadian": "Pak Jala minum teh yang sudah dicampur obat tidur."
+        "kejadian": "Pak Jala minum teh yang sudah dicampur obat tidur.",
+        "bukti": [
+          "Buku harian Pak Jala"
+        ]
       },
       {
         "waktu": "01.40",
-        "kejadian": "Saat air surut, Rosa menyeberang lewat jalan pasir dan memasang pewaktu."
+        "kejadian": "Saat air surut, Rosa menyeberang lewat jalan pasir dan memasang pewaktu.",
+        "bukti": [
+          "Tabel pasang surut",
+          "Pantai, 01.40",
+          "Pewaktu"
+        ]
       },
       {
         "waktu": "02.28",
-        "kejadian": "Ia kembali ke stasiun dengan celana basah."
+        "kejadian": "Ia kembali ke stasiun dengan celana basah.",
+        "bukti": [
+          "Kamera dermaga"
+        ]
       },
       {
         "waktu": "03.10",
-        "kejadian": "Pewaktu mematikan lampu, jauh setelah ia pergi."
+        "kejadian": "Pewaktu mematikan lampu, jauh setelah ia pergi.",
+        "bukti": [
+          "Laporan mercusuar",
+          "Pewaktu",
+          "Radio kapal"
+        ]
       },
       {
         "waktu": "Kesalahannya",
-        "kejadian": "Ia mengarang angka pengukuran. Pukul 01.30 air sedang surut di sekitar 0,4 m, bukan 1,9 m."
+        "kejadian": "Ia mengarang angka pengukuran. Pukul 01.30 air sedang surut di sekitar 0,4 m, bukan 1,9 m.",
+        "bukti": [
+          "Catatan penelitian Rosa",
+          "Tabel pasang surut"
+        ]
       }
     ],
     "jebak": [
@@ -433,6 +929,37 @@
       "Lampu padam pukul 03.10, tetapi pelakunya tidak harus ada di sana pada jam itu.",
       "Mercusuar hanya bisa dicapai lewat jalan pasir saat surut. Kapan itu?",
       "Ada angka pengukuran yang mustahil. Bandingkan dengan \"Tabel pasang surut\"."
+    ],
+    "bersih": [
+      {
+        "orang": "jala",
+        "alasan": "Ia dibius lewat termos tehnya dan baru bangun 03.30.",
+        "bukti": [
+          "Buku harian Pak Jala"
+        ]
+      },
+      {
+        "orang": "bram",
+        "alasan": "Ia ada di kapal yang kandas, dan izinnya sendiri yang terancam dicabut.",
+        "bukti": [
+          "Radio kapal",
+          "Polis kapal"
+        ]
+      },
+      {
+        "orang": "ucok",
+        "alasan": "Radar mencatat perahunya di selat utara sepanjang malam.",
+        "bukti": [
+          "Log pelabuhan"
+        ]
+      },
+      {
+        "orang": "meri",
+        "alasan": "Perawat mencatat kehadirannya setiap jam dari 23.00 sampai 05.00.",
+        "bukti": [
+          "Kartu jaga rumah sakit"
+        ]
+      }
     ]
   },
   "partitur": {
@@ -441,23 +968,41 @@
     "jalan": [
       {
         "waktu": "20.45",
-        "kejadian": "Babak pertama selesai. Johan turun lebih dulu, saat Elang masih memberi hormat."
+        "kejadian": "Babak pertama selesai. Johan turun lebih dulu, saat Elang masih memberi hormat.",
+        "bukti": [
+          "Kamera panggung"
+        ]
       },
       {
         "waktu": "20.46",
-        "kejadian": "Petugas memotret rangkaian bunga. Di belakangnya, partitur masih ada di dalam kotak."
+        "kejadian": "Petugas memotret rangkaian bunga. Di belakangnya, partitur masih ada di dalam kotak.",
+        "bukti": [
+          "Rangkaian bunga, 20.46"
+        ]
       },
       {
         "waktu": "20.47",
-        "kejadian": "Johan masuk ke ruang tunggu seorang diri dan menyelipkan lima lembar itu ke mapnya."
+        "kejadian": "Johan masuk ke ruang tunggu seorang diri dan menyelipkan lima lembar itu ke mapnya.",
+        "bukti": [
+          "Log ruang tunggu",
+          "Inventaris"
+        ]
       },
       {
         "waktu": "20.50",
-        "kejadian": "Ia membunyikan alarm dan berpura-pura menemukan kotak yang kosong."
+        "kejadian": "Ia membunyikan alarm dan berpura-pura menemukan kotak yang kosong.",
+        "bukti": [
+          "Laporan gedung",
+          "Kotak kaca, 20.52"
+        ]
       },
       {
         "waktu": "Buktinya",
-        "kejadian": "Mapnya berisi 41 lembar, lebih lima dari yang seharusnya."
+        "kejadian": "Mapnya berisi 41 lembar, lebih lima dari yang seharusnya.",
+        "bukti": [
+          "Map konduktor",
+          "Inventaris"
+        ]
       }
     ],
     "jebak": [
@@ -469,6 +1014,37 @@
       "Semua orang membahas babak pertama. Cari bukti kapan partitur itu masih ada.",
       "Perhatikan latar belakang \"Rangkaian bunga, 20.46\".",
       "Waktu pencurian kini hanya empat menit. Cari siapa yang masuk ruang tunggu, lalu hitung jumlah lembaran."
+    ],
+    "bersih": [
+      {
+        "orang": "elang",
+        "alasan": "Ia masih memberi hormat di panggung sampai lewat 20.46 dan tidak tercatat masuk ruang tunggu.",
+        "bukti": [
+          "Kamera panggung",
+          "Log ruang tunggu"
+        ]
+      },
+      {
+        "orang": "karina",
+        "alasan": "Ia diwawancarai langsung di lobi dari 20.44 sampai 20.52.",
+        "bukti": [
+          "Wawancara Karina"
+        ]
+      },
+      {
+        "orang": "dini",
+        "alasan": "Ia menjalankan lampu secara manual pada 20.45, 20.46, dan 20.49.",
+        "bukti": [
+          "Log lampu"
+        ]
+      },
+      {
+        "orang": "rudi",
+        "alasan": "Ia di bar, memesan kue pukul 20.48.",
+        "bukti": [
+          "Nota kafe gedung"
+        ]
+      }
     ]
   },
   "anggrek": {
@@ -477,23 +1053,42 @@
     "jalan": [
       {
         "waktu": "Selasa",
-        "kejadian": "Pemanas mati. Dr. Wening menerima peringatannya, tetapi terlambat. Anggrek itu mati dalam semalam."
+        "kejadian": "Pemanas mati. Dr. Wening menerima peringatannya, tetapi terlambat. Anggrek itu mati dalam semalam.",
+        "bukti": [
+          "Log suhu rumah kaca",
+          "Lembar perawatan"
+        ]
       },
       {
         "waktu": "Selasa sampai Kamis",
-        "kejadian": "Ia melarang Iqbal masuk dan membuang tanaman mati itu ke bak kompos."
+        "kejadian": "Ia melarang Iqbal masuk dan membuang tanaman mati itu ke bak kompos.",
+        "bukti": [
+          "Keterangan Iqbal",
+          "Akar kering"
+        ]
       },
       {
         "waktu": "Kamis malam",
-        "kejadian": "Ia memecahkan pot dan kaca. Karena dipukul dari dalam, pecahannya jatuh di luar."
+        "kejadian": "Ia memecahkan pot dan kaca. Karena dipukul dari dalam, pecahannya jatuh di luar.",
+        "bukti": [
+          "Di luar rumah kaca",
+          "Laporan rumah kaca"
+        ]
       },
       {
         "waktu": "Catatan sandi",
-        "kejadian": "Ia menulis pesan \"TASYA AMBIL JAM 2\" untuk mengarahkan kecurigaan ke asistennya."
+        "kejadian": "Ia menulis pesan \"TASYA AMBIL JAM 2\" untuk mengarahkan kecurigaan ke asistennya.",
+        "bukti": [
+          "Catatan bersandi",
+          "Label rak"
+        ]
       },
       {
         "waktu": "Alasannya",
-        "kejadian": "Kalau mati karena lalai, ia harus mengembalikan dana. Kalau dicuri, asuransi yang membayar."
+        "kejadian": "Kalau mati karena lalai, ia harus mengembalikan dana. Kalau dicuri, asuransi yang membayar.",
+        "bukti": [
+          "Perjanjian dana"
+        ]
       }
     ],
     "jebak": [
@@ -505,6 +1100,36 @@
       "Periksa ke mana pecahan kaca jatuh. Dari sisi mana kacanya dipecahkan?",
       "Sandi yang mudah dibaca biasanya memang ingin dibaca.",
       "Mungkin anggrek itu tidak pernah dicuri. Hubungkan \"Log suhu rumah kaca\" dengan \"Akar kering\"."
+    ],
+    "bersih": [
+      {
+        "orang": "iqbal",
+        "alasan": "Karungnya berisi kompos, seperti setiap Kamis malam.",
+        "bukti": [
+          "Kamera gerbang"
+        ]
+      },
+      {
+        "orang": "clara",
+        "alasan": "Ia di pesawat dari 21.15 sampai 05.40.",
+        "bukti": [
+          "Boarding pass Clara"
+        ]
+      },
+      {
+        "orang": "farid",
+        "alasan": "Kartu kamar dan mobilnya tidak bergerak semalaman.",
+        "bukti": [
+          "Catatan hotel Farid"
+        ]
+      },
+      {
+        "orang": "tasya",
+        "alasan": "Ia difoto di kapal feri Kamis pukul 22.00.",
+        "bukti": [
+          "Kapal feri, Kamis 22.00"
+        ]
+      }
     ]
   },
   "undian": {
@@ -513,23 +1138,42 @@
     "jalan": [
       {
         "waktu": "Sore, 15.50",
-        "kejadian": "Yosep berfoto di kafe lewat cermin. Tulisan dan jamnya terbalik, sehingga 3.50 terlihat seperti 8.10."
+        "kejadian": "Yosep berfoto di kafe lewat cermin. Tulisan dan jamnya terbalik, sehingga 3.50 terlihat seperti 8.10.",
+        "bukti": [
+          "Kafe seberang kota"
+        ]
       },
       {
         "waktu": "19.30",
-        "kejadian": "Nomor undian keluar. Yosep belum membayar patungan, jadi ia tidak mendapat bagian."
+        "kejadian": "Nomor undian keluar. Yosep belum membayar patungan, jadi ia tidak mendapat bagian.",
+        "bukti": [
+          "Laporan warung",
+          "Daftar patungan"
+        ]
       },
       {
         "waktu": "20.10",
-        "kejadian": "Ia memakai jaket dan helm Kiki yang sedang dijemur, lalu mengambil tiket dari toples."
+        "kejadian": "Ia memakai jaket dan helm Kiki yang sedang dijemur, lalu mengambil tiket dari toples.",
+        "bukti": [
+          "Kamera warung",
+          "Kesaksian Kiki"
+        ]
       },
       {
         "waktu": "Setelahnya",
-        "kejadian": "Helm dibuang di selokan. Ia menunjukkan foto kafe sebagai alibi."
+        "kejadian": "Helm dibuang di selokan. Ia menunjukkan foto kafe sebagai alibi.",
+        "bukti": [
+          "Helm hijau",
+          "Kafe seberang kota"
+        ]
       },
       {
         "waktu": "Buktinya",
-        "kejadian": "Tulisan di foto terbalik, dan kafe itu tutup setiap hari pukul 17.00."
+        "kejadian": "Tulisan di foto terbalik, dan kafe itu tutup setiap hari pukul 17.00.",
+        "bukti": [
+          "Papan nama kafe",
+          "Kafe seberang kota"
+        ]
       }
     ],
     "jebak": [
@@ -541,6 +1185,36 @@
       "Jaket dan helm bisa dipakai siapa saja, apalagi kalau sedang dijemur.",
       "Perhatikan tulisan di \"Kafe seberang kota\". Ada yang aneh.",
       "Foto itu diambil lewat cermin. Baca jamnya sekali lagi, lalu cek jam tutup kafe."
+    ],
+    "bersih": [
+      {
+        "orang": "ajeng",
+        "alasan": "Ia melayani pembeli tanpa putus, termasuk tepat pukul 20.10.",
+        "bukti": [
+          "Rekap kasir"
+        ]
+      },
+      {
+        "orang": "broto",
+        "alasan": "Ia memimpin rapat RT di depan 23 warga.",
+        "bukti": [
+          "Daftar hadir rapat RT"
+        ]
+      },
+      {
+        "orang": "linda",
+        "alasan": "Ia mengukur seragam satu keluarga dari 19.45 sampai 20.35.",
+        "bukti": [
+          "Buku jahitan Linda"
+        ]
+      },
+      {
+        "orang": "kiki",
+        "alasan": "Pukul 20.11 ia menyerahkan pesanan, 6 km dari warung.",
+        "bukti": [
+          "Riwayat antar Kiki"
+        ]
+      }
     ]
   },
   "makanmalam": {
@@ -552,27 +1226,51 @@
     "jalan": [
       {
         "waktu": "21.21",
-        "kejadian": "dr. Salma masuk memakai mantel keluarga. Ia mengaku menandatangani pembelian obat tanpa memeriksa. Ia pergi pukul 21.28, dan Baskoro masih hidup."
+        "kejadian": "dr. Salma masuk memakai mantel keluarga. Ia mengaku menandatangani pembelian obat tanpa memeriksa. Ia pergi pukul 21.28, dan Baskoro masih hidup.",
+        "bukti": [
+          "Kamera lorong rumah",
+          "Sensor pintu ruang kerja"
+        ]
       },
       {
         "waktu": "21.55",
-        "kejadian": "Baskoro meninggalkan pesan untuk pengacaranya. Ponsel di Makassar mencatat 22.55 karena waktunya lebih cepat satu jam."
+        "kejadian": "Baskoro meninggalkan pesan untuk pengacaranya. Ponsel di Makassar mencatat 22.55 karena waktunya lebih cepat satu jam.",
+        "bukti": [
+          "Pesan untuk pengacara",
+          "Surat kuasa"
+        ]
       },
       {
         "waktu": "22.02",
-        "kejadian": "Marlina masuk. Perusahaan pemasok obat palsu itu milik adiknya, Rudi Hartono. Ia membunuh Baskoro dengan pemberat kertas."
+        "kejadian": "Marlina masuk. Perusahaan pemasok obat palsu itu milik adiknya, Rudi Hartono. Ia membunuh Baskoro dengan pemberat kertas.",
+        "bukti": [
+          "Sensor pintu ruang kerja",
+          "Pemberat kertas",
+          "Akta pemasok obat"
+        ]
       },
       {
         "waktu": "22.08",
-        "kejadian": "Ia menurunkan suhu ruangan supaya kematian tampak terjadi saat ia masih menelepon adiknya."
+        "kejadian": "Ia menurunkan suhu ruangan supaya kematian tampak terjadi saat ia masih menelepon adiknya.",
+        "bukti": [
+          "Panel pendingin ruang kerja"
+        ]
       },
       {
         "waktu": "22.09",
-        "kejadian": "Ia sengaja memasang jam tangan di tangan yang salah dan menyobek sarung tangan, supaya dr. Salma terlihat memalsukan waktu."
+        "kejadian": "Ia sengaja memasang jam tangan di tangan yang salah dan menyobek sarung tangan, supaya dr. Salma terlihat memalsukan waktu.",
+        "bukti": [
+          "Jam tangan korban",
+          "Makan malam, 20.30"
+        ]
       },
       {
         "waktu": "Koreksinya",
-        "kejadian": "Ruangan 8 derajat lebih dingin, jadi perkiraan forensik bergeser 40 menit: 21.55 sampai 22.25. Hanya Marlina yang tidak punya saksi pada 22.02 sampai 22.09."
+        "kejadian": "Ruangan 8 derajat lebih dingin, jadi perkiraan forensik bergeser 40 menit: 21.55 sampai 22.25. Hanya Marlina yang tidak punya saksi pada 22.02 sampai 22.09.",
+        "bukti": [
+          "Hasil forensik",
+          "Pedoman suhu tubuh"
+        ]
       }
     ],
     "jebak": [
@@ -584,6 +1282,38 @@
       "Tiga sumber menyebut tiga waktu berbeda. Buktikan dulu sampai jam berapa Baskoro masih hidup.",
       "Ponsel pengacara ada di zona waktu lain, dan ruang kerja lebih dingin daripada hitungan forensik. Koreksi keduanya.",
       "Pembunuhan terjadi di antara dua catatan sensor setelah pukul 21.55. Coret semua orang yang punya saksi pada saat itu, lalu cek siapa kerabat pemasok obat."
+    ],
+    "bersih": [
+      {
+        "orang": "yoga",
+        "alasan": "Ia baru melewati gerbang pukul 22.11.",
+        "bukti": [
+          "Catatan gerbang",
+          "Struk minimarket"
+        ]
+      },
+      {
+        "orang": "haris",
+        "alasan": "Dari 22.00 sampai 22.10 ia di luar gerbang bersama sopir taksi.",
+        "bukti": [
+          "Catatan gerbang",
+          "Catatan taksi"
+        ]
+      },
+      {
+        "orang": "salma",
+        "alasan": "Dari 22.01 sampai 22.10 ia menelepon rumah sakit dari ruang depan.",
+        "bukti": [
+          "Log telepon rumah sakit"
+        ]
+      },
+      {
+        "orang": "darmo",
+        "alasan": "Ia di dapur bersama juru masak sampai 22.05.",
+        "bukti": [
+          "Catatan dapur"
+        ]
+      }
     ]
   },
   "pendaki": {
@@ -595,27 +1325,51 @@
     "jalan": [
       {
         "waktu": "April",
-        "kejadian": "Laporan gudang diubah saat Bima berada di laut tanpa internet. Hanya Fandi yang masih bisa memakai akun itu."
+        "kejadian": "Laporan gudang diubah saat Bima berada di laut tanpa internet. Hanya Fandi yang masih bisa memakai akun itu.",
+        "bukti": [
+          "Riwayat laporan gudang",
+          "Catatan personalia"
+        ]
       },
       {
         "waktu": "Sabtu, 22.40",
-        "kejadian": "Fandi meminjam kunci pondok kebun dengan alasan mengambil tandu, lalu bertukar jaga dengan petugas 12."
+        "kejadian": "Fandi meminjam kunci pondok kebun dengan alasan mengambil tandu, lalu bertukar jaga dengan petugas 12.",
+        "bukti": [
+          "Buku kunci penginapan",
+          "Buku tukar jaga"
+        ]
       },
       {
         "waktu": "23.12",
-        "kejadian": "Arga keluar dari kamar untuk menemuinya. Fandi mengambil jaketnya dan menguncinya di pondok."
+        "kejadian": "Arga keluar dari kamar untuk menemuinya. Fandi mengambil jaketnya dan menguncinya di pondok.",
+        "bukti": [
+          "Log pintu penginapan",
+          "Pesan suara Arga"
+        ]
       },
       {
         "waktu": "Minggu, 05.30",
-        "kejadian": "Fandi mendaftar sebagai Arga. Ia lebih pendek dari papan 180 cm dan menulis ukuran sepatunya sendiri, 41."
+        "kejadian": "Fandi mendaftar sebagai Arga. Ia lebih pendek dari papan 180 cm dan menulis ukuran sepatunya sendiri, 41.",
+        "bukti": [
+          "Pos pendakian, 05.31",
+          "Buku pendaki",
+          "Penyewaan sepatu"
+        ]
       },
       {
         "waktu": "Setelahnya",
-        "kejadian": "Ia kembali lewat jalan pintas dan masuk kerja pukul delapan. Jadwal lama membuatnya terlihat bertugas sejak subuh."
+        "kejadian": "Ia kembali lewat jalan pintas dan masuk kerja pukul delapan. Jadwal lama membuatnya terlihat bertugas sejak subuh.",
+        "bukti": [
+          "Kamera gerbang gunung",
+          "Jadwal ambulans"
+        ]
       },
       {
         "waktu": "Akhirnya",
-        "kejadian": "Kunci tua itu membawa tim ke pondok kebun. Arga ditemukan lemas, tetapi selamat."
+        "kejadian": "Kunci tua itu membawa tim ke pondok kebun. Arga ditemukan lemas, tetapi selamat.",
+        "bukti": [
+          "Kunci tua"
+        ]
       }
     ],
     "jebak": [
@@ -627,6 +1381,37 @@
       "Bandingkan orang di foto pos dengan ciri Arga di laporan. Apakah mereka orang yang sama?",
       "Ukuran sepatu di \"Buku pendaki\" milik siapa? Pakai nomor anggota klub, tetapi hasilnya lebih dari satu orang.",
       "Sebuah jadwal dicetak hari Jumat dan berubah hari Sabtu. Cek nomor petugas di \"Buku tukar jaga\"."
+    ],
+    "bersih": [
+      {
+        "orang": "livia",
+        "alasan": "Ibunya menjemputnya di terminal antara pukul 22.20, dan ukuran sepatunya 38.",
+        "bukti": [
+          "Keterangan ibu Livia",
+          "Penyewaan sepatu"
+        ]
+      },
+      {
+        "orang": "sugeng",
+        "alasan": "Pukul 05.32 ia sudah di pos 2, minum teh bersama penjaga pos.",
+        "bukti": [
+          "Buku pos 2"
+        ]
+      },
+      {
+        "orang": "nora",
+        "alasan": "Ia ujian di kampus yang berjarak empat jam dari gunung.",
+        "bukti": [
+          "Daftar hadir ujian"
+        ]
+      },
+      {
+        "orang": "bima",
+        "alasan": "Ia berbohong, tetapi pukul 05.34 ia ada di warung tebing, 40 menit dari pos.",
+        "bukti": [
+          "Nota warung tebing"
+        ]
+      }
     ]
   },
   "tebusan": {
@@ -638,27 +1423,52 @@
     "jalan": [
       {
         "waktu": "Senin malam",
-        "kejadian": "Kirana membatalkan pernikahan. Rendra kehilangan jalan keluar dari utangnya."
+        "kejadian": "Kirana membatalkan pernikahan. Rendra kehilangan jalan keluar dari utangnya.",
+        "bukti": [
+          "Nota gedung pernikahan"
+        ]
       },
       {
         "waktu": "Selasa, 07.50",
-        "kejadian": "Rendra merekam ancaman di dekat Jalan Pasar. Lonceng berdentang delapan kali karena menaranya sepuluh menit terlalu cepat."
+        "kejadian": "Rendra merekam ancaman di dekat Jalan Pasar. Lonceng berdentang delapan kali karena menaranya sepuluh menit terlalu cepat.",
+        "bukti": [
+          "Telepon tebusan",
+          "Karcis parkir Jalan Pasar",
+          "Berita kota"
+        ]
       },
       {
         "waktu": "17.18",
-        "kejadian": "Ia keluar lewat tangga darurat, menjemput Kirana, dan membawanya ke studio milik Gita yang ia sewa lewat aplikasi."
+        "kejadian": "Ia keluar lewat tangga darurat, menjemput Kirana, dan membawanya ke studio milik Gita yang ia sewa lewat aplikasi.",
+        "bukti": [
+          "Sensor tangga darurat",
+          "Kamera parkir",
+          "Foto dari penculik"
+        ]
       },
       {
         "waktu": "18.37",
-        "kejadian": "Ia kembali ke kantor memakai kartunya. Lift tidak pernah merekamnya."
+        "kejadian": "Ia kembali ke kantor memakai kartunya. Lift tidak pernah merekamnya.",
+        "bukti": [
+          "Sensor tangga darurat",
+          "Absen kantor"
+        ]
       },
       {
         "waktu": "19.50",
-        "kejadian": "Rekaman diputar otomatis. Malam itu lonceng sudah dimatikan, jadi suaranya tidak mungkin langsung."
+        "kejadian": "Rekaman diputar otomatis. Malam itu lonceng sudah dimatikan, jadi suaranya tidak mungkin langsung.",
+        "bukti": [
+          "Telepon tebusan",
+          "Pengumuman dinas kota"
+        ]
       },
       {
         "waktu": "Akhirnya",
-        "kejadian": "Nomor berakhiran 4471 di pemesanan studio sama dengan nomor calon pengantin pria. Kirana ditemukan selamat."
+        "kejadian": "Nomor berakhiran 4471 di pemesanan studio sama dengan nomor calon pengantin pria. Kirana ditemukan selamat.",
+        "bukti": [
+          "Pemesanan studio",
+          "Nota gedung pernikahan"
+        ]
       }
     ],
     "jebak": [
@@ -670,6 +1480,36 @@
       "Dengarkan latar telepon tebusan, lalu cek kapan lonceng itu boleh berbunyi.",
       "Telepon itu rekaman, jadi alibi pukul 19.50 tidak penting. Lonceng delapan kali berarti jam berapa sebenarnya?",
       "Cek pelat di Jalan Pasar pada jam itu, lalu cari siapa yang tidak punya saksi pukul 17.42. Nomor berakhiran 4471 muncul dua kali."
+    ],
+    "bersih": [
+      {
+        "orang": "faisal",
+        "alasan": "Saat Kirana dibawa pukul 17.42, ia sedang membacakan laporan di rapat.",
+        "bukti": [
+          "Notulen koperasi"
+        ]
+      },
+      {
+        "orang": "ningsih",
+        "alasan": "Ia menemani ibu Kirana sejak pukul lima sore.",
+        "bukti": [
+          "Keterangan ibu Kirana"
+        ]
+      },
+      {
+        "orang": "jonas",
+        "alasan": "Kondektur memeriksa tiketnya pukul 17.30 dan 20.05.",
+        "bukti": [
+          "Tiket kereta Jonas"
+        ]
+      },
+      {
+        "orang": "gita",
+        "alasan": "Dari 17.20 sampai 18.25 ia di pegadaian, menggadaikan kamera.",
+        "bukti": [
+          "Buku pegadaian"
+        ]
+      }
     ]
   },
   "kopi": {
@@ -681,27 +1521,51 @@
     "jalan": [
       {
         "waktu": "Enam tahun lalu",
-        "kejadian": "Vino, waktu itu kepala redaksi, menyimpan naskah kiriman orang lain dan kemudian menjualnya kepada Amara."
+        "kejadian": "Vino, waktu itu kepala redaksi, menyimpan naskah kiriman orang lain dan kemudian menjualnya kepada Amara.",
+        "bukti": [
+          "Bukti kirim naskah",
+          "Siaran pers"
+        ]
       },
       {
         "waktu": "Seminggu terakhir",
-        "kejadian": "Amara membuat surat ancaman sendiri supaya bukunya ramai dibicarakan. Vino memanfaatkannya."
+        "kejadian": "Amara membuat surat ancaman sendiri supaya bukunya ramai dibicarakan. Vino memanfaatkannya.",
+        "bukti": [
+          "Surat ancaman",
+          "Cetakan bab 10"
+        ]
       },
       {
         "waktu": "15.27",
-        "kejadian": "Vino masuk ke ruang tunggu dengan tanda pengenal cadangan K-07 dan memberi Wira air jahe beracun."
+        "kejadian": "Vino masuk ke ruang tunggu dengan tanda pengenal cadangan K-07 dan memberi Wira air jahe beracun.",
+        "bukti": [
+          "Pintu ruang tunggu",
+          "Catatan meja depan",
+          "Daftar tanda pengenal"
+        ]
       },
       {
         "waktu": "15.45",
-        "kejadian": "Ia naik ke panggung supaya punya alibi saat minuman diantar."
+        "kejadian": "Ia naik ke panggung supaya punya alibi saat minuman diantar.",
+        "bukti": [
+          "Pembukaan, 15.48"
+        ]
       },
       {
         "waktu": "16.05",
-        "kejadian": "Wira ambruk. Dalam kekacauan, Vino menaburkan serbuk ke cangkir \"AMARA\" yang masih hampir penuh."
+        "kejadian": "Wira ambruk. Dalam kekacauan, Vino menaburkan serbuk ke cangkir \"AMARA\" yang masih hampir penuh.",
+        "bukti": [
+          "Laporan kejadian",
+          "Hasil laboratorium",
+          "Meja 4, 16.20"
+        ]
       },
       {
         "waktu": "Hitungannya",
-        "kejadian": "Racun bekerja 30 sampai 40 menit. Artinya Wira menelannya antara 15.25 dan 15.35, sebelum ada kopi di meja."
+        "kejadian": "Racun bekerja 30 sampai 40 menit. Artinya Wira menelannya antara 15.25 dan 15.35, sebelum ada kopi di meja.",
+        "bukti": [
+          "Lembar racun"
+        ]
       }
     ],
     "jebak": [
@@ -713,6 +1577,38 @@
       "Seberapa banyak kopi yang benar-benar diminum Wira? Cek hasil laboratorium dan \"Lembar racun\".",
       "Racun butuh 30 sampai 40 menit untuk bekerja. Hitung mundur dari pukul 16.05.",
       "Cocokkan hasil hitungan dengan \"Pintu ruang tunggu\". Kartu cadangan itu dipinjam orang yang meninggalkan kartunya di hotel."
+    ],
+    "bersih": [
+      {
+        "orang": "amara",
+        "alasan": "Ia keluar dari ruang tunggu pukul 15.22, terlalu awal untuk racun yang bekerja 30 sampai 40 menit.",
+        "bukti": [
+          "Pintu ruang tunggu",
+          "Lembar racun"
+        ]
+      },
+      {
+        "orang": "teguh",
+        "alasan": "Ia tidak meninggalkan bar dari 15.00 sampai 16.05.",
+        "bukti": [
+          "Pernyataan bar"
+        ]
+      },
+      {
+        "orang": "indah",
+        "alasan": "Ia menjaga pintu sejak 15.10, dan tanda pengenalnya tidak pernah membuka ruang tunggu.",
+        "bukti": [
+          "Daftar tamu",
+          "Pintu ruang tunggu"
+        ]
+      },
+      {
+        "orang": "leo",
+        "alasan": "Ia baru datang pukul 15.58.",
+        "bukti": [
+          "Daftar tamu"
+        ]
+      }
     ]
   },
   "kembali": {
@@ -724,27 +1620,54 @@
     "jalan": [
       {
         "waktu": "April",
-        "kejadian": "Wahyu mendirikan CV Rukun Abadi di meja kerja sewaan, satu lantai di bawah kantornya sendiri, untuk membayar seorang pria."
+        "kejadian": "Wahyu mendirikan CV Rukun Abadi di meja kerja sewaan, satu lantai di bawah kantornya sendiri, untuk membayar seorang pria.",
+        "bukti": [
+          "Akta CV Rukun Abadi",
+          "Papan nama gedung",
+          "Rekening pria itu"
+        ]
       },
       {
         "waktu": "Juni",
-        "kejadian": "Pak Yusuf meminjam album, lalu menyerahkannya kepada Wahyu sebagai bahan pencarian. Wahyu memakainya untuk melatih pria itu."
+        "kejadian": "Pak Yusuf meminjam album, lalu menyerahkannya kepada Wahyu sebagai bahan pencarian. Wahyu memakainya untuk melatih pria itu.",
+        "bukti": [
+          "Buku pinjam album",
+          "Tanda terima album"
+        ]
       },
       {
         "waktu": "12 Juli",
-        "kejadian": "Wahyu mengaku di Surabaya, tetapi menagih karcis peron 0831 yang dibeli di kota ini sebelas menit sebelum penyerahan amplop."
+        "kejadian": "Wahyu mengaku di Surabaya, tetapi menagih karcis peron 0831 yang dibeli di kota ini sebelas menit sebelum penyerahan amplop.",
+        "bukti": [
+          "Klaim biaya",
+          "Loket stasiun",
+          "Kamera stasiun"
+        ]
       },
       {
         "waktu": "9 Agustus",
-        "kejadian": "Motor AB 4417 XY miliknya mengantar dua sampel ke lab. Keduanya dari pria yang sama, sehingga hasilnya identik."
+        "kejadian": "Motor AB 4417 XY miliknya mengantar dua sampel ke lab. Keduanya dari pria yang sama, sehingga hasilnya identik.",
+        "bukti": [
+          "Buku tamu lab",
+          "Hasil tes DNA",
+          "Sikat gigi Nenek"
+        ]
       },
       {
         "waktu": "Kesalahan album",
-        "kejadian": "Keterangan foto Bruno salah tahun. Bruno baru lahir dua tahun setelah Satya hilang."
+        "kejadian": "Keterangan foto Bruno salah tahun. Bruno baru lahir dua tahun setelah Satya hilang.",
+        "bukti": [
+          "Album keluarga",
+          "Kartu vaksin Bruno",
+          "Wawancara dengan Satya"
+        ]
       },
       {
         "waktu": "Alasannya",
-        "kejadian": "Hadiah sepersepuluh warisan, yang dibayar begitu tes DNA cocok."
+        "kejadian": "Hadiah sepersepuluh warisan, yang dibayar begitu tes DNA cocok.",
+        "bukti": [
+          "Pengumuman keluarga"
+        ]
       }
     ],
     "jebak": [
@@ -756,6 +1679,198 @@
       "Tidak ada nenek dan cucu yang DNA-nya persis sama. Apa artinya kalau hasilnya identik?",
       "Orang yang meminjam album belum tentu yang memakainya. Cek \"Tanda terima album\" dan \"Papan nama gedung\".",
       "Bandingkan \"Klaim biaya\" baris demi baris dengan \"Loket stasiun\" dan \"Buku tamu lab\"."
+    ],
+    "bersih": [
+      {
+        "orang": "mirna",
+        "alasan": "Kalau Satya kembali, ia justru kehilangan separuh warisan.",
+        "bukti": [
+          "Tawaran untuk rumah"
+        ]
+      },
+      {
+        "orang": "yusuf",
+        "alasan": "Ia dirawat di rumah sakit dari 10 sampai 14 Juli dan sudah tidak mengelola harta itu.",
+        "bukti": [
+          "Surat rumah sakit",
+          "Perubahan wasiat"
+        ]
+      },
+      {
+        "orang": "rio",
+        "alasan": "Pukul 20.12 pada 12 Juli ia masih menjaga toko.",
+        "bukti": [
+          "Pesan Rio"
+        ]
+      },
+      {
+        "orang": "endang",
+        "alasan": "Ia satu-satunya yang menolak pria itu sejak awal.",
+        "bukti": [
+          "Surat Bu Endang"
+        ]
+      }
+    ]
+  },
+  "nirmala": {
+    "pelaku": "melati",
+    "soal": [
+      "23.11 sampai 23.24",
+      "Catatan klinik, 23.17",
+      "Rangga",
+      "Kotak gitar"
+    ],
+    "jalan": [
+      {
+        "waktu": "11 tahun lalu",
+        "kejadian": "Pak Adiguna menukar kalung museum dengan tiruan. Harjo Laksana, penjaga museum, dipenjara dan meninggal. Putrinya, Sri Melati Laksana, mencari kebenaran sejak itu.",
+        "bukti": [
+          "Riwayat Mata Samudra",
+          "Kontrak pekerja"
+        ]
+      },
+      {
+        "waktu": "19.40 WIB",
+        "kejadian": "Melati bertukar kabin dengan Viktor. Sejak itu C-2 adalah kabin Melati, tetapi daftar di lobi tidak diubah.",
+        "bukti": [
+          "Permintaan tukar kabin",
+          "Daftar kabin"
+        ]
+      },
+      {
+        "waktu": "22.53 WIB",
+        "kejadian": "Pelayan mengantar teh ke A-7. Kamera dan pintu mencatat 22.53, tetapi kasir mencatat 23.52 karena memakai waktu Makassar, satu jam lebih cepat.",
+        "bukti": [
+          "Struk dapur",
+          "Pintu kabin A-7",
+          "Rekap kamera lorong A"
+        ]
+      },
+      {
+        "waktu": "23.00 WIB",
+        "kejadian": "Melati selesai menyanyi. Jam kapal melompat dari 22.59 ke 00.00. Di jam dinding kapal, pukul 23.00 sampai 23.59 tidak pernah ada.",
+        "bukti": [
+          "Alat perekam salon",
+          "Pemberitahuan kru"
+        ]
+      },
+      {
+        "waktu": "23.04 WIB",
+        "kejadian": "Dari bar, Melati menelepon Pak Adiguna soal urusan sebelas tahun lalu, lalu memesan teh madu. Struknya tertulis 00.05.",
+        "bukti": [
+          "Telepon dalam kapal",
+          "Struk bar dek 6",
+          "Catatan ponsel korban"
+        ]
+      },
+      {
+        "waktu": "23.11 WIB",
+        "kejadian": "Memakai jas hujan dari belakang panggung, Melati masuk ke A-7. Komputer pintu mencatatnya sebagai 00.11. Mereka bertengkar, dan ia memukul Pak Adiguna.",
+        "bukti": [
+          "Kamera lorong A",
+          "Pintu kabin A-7",
+          "Jas hujan kuning"
+        ]
+      },
+      {
+        "waktu": "23.24 WIB",
+        "kejadian": "Melati pergi membawa kalung. Kamera mencatatnya keluar dari lorong pukul 23.25.",
+        "bukti": [
+          "Rekap kamera lorong A"
+        ]
+      },
+      {
+        "waktu": "00.15 WIB",
+        "kejadian": "Melati menyerahkan kalung kepada Rangga di lobi. Di kamera tertulis 00.15, tetapi jam dinding di belakangnya sudah 01.15.",
+        "bukti": [
+          "Kamera lobi, 00.15",
+          "Rekap kamera lobi",
+          "Kotak perhiasan"
+        ]
+      },
+      {
+        "waktu": "00.31 WIB",
+        "kejadian": "Rangga masuk ke klinik dan menulis pasien palsu untuk melindungi Melati. Jam tangannya masih WIB, jadi ia menulis 23.17, jam yang tidak pernah ada di kapal.",
+        "bukti": [
+          "Catatan klinik",
+          "Pintu klinik",
+          "Surat utang Rangga"
+        ]
+      },
+      {
+        "waktu": "01.10 WIB",
+        "kejadian": "Pelayan menemukan Pak Adiguna. Di buku kapal tertulis 02.10.",
+        "bukti": [
+          "Laporan perwira jaga",
+          "Rekap kamera lorong A"
+        ]
+      },
+      {
+        "waktu": "Sebelum 02.00 WIB",
+        "kejadian": "Rangga menyimpan kalung di kotak gitarnya. Beratnya bertambah tepat 240 gram.",
+        "bukti": [
+          "Timbangan bagasi",
+          "Tanda bagasi",
+          "Kotak perhiasan"
+        ]
+      },
+      {
+        "waktu": "Celahnya",
+        "kejadian": "Struk bar 00.05 dan kamera lobi 00.15 terlihat berjarak sepuluh menit. Dalam WIB, jaraknya 70 menit: 23.05 sampai 00.15.",
+        "bukti": [
+          "Struk bar dek 6",
+          "Kamera lobi, 00.15"
+        ]
+      }
+    ],
+    "jebak": [
+      "Catatan klinik tampak melindungi Viktor, karena daftar kabin masih menulis C-2 sebagai kabinnya.",
+      "Struk dapur 23.52 bukan catatan palsu. Kasirnya memang memakai waktu Makassar sejak awal.",
+      "Guntur juga mencoret angka 7, tetapi ia tidak pernah meninggalkan anjungan dan pasti tahu jamnya dimajukan.",
+      "Koper Viktor bertambah 300 gram, bukan 240."
+    ],
+    "petunjuk": [
+      "Jangan percaya satu jam pun. Cari kejadian yang sama di dua catatan berbeda, lalu hitung selisihnya.",
+      "Teh untuk kabin A-7 dan penemuan oleh pelayan tercatat di lebih dari satu alat. Dari situ Anda tahu alat mana yang memakai WIB. Ubah semua catatan ke WIB dulu.",
+      "Setelah semuanya menjadi WIB, satu catatan tangan menyebut jam yang tidak pernah ada di jam dinding kapal. Lalu cari siapa yang tidak punya saksi selama 70 menit, dan periksa lagi siapa penghuni C-2."
+    ],
+    "bersih": [
+      {
+        "orang": "ratna",
+        "alasan": "Pukul 23.14 dan 23.27 WIB ia menandatangani struk di bar, lima menit dari lorong A. Ia tidak mungkin bolak-balik di antaranya.",
+        "bukti": [
+          "Struk bar dek 6"
+        ]
+      },
+      {
+        "orang": "rangga",
+        "alasan": "Ia membantu, tetapi tidak membunuh. Antara 23.03 dan 23.40 WIB ia bermain domino di depan banyak orang.",
+        "bukti": [
+          "Buku ruang domino"
+        ]
+      },
+      {
+        "orang": "viktor",
+        "alasan": "Kamera lobi merekamnya duduk sendirian dari 23.08 sampai 23.33 WIB.",
+        "bukti": [
+          "Rekap kamera lobi"
+        ]
+      },
+      {
+        "orang": "anwar",
+        "alasan": "Ia berbohong karena malu. Dari 23.02 sampai 23.50 WIB ia bermain kartu di kantin, padahal seharusnya bertugas.",
+        "bukti": [
+          "Buku kantin kru",
+          "Pintu klinik"
+        ]
+      },
+      {
+        "orang": "guntur",
+        "alasan": "Juru mudi memaraf setiap catatannya pada 23.08, 23.17, dan 23.26 WIB.",
+        "bukti": [
+          "Buku anjungan"
+        ]
+      }
     ]
   }
 }

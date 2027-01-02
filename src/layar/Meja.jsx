@@ -41,7 +41,7 @@ function Tab({ daftar, kini, pilih, className }) {
   );
 }
 
-export default function Meja({ kasus, level, status, bukti, siap, petunjuk, ubah }) {
+export default function Meja({ kasus, level, status, bukti, siap, petunjuk, selesai, ubah }) {
   const [isi, setIsi] = useState(null);
   const [foto, setFoto] = useState(null);
   const [minta, setMinta] = useState(false);
@@ -67,7 +67,10 @@ export default function Meja({ kasus, level, status, bukti, siap, petunjuk, ubah
         <button className="tombol gelap" onClick={() => { bunyikan('map'); pergi(`/level/${level.id}`); }}>Tutup berkas</button>
         <div className="hitung" role="status">{status.dilihat.length} dari {kasus.bukti.length} bukti</div>
         <button className="tombol kuning" onClick={() => { bunyikan('foto'); pergi(`/kasus/${kasus.id}/papan`); }}>Papan detektif</button>
-        <button className="tombol terang" onClick={() => { bunyikan('kertas'); setMinta(true); }}>Petunjuk ({status.petunjuk} dari {BATAS_PETUNJUK})</button>
+        {/* Kasus yang sudah pernah selesai tidak butuh petunjuk lagi, jadi tombolnya membuka kronologi. */}
+        {selesai
+          ? <button className="tombol terang" onClick={() => { bunyikan('kertas'); pergi(`/kasus/${kasus.id}/kronologi`); }}>Kronologi</button>
+          : <button className="tombol terang" onClick={() => { bunyikan('kertas'); setMinta(true); }}>Petunjuk ({status.petunjuk} dari {BATAS_PETUNJUK})</button>}
         <button className="tombol merah-isi" disabled={!siap} onClick={() => { bunyikan('kertas'); pergi(`/kasus/${kasus.id}/tuduh`); }}>Tunjuk pelaku</button>
       </div>
 
@@ -139,7 +142,7 @@ export default function Meja({ kasus, level, status, bukti, siap, petunjuk, ubah
 
 function Tersangka({ kasus }) {
   return (
-    <div className="tersangka">
+    <div className={`tersangka ${kasus.orang.length > 5 ? 'banyak' : ''}`}>
       {kasus.orang.map((o) => (
         <div key={o.id} className="kartu-orang">
           <img src={`/gambar/p-${o.id}.webp`} alt={`Potret ${o.nama}`} width="344" height="344" />

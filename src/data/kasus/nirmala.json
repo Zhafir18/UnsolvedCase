@@ -1,0 +1,269 @@
+{
+  "id": "nirmala",
+  "versi": 1,
+  "level": "Mustahil",
+  "judul": "Jam yang Hilang di KM Nirmala",
+  "tanya": "Siapa yang membunuh Pak Adiguna?",
+  "cerita": "Kapal berlayar dari Surabaya ke Makassar. Di tengah laut, Pak Adiguna tewas di kabinnya dan kalungnya lenyap. Tidak ada yang bisa naik atau turun. Semua orang punya alibi.",
+  "orang": [
+    {
+      "id": "melati",
+      "nama": "Melati",
+      "kerja": "penyanyi kapal",
+      "alibi": "\"Saya menyanyi, minum teh, lalu ke lobi.\""
+    },
+    {
+      "id": "ratna",
+      "nama": "Ratna",
+      "kerja": "istri",
+      "alibi": "\"Saya di bar. Kami sedang bertengkar.\""
+    },
+    {
+      "id": "rangga",
+      "nama": "Rangga",
+      "kerja": "keponakan",
+      "alibi": "\"Saya main domino. Tanya saja semua orang.\""
+    },
+    {
+      "id": "viktor",
+      "nama": "Viktor",
+      "kerja": "kolektor",
+      "alibi": "\"Saya di lobi, mencari sinyal telepon.\""
+    },
+    {
+      "id": "anwar",
+      "nama": "dr. Anwar",
+      "kerja": "dokter kapal",
+      "alibi": "\"Saya di klinik sepanjang malam.\""
+    },
+    {
+      "id": "guntur",
+      "nama": "Guntur",
+      "kerja": "perwira jaga",
+      "alibi": "\"Saya di anjungan sampai pukul empat.\""
+    }
+  ],
+  "bukti": [
+    {
+      "tahap": 1,
+      "jenis": "amplop",
+      "nama": "Laporan perwira jaga",
+      "body": "02.10  Pelayan menemukan Pak Adiguna meninggal di kabin A-7\n02.20  dr. Anwar memeriksa: \"Kira-kira dua jam yang lalu.\"\n\nPenyebab: pukulan di kepala.\nKalung Mata Samudra hilang. Tidak ada kapal lain yang mendekat."
+    },
+    {
+      "tahap": 1,
+      "jenis": "foto",
+      "nama": "Makan malam di kapal",
+      "foto": "nirmala"
+    },
+    {
+      "tahap": 1,
+      "jenis": "amplop",
+      "nama": "Daftar kabin",
+      "body": "A-7  Pak Adiguna\nA-8  Ratna\nB-3  Rangga\nC-2  Viktor\nC-5  Melati\nD-1  dr. Anwar\nD-4  Guntur\n\nKartu kabin juga dipakai untuk membayar dan membuka ruang lain."
+    },
+    {
+      "tahap": 1,
+      "jenis": "video",
+      "nama": "Kamera lorong A",
+      "body": "Lorong kabin A, pukul 23.10. Seseorang berjas hujan kuning dan bertudung berjalan ke kabin A-7. Pintunya dibuka dan ia masuk. Wajahnya tidak terlihat.",
+      "video": {
+        "berkas": "lorongkapal",
+        "mulai": "23:10:20",
+        "laju": 1,
+        "durasi": 8.75
+      }
+    },
+    {
+      "tahap": 1,
+      "jenis": "amplop",
+      "nama": "Pintu kabin A-7",
+      "body": "Dicatat komputer kapal\n\n21.48  Dibuka dari luar, kartu A-7\n22.53  Dibuka dari dalam\n00.11  Dibuka dari dalam\n00.24  Dibuka dari dalam\n02.10  Dibuka dari luar, kartu pelayan"
+    },
+    {
+      "tahap": 1,
+      "jenis": "amplop",
+      "nama": "Catatan klinik",
+      "body": "23.17 sampai 23.47\nPasien: kabin C-2\nKeluhan: demam. Diberi obat, lalu beristirahat di klinik.\n\nSatu-satunya pasien malam itu. Ditulis tangan, semua angka 7 dicoret di tengahnya."
+    },
+    {
+      "tahap": 1,
+      "jenis": "amplop",
+      "nama": "Isi koper korban",
+      "body": "Ratna: surat cerai, belum dikirim\nRangga: \"Jangan minta uang lagi.\"\nViktor: tawaran untuk kalung, ditolak tiga kali\ndr. Anwar: laporan malapraktik\nGuntur: keluhan yang membuatnya batal jadi kapten\n\nJuga ada jadwal pertunjukan salon."
+    },
+    {
+      "tahap": 2,
+      "jenis": "benda",
+      "nama": "Alat perekam salon",
+      "benda": "kaset",
+      "body": "Tertinggal dalam keadaan menyala di panggung\n\n\"Itu tadi lagu terakhir dari Melati. Para penumpang, sekarang tepat pukul sebelas malam, Waktu Indonesia Barat. Jam kapal kami majukan satu jam, menjadi pukul dua belas. Selamat beristirahat.\"",
+      "rekaman": "/suara/nirmala.mp3"
+    },
+    {
+      "tahap": 2,
+      "jenis": "amplop",
+      "nama": "Struk dapur",
+      "body": "23.52\nTeh jahe, kabin A-7\n\nDiantar pelayan saat itu juga. Diterima Pak Adiguna sendiri.\n\nMesin kasir milik kantor pusat, Makassar."
+    },
+    {
+      "tahap": 2,
+      "jenis": "amplop",
+      "nama": "Struk bar dek 6",
+      "body": "Mesinnya sama dengan dapur. Setiap struk ditandatangani pemilik kartu.\n\n00.05  Teh madu, C-2\n00.14  Anggur, A-8\n00.27  Anggur, A-8\n00.36  Kopi, C-5\n\nDari bar ke lorong A: lima menit berjalan kaki."
+    },
+    {
+      "tahap": 2,
+      "jenis": "foto",
+      "nama": "Kamera lobi, 00.15",
+      "foto": "lobikapal"
+    },
+    {
+      "tahap": 2,
+      "jenis": "amplop",
+      "nama": "Buku ruang domino",
+      "body": "Babak 4  00.03\nBabak 5  00.12\nBabak 6  00.21\nBabak 7  00.33\nSelesai  00.40\n\nRangga bermain di semua babak dan kalah terus."
+    },
+    {
+      "tahap": 2,
+      "jenis": "amplop",
+      "nama": "Buku anjungan",
+      "body": "Jaga malam: Guntur, sampai 04.00\n\n00.00  Jam dimajukan\n00.08  Ubah haluan\n00.17  Radio pantai\n00.26  Laporan cuaca\n\nSetiap baris ikut diparaf juru mudi di sebelahnya. Guntur selalu mencoret angka 7 di tengahnya."
+    },
+    {
+      "tahap": 2,
+      "jenis": "amplop",
+      "nama": "Catatan ponsel korban",
+      "body": "23.05\n\"Ada yang menelepon ke kabin. Mau membicarakan urusan sebelas tahun lalu. Kusuruh datang sekarang saja.\"\n\nPonsel ini tidak mendapat sinyal sejak berangkat."
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Rekap kamera lorong A",
+      "body": "Satu alat perekam dengan kamera lobi\n\n22.53  Pelayan mengantar teh\n23.10  Orang berjas hujan datang\n23.25  Orang berjas hujan pergi\n01.10  Pelayan masuk, lalu berlari keluar"
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Rekap kamera lobi",
+      "body": "22.20  Lobi kosong\n23.08 sampai 23.33  Viktor duduk di sofa, sendirian\n23.44  Rangga lewat\n00.15  Melati berdiri, menunggu\n00.19  Rangga lewat lagi"
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Permintaan tukar kabin",
+      "body": "Pukul 19.40, disetujui kedua pihak:\nC-2 dan C-5 bertukar penghuni.\n\nAlasan: C-5 terlalu dekat dengan mesin.\n\nDaftar kabin belum diperbarui."
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Pintu klinik",
+      "body": "Dicatat komputer kapal. Terkunci otomatis.\n\n22.41  Ditutup, D-1 pergi\n00.58  Dibuka, kartu D-1\n01.04  Dibuka, kartu A-8, minta obat tidur\n01.31  Dibuka, kartu B-3, minta obat mabuk laut\n02.14  Ditutup, D-1 pergi"
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Buku kantin kru",
+      "body": "00.02 sampai 00.50\nMain kartu: juru masak, dua kelasi, dan dr. Anwar\n\nCatatan kecil di bawahnya: \"Kalau ditanya, dokter sedang di klinik.\""
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Surat utang Rangga",
+      "body": "Ditulis tangan oleh Rangga:\n\n\"Saya berutang 740 juta dan akan melunasinya paling lambat 17 Januari.\"\n\nSemua angka 7 dicoret di tengahnya."
+    },
+    {
+      "tahap": 3,
+      "jenis": "amplop",
+      "nama": "Telepon dalam kapal",
+      "body": "Dicatat komputer kapal\n\n22.50  A-7 ke dapur\n00.04  Bar dek 6 ke A-7\n02.12  A-7 ke anjungan"
+    },
+    {
+      "tahap": 4,
+      "jenis": "amplop",
+      "nama": "Pemberitahuan kru",
+      "body": "Malam ini jam dinding akan berubah sendiri.\n\nSemua buku tulis kapal, termasuk klinik, kantin, anjungan, dan ruang permainan, wajib diisi menurut jam dinding.\n\nPenumpang sering lupa mengubah jam tangannya."
+    },
+    {
+      "tahap": 4,
+      "jenis": "amplop",
+      "nama": "Riwayat Mata Samudra",
+      "body": "Dibeli Pak Adiguna sebelas tahun lalu, setelah kalung di museum diketahui palsu.\n\nPenjaga museum, Harjo Laksana, dipenjara karena dituduh menukarnya. Ia meninggal dua tahun kemudian.\n\nBelakangan terungkap, yang asli sudah lama ada di tangan Pak Adiguna."
+    },
+    {
+      "tahap": 4,
+      "jenis": "amplop",
+      "nama": "Kontrak pekerja",
+      "body": "Guntur Prakoso, perwira, tahun kesembilan\nAnwar Hidayat, dokter, tahun ketiga\nSri M. Laksana, penghibur, pelayaran pertama\n\nCatatan: \"Sri meminta sendiri ditempatkan di rute ini.\""
+    },
+    {
+      "tahap": 4,
+      "jenis": "benda",
+      "nama": "Jas hujan kuning",
+      "benda": "jas",
+      "body": "Ditemukan di keranjang cucian dek 6.\n\nJas seperti ini digantung di dua tempat: anjungan dan belakang panggung salon."
+    },
+    {
+      "tahap": 4,
+      "jenis": "benda",
+      "nama": "Kotak perhiasan",
+      "benda": "kotakkalung",
+      "body": "Ditemukan kosong di tempat sampah lobi.\n\nLabel di dasar kotak: \"Mata Samudra, 240 gram\"."
+    },
+    {
+      "tahap": 4,
+      "jenis": "amplop",
+      "nama": "Timbangan bagasi",
+      "body": "Ditimbang saat naik dan sekali lagi pukul 03.00\n\n014   3,10 kg   3,10 kg\n022   4,85 kg   5,09 kg\n031   6,40 kg   6,70 kg\n038   2,75 kg   2,75 kg\n\nPemilik boleh mengambil barangnya kapan saja."
+    },
+    {
+      "tahap": 4,
+      "jenis": "amplop",
+      "nama": "Tanda bagasi",
+      "body": "014  Kotak mikrofon, Melati\n022  Kotak gitar, Rangga\n031  Koper kamera, Viktor\n038  Tas dokter, dr. Anwar"
+    }
+  ],
+  "soal": [
+    {
+      "tanya": "Menurut WIB, kapan Pak Adiguna dibunuh?",
+      "pilihan": [
+        "22.11 sampai 22.24",
+        "22.53 sampai 23.05",
+        "23.11 sampai 23.24",
+        "00.11 sampai 00.24",
+        "01.11 sampai 01.24"
+      ]
+    },
+    {
+      "tanya": "Catatan mana yang palsu?",
+      "pilihan": [
+        "Struk dapur, 23.52",
+        "Kamera lorong, 23.10",
+        "Catatan klinik, 23.17",
+        "Catatan ponsel, 23.05",
+        "Struk bar, 00.05"
+      ]
+    },
+    {
+      "tanya": "Siapa yang membantu pelaku?",
+      "pilihan": [
+        "Melati",
+        "Ratna",
+        "Rangga",
+        "Viktor",
+        "dr. Anwar",
+        "Guntur"
+      ]
+    },
+    {
+      "tanya": "Di mana kalungnya sekarang?",
+      "pilihan": [
+        "Kotak mikrofon",
+        "Kotak gitar",
+        "Koper kamera",
+        "Tas dokter",
+        "Dibuang ke laut"
+      ]
+    }
+  ]
+}

@@ -8,11 +8,12 @@ import TombolSuara from './bagian/TombolSuara.jsx';
 import PilihLevel from './layar/PilihLevel.jsx';
 import PilihKasus from './layar/PilihKasus.jsx';
 import Meja from './layar/Meja.jsx';
+import Kronologi from './layar/Kronologi.jsx';
 import Papan from './layar/Papan.jsx';
 import Tuduhan from './layar/Tuduhan.jsx';
 import Hasil from './layar/Hasil.jsx';
 
-// Alamat: #/level/<id>, #/kasus/<id>, #/kasus/<id>/papan, #/kasus/<id>/tuduh, #/kasus/<id>/hasil. Tombol kembali browser ikut berfungsi.
+// Alamat: #/level/<id>, #/kasus/<id>, #/kasus/<id>/papan, #/kasus/<id>/tuduh, #/kasus/<id>/hasil, #/kasus/<id>/kronologi. Tombol kembali browser ikut berfungsi.
 function bacaAlamat() {
   const [, bagian, id, layar = 'meja'] = window.location.hash.split('/');
   const level = bagian === 'level' ? LEVEL.find((l) => l.id === id) : null;
@@ -93,7 +94,10 @@ export default function App() {
       return <Tuduhan {...umum} kunciJawaban={kunciJawaban} />;
     }
     if (layar === 'hasil' && status.terkunci) return <Hasil {...umum} kunci={kunci} pangkat={data.pangkat[kasus.id]} bocorkan={() => bocorkan(kasus.id)} bukaKasus={bukaKasus} />;
+    const sudahBenar = status.terkunci && (status.menyerah || (status.orang === kunci.pelaku && (kunci.soal ?? []).every((j, i) => status.jawab[i] === j)));
+    const bolehKronologi = sudahBenar || data.selesai[kasus.id];
+    if (layar === 'kronologi' && bolehKronologi) return <Kronologi key={kasus.id} kasus={kasus} kunci={kunci} keHasil={sudahBenar} />;
     if (layar === 'papan') return <Papan key={kasus.id} {...umum} />;
-    return <Meja key={kasus.id} {...umum} petunjuk={kunci.petunjuk} />;
+    return <Meja key={kasus.id} {...umum} petunjuk={kunci.petunjuk} selesai={Boolean(data.selesai[kasus.id])} />;
   }
 }

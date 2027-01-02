@@ -24,6 +24,8 @@ for (const berkas of readdirSync(new URL('src/data/kasus/', akar))) {
     if (k.soal) {
       if (j.soal?.length !== k.soal.length || k.soal.some((s, i) => !s.pilihan.includes(j.soal[i]))) lapor('jawaban soal tidak ada di pilihan');
     } else if (!nama.includes(j.kunci)) lapor(`bukti kunci "${j.kunci}" tidak ada`);
+    for (const x of [...(j.jalan ?? []), ...(j.bersih ?? [])]) if (!x.bukti?.length || x.bukti.some((b) => !nama.includes(b))) lapor(`bukti kronologi salah di "${x.waktu ?? x.orang}"`);
+    if (j.bersih?.length !== k.orang.length - 1) lapor('alasan tersangka lain belum lengkap');
     if (!j.jalan?.length || !j.jebak?.length) lapor('kronologi atau jebakan kosong');
   }
   for (const o of k.orang) if (!ada(`/gambar/p-${o.id}.webp`)) lapor(`potret ${o.id} tidak ada`);
